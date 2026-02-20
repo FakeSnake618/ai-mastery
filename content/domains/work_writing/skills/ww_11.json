@@ -1,0 +1,69 @@
+{
+  "skill_id": "ww_11",
+  "domain": "work_writing",
+  "level": 3,
+  "title": "用AI写方案文档",
+  "meta": {
+    "what_user_learns": "用AI帮你写结构完整的方案文档",
+    "NOT_what_it_teaches": "不是教方案写作，是教怎么让AI帮你写方案",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_10"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有写过方案文档？有没有觉得「内容很多但不知道怎么组织」？",
+    "follow_up_if_no_example": "比如项目方案、产品方案、营销方案，有没有觉得不知道从哪开始写？",
+    "assessment_criteria": ["是否有写方案的需求", "方案的读者是谁", "最常写的方案类型"]
+  },
+  "explain": {
+    "key_idea": "方案文档要有完整结构：背景、目标、方案、计划、风险。AI可以帮你搭框架、填内容、润色语言。",
+    "teaching_points": [
+      "背景：为什么需要这个方案",
+      "目标：要达成什么效果",
+      "方案：具体怎么做的",
+      "计划：时间、资源、分工",
+      "风险：可能出什么问题、怎么应对"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个方案。",
+    "good_prompt": "帮我写一个方案文档：\n\n方案类型：新产品上线推广方案\n\n背景信息：\n- 产品：面向中小企业的在线客服系统\n- 特点：价格便宜、上手快、功能全\n- 目标客户：50人以下的中小企业\n\n目标：上线第一个月获得100个付费客户\n\n已有资源：\n- 预算：5万\n- 团队：3人（市场2人，销售1人）\n- 渠道：公众号、知乎、老客户转介绍\n\n请给我一个完整的方案文档，包含：\n1. 背景与目标\n2. 目标客户分析\n3. 推广策略（3-5个渠道的具体做法）\n4. 执行计划（按周）\n5. 预期效果与风险",
+    "comparison_note": "坏提示词什么都没说。好提示词给了方案类型、背景、目标、资源、期望结构，AI能写出完整方案。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中需要写的方案，用今天学到的方法让AI帮你写。",
+    "what_user_does": "用户提供方案需求让AI写文档",
+    "what_coach_does": "检查用户是否给了足够的背景信息",
+    "success_criteria": [
+      "给了方案类型和背景",
+      "说明了目标",
+      "给了可用资源或约束"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "背景清晰", "check": "是否说清了方案的背景？", "weight": 1},
+      {"name": "有目标", "check": "是否说了要达成什么？", "weight": 1},
+      {"name": "结构完整", "check": "AI的方案是否结构完整？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我写方案」不说什么方案",
+      "没说目标AI不知道方案方向",
+      "没给约束条件方案可能不切实际"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要写什么类型的方案？背景是什么？要达成什么目标？有什么约束？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写方案文档的关键是：给背景、说目标、给约束。好方案结构完整、逻辑清晰、可执行。",
+    "takeaway_card": "📋 用AI写方案文档\n━━━━━━━━━━\n✓ 有背景：为什么需要\n✓ 有目标：要达成什么\n✓ 有方案：具体怎么做\n✓ 有计划：时间资源分工\n✓ 有风险：预案和应对",
+    "next_skill_suggestion": "接下来建议学「用AI自我审稿」——写完自己检查一遍。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用AI帮你写一个方案文档。"
+  }
+}

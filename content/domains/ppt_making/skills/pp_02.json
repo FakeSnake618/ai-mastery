@@ -1,0 +1,67 @@
+{
+  "skill_id": "pp_02",
+  "domain": "ppt_making",
+  "level": 1,
+  "title": "用AI构建故事线",
+  "meta": {
+    "what_user_learns": "用AI帮你设计演示的叙事结构，让内容有逻辑、有吸引力",
+    "NOT_what_it_teaches": "不是教讲故事技巧，是教怎么用AI设计演示结构",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_01"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有那种「每页都做了，但串起来感觉散」的情况？",
+    "follow_up_if_no_example": "比如内容都对，但不知道按什么顺序讲？或者听众反映「不知道你想说什么」？",
+    "assessment_criteria": ["是否有演示结构散乱的经历", "是否知道故事线的重要性", "最常见的演示场景"]
+  },
+  "explain": {
+    "key_idea": "好的演示像讲故事，有开头、有冲突、有解决。AI可以帮你把零散的内容串成有逻辑的故事线。",
+    "teaching_points": [
+      "经典结构：现状→问题→方案→效果→行动",
+      "抓住主线：整个演示只讲一个核心观点",
+      "设置节奏：重点内容要有预告、展开、总结"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做一个PPT大纲。",
+    "good_prompt": "帮我设计一个演示的故事线：\n\n演示主题：向客户推荐新的营销方案\n听众：客户的营销总监（15分钟）\n核心观点：我们的方案能帮他们降低30%的获客成本\n现有内容：\n- 我们公司介绍\n- 现在的市场趋势分析\n- 我们的方案详细说明\n- 成功案例\n- 报价\n\n问题：内容太多，不知道怎么组织才有说服力\n\n请给我一个故事线结构，包括每页讲什么、为什么要这样排。",
+    "comparison_note": "坏提示词太模糊。好提示词给了主题、听众、核心观点、现有内容、困惑点，AI能设计出有说服力的故事线。"
+  },
+  "practice": {
+    "instruction": "想一个你最近要做或者正在准备的演示，用今天学到的方法让AI帮你设计故事线。",
+    "what_user_does": "用户提供演示信息让AI设计故事线",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "说明了演示主题和听众",
+      "给出了核心观点",
+      "列出了现有内容"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "信息完整", "check": "是否给了主题、听众、核心观点？", "weight": 1},
+      {"name": "有内容", "check": "是否列出了现有要讲的内容？", "weight": 1},
+      {"name": "结构清晰", "check": "AI输出的故事线是否有逻辑？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "没说核心观点是什么",
+      "没说听众是谁",
+      "只说要多少页没说要讲什么"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你的演示要说服谁？核心想让他们记住什么？你现在有哪些内容要讲？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI构建故事线的关键是：说清听众、核心观点、现有内容。AI会帮你把散的内容串成有说服力的故事。",
+    "takeaway_card": "📋 用AI构建故事线\n━━━━━━━━━━\n✓ 定听众：给谁看、什么背景\n✓ 定核心：一句话你要说什么\n✓ 列内容：现有素材有哪些\n✓ 要结构：不只是页码，要逻辑",
+    "next_skill_suggestion": "接下来建议学「用AI写单页逻辑」——每一页PPT也要有清晰的逻辑。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "准备演示前，用AI帮你设计故事线结构。"
+  }
+}

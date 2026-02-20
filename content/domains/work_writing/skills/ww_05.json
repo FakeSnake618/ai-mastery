@@ -1,0 +1,67 @@
+{
+  "skill_id": "ww_05",
+  "domain": "work_writing",
+  "level": 2,
+  "title": "用AI写周报",
+  "meta": {
+    "what_user_learns": "用AI快速写出结构清晰的周报",
+    "NOT_what_it_teaches": "不是教周报技巧，是教怎么用AI高效写周报",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_03", "ww_04"]
+  },
+  "diagnose": {
+    "opening_question": "你写周报的时候，有没有觉得「做了很多事但不知道怎么写」的情况？",
+    "follow_up_if_no_example": "比如每周写周报都很痛苦？或者领导说周报看不出重点？",
+    "assessment_criteria": ["是否有写周报的困扰", "周报的读者是谁", "最常用的周报格式"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你把零散的工作记录变成结构清晰的周报。关键是：给它原始素材、告诉它周报格式、说明重点是什么。",
+    "teaching_points": [
+      "原始素材：本周做了什么、进度如何、遇到什么问题",
+      "周报格式：完成事项、进行中、下周计划、需要支持",
+      "突出重点：领导关心的是什么"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个周报。",
+    "good_prompt": "帮我写一份周报：\n\n本周工作：\n1. 完成了客户A的需求文档\n2. 开会讨论了项目排期，确定了下周二交付\n3. 修复了2个线上bug\n4. 帮新人熟悉代码\n\n进行中：项目B还在开发，进度60%\n遇到的问题：设计稿迟迟没定，影响开发进度\n\n周报格式要求：\n- 本周完成（按重要性排序）\n- 进行中事项\n- 遇到的问题\n- 下周计划\n- 需要的支持\n\n语气：简洁专业，突出成果",
+    "comparison_note": "坏提示词什么都没给。好提示词给了工作内容、格式要求、语气要求，AI能写出结构清晰的周报。"
+  },
+  "practice": {
+    "instruction": "用你本周的实际工作内容，让AI帮你写一份周报。",
+    "what_user_does": "用户提供本周工作内容让AI写周报",
+    "what_coach_does": "检查用户是否给了足够的工作素材",
+    "success_criteria": [
+      "提供了本周工作内容",
+      "说明了周报格式要求",
+      "指定了语气或风格"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "内容充分", "check": "是否给了足够的工作素材？", "weight": 1},
+      {"name": "格式明确", "check": "是否说明了周报格式？", "weight": 1},
+      {"name": "可用性高", "check": "AI生成的周报是否可以直接用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我写周报」不给内容",
+      "工作内容太零碎没整理",
+      "没说周报给谁看"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把本周做的事情列出来，然后告诉AI你想要什么格式的周报。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写周报的关键是：给工作素材、定格式结构、说语气风格。这样AI就能帮你快速写出专业周报。",
+    "takeaway_card": "📋 用AI写周报\n━━━━━━━━━━\n✓ 列素材：本周做了什么\n✓ 定格式：完成/进行中/计划\n✓ 说重点：领导关心什么\n✓ 定语气：简洁专业",
+    "next_skill_suggestion": "接下来建议学「用AI构建说服逻辑」——写方案、写申请都能用到。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "本周用AI帮你写周报。"
+  }
+}

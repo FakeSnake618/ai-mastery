@@ -1,0 +1,67 @@
+{
+  "skill_id": "ds_01",
+  "domain": "data_analysis",
+  "level": 1,
+  "title": "用AI清洗数据",
+  "meta": {
+    "what_user_learns": "用AI帮你处理杂乱的数据，变成能用的格式",
+    "NOT_what_it_teaches": "不是教数据处理技术，是教怎么用AI解决数据问题",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "你平时用Excel或者表格的时候，有没有遇到过数据很乱、格式不统一的情况？",
+    "follow_up_if_no_example": "比如日期格式不一致、名字有空格、重复数据，有没有花很多时间手动整理？",
+    "assessment_criteria": ["是否有数据清洗的困扰", "是否知道AI可以帮忙", "最常见的数据问题是什么"]
+  },
+  "explain": {
+    "key_idea": "数据清洗就是把「乱七八糟」的数据变成「整整齐齐」。AI可以帮你写公式、写脚本，甚至直接帮你处理小批量数据。",
+    "teaching_points": [
+      "说清问题：数据哪里乱？格式问题？重复？缺失？",
+      "给示例：给几行数据让AI看",
+      "说要的结果：你想要什么样的最终格式"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我整理一下数据。",
+    "good_prompt": "我有一列日期数据，格式很乱：\n\n示例数据：\n- 2024.1.5\n- 2024/01/06\n- 1月7日\n- 2024-1-8\n\n问题：格式不统一，有的是点，有的是斜杠，有的是中文\n\n目标：全部统一成 2024-01-05 这种格式\n\n请给我一个Excel公式或者处理方法。",
+    "comparison_note": "坏提示词什么都没说。好提示词给了示例数据、说明了问题、明确了目标，AI能给出具体可用的解决方案。"
+  },
+  "practice": {
+    "instruction": "找一个你实际遇到的数据问题（或者想象一个），用今天学到的方法让AI帮你解决。",
+    "what_user_does": "用户提供具体的数据问题和示例",
+    "what_coach_does": "检查用户是否给了足够的上下文",
+    "success_criteria": [
+      "给了数据示例",
+      "说明了问题所在",
+      "明确了想要的结果"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有示例", "check": "是否给了具体的数据示例？", "weight": 1},
+      {"name": "问题明确", "check": "是否说清了数据哪里有问题？", "weight": 1},
+      {"name": "目标清晰", "check": "是否说明了想要的结果格式？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「数据很乱」不给例子",
+      "不说要变成什么样",
+      "数据量不说明AI不知道用什么方法"
+    ]
+  },
+  "retry": {
+    "instruction": "试试给AI看几行实际的数据，让它知道问题在哪里，然后说清楚你想要的结果格式。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI清洗数据的关键是：给示例数据、说清问题、明确目标。这三点做到，AI就能给你具体的解决方案。",
+    "takeaway_card": "📋 用AI清洗数据\n━━━━━━━━━━\n✓ 给示例：让AI看到问题\n✓ 说问题：哪里乱\n✓ 定目标：要变成什么样\n✓ 选方法：公式还是脚本",
+    "next_skill_suggestion": "接下来建议学「用AI写公式」——Excel公式记不住？让AI帮你写。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个实际的数据问题，用AI帮你解决。"
+  }
+}

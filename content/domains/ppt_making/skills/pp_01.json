@@ -1,0 +1,67 @@
+{
+  "skill_id": "pp_01",
+  "domain": "ppt_making",
+  "level": 1,
+  "title": "用AI明确演示目标",
+  "meta": {
+    "what_user_learns": "用AI理清演示的核心目的，避免内容散乱",
+    "NOT_what_it_teaches": "不是教演示技巧，是教怎么用AI准备演示",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有那种「内容很多但不知道重点是什么」的情况？",
+    "follow_up_if_no_example": "比如做汇报、做方案、做分享，有没有觉得PPT做得很多但听众没记住什么？",
+    "assessment_criteria": ["是否有演示目标不清晰的困扰", "是否知道先定目标再做内容", "最常见的演示场景"]
+  },
+  "explain": {
+    "key_idea": "做演示最重要的是：你想让听众带走什么？AI可以帮你理清核心信息，确保所有内容都围绕一个目标。",
+    "teaching_points": [
+      "先定目标：听众听完要做什么决定？记住什么？",
+      "找到核心：用一句话说清你的主张",
+      "过滤内容：跟目标无关的全部砍掉"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做一个PPT。",
+    "good_prompt": "我要准备一个演示，帮我理清目标：\n\n主题：向领导汇报Q4营销方案\n听众：部门总监和市场VP（10分钟）\n背景：我们Q3业绩不达标，Q4需要追回来\n\n我的问题是：内容太多，不知道重点是什么\n\n请帮我：\n1. 找出这个演示的核心目标（听众听完要做什么决定？）\n2. 提炼一句话的核心主张\n3. 建议哪些内容必须讲，哪些可以略过",
+    "comparison_note": "坏提示词什么都没说。好提示词给了主题、听众、背景、困惑，AI能帮你有针对性地理清目标。"
+  },
+  "practice": {
+    "instruction": "想一个你最近要做或者正在准备的演示，用今天学到的方法让AI帮你明确核心目标。",
+    "what_user_does": "用户提供演示的背景信息",
+    "what_coach_does": "检查用户是否给了足够的信息让AI帮助",
+    "success_criteria": [
+      "说明了演示主题和听众",
+      "给出了背景或困惑",
+      "让AI帮找核心目标"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "背景完整", "check": "是否给了主题、听众、时间等基本信息？", "weight": 1},
+      {"name": "问题明确", "check": "是否说清了困惑或需要帮助的地方？", "weight": 1},
+      {"name": "有核心", "check": "AI输出的核心目标是否清晰可执行？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我做PPT」什么背景都不给",
+      "没说听众是谁",
+      "没说自己困惑在哪里"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：这个演示给谁看？你想让他们听完做什么？你现在最困惑的是什么？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI明确演示目标的关键是：告诉AI听众是谁、你想让他们做什么、你现在困惑什么。先有目标，再做内容。",
+    "takeaway_card": "📋 用AI明确演示目标\n━━━━━━━━━━\n✓ 定听众：给谁看、什么背景\n✓ 定目标：要他们做什么决定\n✓ 一句话核心：你的主张是什么\n✓ 砍内容：跟目标无关的全部去掉",
+    "next_skill_suggestion": "接下来建议学「用AI构建故事线」——有了目标，下一步是设计故事结构。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "准备一个演示前，用AI帮你明确核心目标。"
+  }
+}

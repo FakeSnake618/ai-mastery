@@ -1,0 +1,67 @@
+{
+  "skill_id": "pb_05",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "Few-shot示例",
+  "meta": {
+    "what_user_learns": "用范例校准AI的风格和质量，让输出更符合预期",
+    "NOT_what_it_teaches": "不是教如何创造示例",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_03", "pb_04"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有遇到过AI给出的答案风格完全不是你想要的情况？",
+    "follow_up_if_no_example": "想象你让AI写几条产品文案，你希望它们风格一致，你会怎么做？",
+    "assessment_criteria": ["是否意识到示例的作用", "是否知道如何给示例", "是否理解风格校准"]
+  },
+  "explain": {
+    "key_idea": "给AI看几个「标准答案」，它就能模仿这个标准来生成。这就是Few-shot（少样本学习）的力量。",
+    "teaching_points": [
+      "1-shot（一个示例）：告诉AI你要什么风格",
+      "3-shot（三个示例）：让AI稳定输出风格",
+      "示例要覆盖：格式、语气、长度、结构"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写几条咖啡店的宣传文案。",
+    "good_prompt": "帮我写3条咖啡店的宣传文案，参考以下风格：\n\n示例1：「早起的第一杯，是给自己的温柔。」\n示例2：「午后三点，一杯拿铁治愈忙碌。」\n示例3：「深夜加班，美式是我不说出口的坚持。」\n\n请按照这种简洁、有画面感、带一点情绪的风格来写。",
+    "comparison_note": "对比两个请求生成的文案风格差异"
+  },
+  "practice": {
+    "instruction": "选一个你需要批量生成的内容（文案、标题、回复模板等），用Few-shot方式给AI几个示例，让它模仿你的风格。",
+    "what_user_does": "用户写一个包含示例的提示词",
+    "what_coach_does": "评估示例是否有效，AI输出是否符合预期风格",
+    "success_criteria": [
+      "至少提供了2个示例",
+      "示例风格一致",
+      "AI输出与示例风格匹配"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "示例数量", "check": "是否提供了2个以上示例？", "weight": 1},
+      {"name": "示例质量", "check": "示例是否风格一致、质量高？", "weight": 1},
+      {"name": "指令明确", "check": "是否明确要求AI模仿示例？", "weight": 0.5}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "示例风格不一致",
+      "示例太少（只有1个）",
+      "没有明确说'参考示例'"
+    ]
+  },
+  "retry": {
+    "instruction": "再提供1-2个示例，确保风格一致，再试一次！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "Few-shot是让AI学习你风格的最快方式。记住：给2-3个高质量示例，AI就能模仿你的风格。",
+    "takeaway_card": "📋 Few-shot技巧\n━━━━━━━━━━\n✓ 1-shot：告诉AI你要什么\n✓ 3-shot：让AI稳定输出\n✓ 示例要覆盖：格式+语气+长度",
+    "next_skill_suggestion": "接下来建议学「迭代式对话」——如何通过多轮对话优化AI输出。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用Few-shot方式让AI生成3条风格一致的内容。"
+  }
+}

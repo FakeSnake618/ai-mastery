@@ -1,0 +1,67 @@
+{
+  "skill_id": "pp_04",
+  "domain": "ppt_making",
+  "level": 2,
+  "title": "用AI写标题",
+  "meta": {
+    "what_user_learns": "用AI帮你写出有吸引力的PPT标题",
+    "NOT_what_it_teaches": "不是教文案技巧，是教怎么让AI帮你写标题",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_03"]
+  },
+  "diagnose": {
+    "opening_question": "你写PPT标题的时候，是不是经常写「XX介绍」「关于XX」这种描述性标题？",
+    "follow_up_if_no_example": "比如「产品介绍」「项目汇报」，有没有觉得标题太无聊抓不住人？",
+    "assessment_criteria": ["是否有写标题的困扰", "是否知道标题要有主张", "最常做的PPT类型"]
+  },
+  "explain": {
+    "key_idea": "好标题要有「主张」——不是描述内容，而是传递观点。AI可以帮你想出多个标题方案让你选。",
+    "teaching_points": [
+      "有主张：不是「销售数据」，而是「销售增长30%的秘密」",
+      "有利益：听众能从中得到什么",
+      "有悬念：让人想知道更多"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个PPT标题。",
+    "good_prompt": "帮我想几个PPT标题：\n\nPPT内容：\n- 向客户介绍我们的营销方案\n- 核心卖点：能帮客户降低30%获客成本\n- 客户痛点：现在获客太贵了\n\n听众：客户的市场总监\n\n请给我5个标题方案：\n1. 2个数据驱动的标题（带数字的）\n2. 2个问题式标题（引发好奇的）\n3. 1个直接利益式标题\n\n每个标题请说明为什么有效。",
+    "comparison_note": "坏提示词什么都没说。好提示词给了内容、听众、想要的标题类型，AI能给出多个可选的好标题。"
+  },
+  "practice": {
+    "instruction": "想一个你最近要做或者正在做的PPT，用今天学到的方法让AI帮你写几个标题方案。",
+    "what_user_does": "用户提供PPT内容让AI写标题",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "说明了PPT的核心内容",
+      "给了听众信息",
+      "要求了多个方案"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "内容清晰", "check": "是否说清了PPT要讲什么？", "weight": 1},
+      {"name": "有听众", "check": "是否说了给谁看？", "weight": 1},
+      {"name": "有选择", "check": "是否要求AI给多个方案？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我写标题」不说内容",
+      "没说听众是谁",
+      "只要一个方案没有选择余地"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你的PPT核心观点是什么？给谁看？要几个方案让你选？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写标题的关键是：给核心内容、说听众是谁、要多个方案。好标题要有主张、有利益、有悬念。",
+    "takeaway_card": "📋 用AI写标题\n━━━━━━━━━━\n✓ 有主张：观点不是描述\n✓ 有利益：听众能得到什么\n✓ 有悬念：让人想继续看\n✓ 多方案：选最好的",
+    "next_skill_suggestion": "接下来建议学「用AI做视觉排版」——标题好了，版面也要好看。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做PPT时，让AI帮你写几个标题方案。"
+  }
+}

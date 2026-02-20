@@ -1,0 +1,67 @@
+{
+  "skill_id": "pb_09",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "隐私与脱敏",
+  "meta": {
+    "what_user_learns": "安全使用AI：脱敏、最小披露、边界",
+    "NOT_what_it_teaches": "不是教网络安全",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "你在使用AI时，有没有输入过敏感信息（姓名、电话、公司机密等）？",
+    "follow_up_if_no_example": "如果你需要让AI帮你处理客户数据，你会怎么做？",
+    "assessment_criteria": ["是否有隐私意识", "是否知道脱敏方法", "是否了解AI数据使用"]
+  },
+  "explain": {
+    "key_idea": "输入AI的信息可能被用于训练或存储。敏感信息要脱敏，只给AI完成任务所需的最少信息。",
+    "teaching_points": [
+      "脱敏：用【姓名】【公司】等占位符替代真实信息",
+      "最小披露：只给AI完成任务需要的信息",
+      "边界：机密、客户数据、个人隐私不输入公共AI"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一封邮件给张三（zhangsan@company.com），告诉他他的订单号202401001已经发货了，快递单号是SF1234567890。",
+    "good_prompt": "帮我写一封订单发货通知邮件。\n\n模板：\n- 收件人：【客户姓名】\n- 订单号：【订单号】\n- 快递公司：【快递公司】\n- 快递单号：【快递单号】\n\n写完后，我再填入真实信息。",
+    "comparison_note": "对比两个提示词的隐私风险"
+  },
+  "practice": {
+    "instruction": "想一个你平时会用AI处理的任务，检查其中是否有敏感信息需要脱敏。如果有，重新写一个脱敏版的提示词。",
+    "what_user_does": "用户识别敏感信息并脱敏",
+    "what_coach_does": "检查是否有遗漏的敏感信息",
+    "success_criteria": [
+      "识别出所有敏感信息",
+      "使用占位符或通用描述替代",
+      "任务仍能正常完成"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "敏感识别", "check": "是否识别出所有敏感信息？", "weight": 1},
+      {"name": "脱敏方法", "check": "脱敏是否彻底且不影响任务？", "weight": 1},
+      {"name": "最小披露", "check": "是否只给了必要信息？", "weight": 0.5}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "遗漏了某些敏感信息",
+      "脱敏过度导致任务无法完成",
+      "完全没有脱敏意识"
+    ]
+  },
+  "retry": {
+    "instruction": "再检查一下，有没有遗漏的敏感信息？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "安全使用AI是每个用户的责任。记住：敏感信息要脱敏，只给最小必要信息，机密数据不要输入公共AI。",
+    "takeaway_card": "📋 隐私保护原则\n━━━━━━━━━━\n✓ 脱敏：用占位符替代真实信息\n✓ 最小披露：只给必要信息\n✓ 边界：机密不入公共AI\n✓ 定期检查：养成习惯",
+    "next_skill_suggestion": "接下来建议学「工具化工作流」——用Plan-Act-Check处理复杂任务。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "检查最近3次AI对话，看是否有敏感信息需要脱敏。"
+  }
+}

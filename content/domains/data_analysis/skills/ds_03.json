@@ -1,0 +1,67 @@
+{
+  "skill_id": "ds_03",
+  "domain": "data_analysis",
+  "level": 2,
+  "title": "用AI做透视分析",
+  "meta": {
+    "what_user_learns": "用AI帮你设计数据透视分析，从数据中找洞察",
+    "NOT_what_it_teaches": "不是教数据分析方法，是教怎么让AI帮你分析",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_02"]
+  },
+  "diagnose": {
+    "opening_question": "你面对一堆数据的时候，有没有不知道「从哪个角度分析」的经历？",
+    "follow_up_if_no_example": "比如拿到销售数据、用户数据，不知道怎么看才能找出有用的信息？",
+    "assessment_criteria": ["是否有数据分析需求", "是否知道透视分析", "最常分析的数据类型"]
+  },
+  "explain": {
+    "key_idea": "透视分析就是「切蛋糕」——从不同角度看数据。AI可以帮你设计分析维度，找出有意义的对比。",
+    "teaching_points": [
+      "维度：按什么切分（时间、地区、产品、人群）",
+      "指标：看什么数字（数量、金额、比率）",
+      "对比：跟什么比（同比、环比、目标、竞品）"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我分析一下数据。",
+    "good_prompt": "帮我设计一个数据分析方案：\n\n数据情况：\n- 销售数据表：日期、产品、地区、销量、金额\n- 时间范围：2024年1月-12月\n- 产品：A、B、C三种\n- 地区：华东、华南、华北、西部\n\n分析目标：\n1. 找出销量下滑的原因\n2. 为明年的销售策略提供依据\n\n请给我：\n1. 建议的分析维度和指标\n2. 需要做的对比分析\n3. 可能需要的数据透视表结构\n4. 图表展示建议",
+    "comparison_note": "坏提示词什么都没说。好提示词给了数据结构、时间范围、分析目标，AI能给出具体的分析方案。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中需要分析的数据，用今天学到的方法让AI帮你设计分析方案。",
+    "what_user_does": "用户提供数据情况让AI设计分析方案",
+    "what_coach_does": "检查用户是否给了数据背景和分析目标",
+    "success_criteria": [
+      "说明了数据结构",
+      "给了分析目标",
+      "说明了数据范围"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "数据清晰", "check": "是否说清了有哪些数据？", "weight": 1},
+      {"name": "目标明确", "check": "是否说明了分析要解决什么问题？", "weight": 1},
+      {"name": "可执行", "check": "AI的方案是否可以落地执行？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「分析数据」不说有什么数据",
+      "没说分析要解决什么问题",
+      "数据描述太模糊AI无法给出具体建议"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你有哪些数据字段？想解决什么问题？数据量大概多少？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做透视分析的关键是：说清数据结构、明确分析目标。AI会帮你设计维度、指标、对比方案。",
+    "takeaway_card": "📋 用AI做透视分析\n━━━━━━━━━━\n✓ 说数据：有哪些字段\n✓ 定目标：要解决什么问题\n✓ 要维度：从哪些角度切\n✓ 要对比：跟什么比较",
+    "next_skill_suggestion": "接下来建议学「用AI选图表讲故事」——数据要可视化才有说服力。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个数据分析需求，让AI帮你设计方案。"
+  }
+}

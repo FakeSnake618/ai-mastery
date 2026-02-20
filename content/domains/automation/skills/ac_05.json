@@ -1,0 +1,67 @@
+{
+  "skill_id": "ac_05",
+  "domain": "automation",
+  "level": 2,
+  "title": "用AI调用API",
+  "meta": {
+    "what_user_learns": "用AI帮你写调用外部API的代码",
+    "NOT_what_it_teaches": "不是教API开发，是教怎么让AI帮你写API调用代码",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_04"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有想过从某个网站或服务自动获取数据？",
+    "follow_up_if_no_example": "比如自动获取天气、股票、新闻，或者调用某个工具的API？",
+    "assessment_criteria": ["是否有调用API的需求", "是否有编程基础", "想调用什么类型的API"]
+  },
+  "explain": {
+    "key_idea": "API就是程序之间对话的方式。AI可以帮你写调用API的代码，你只需要：说清要调什么、要什么数据、用什么语言。",
+    "teaching_points": [
+      "API地址：要调用的接口URL",
+      "参数：需要传什么信息",
+      "返回：会得到什么数据"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我调用一个API。",
+    "good_prompt": "帮我写一段Python代码调用API：\n\n需求：获取北京的实时天气数据\n\nAPI信息（假设）：\n- 接口地址：https://api.weather.com/v1/current\n- 需要的参数：city（城市名）、appid（密钥）\n- 我的appid：abc123\n- 返回格式：JSON，包含温度、湿度、天气状况\n\n请帮我：\n1. 写完整的调用代码\n2. 解析返回的JSON数据\n3. 把温度、湿度、天气状况打印出来\n4. 添加错误处理（网络失败、返回异常等）",
+    "comparison_note": "坏提示词什么都没说。好提示词给了API地址、参数、密钥、返回格式、期望输出，AI能写出可用的代码。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中可能需要调用的API（或者想象一个），用今天学到的方法让AI帮你写调用代码。",
+    "what_user_does": "用户描述API需求让AI写代码",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "说明了API的基本信息",
+      "给了需要的参数",
+      "说明了期望的输出"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "API信息", "check": "是否提供了API的基本信息？", "weight": 1},
+      {"name": "参数清晰", "check": "是否说明了需要传什么参数？", "weight": 1},
+      {"name": "可执行", "check": "AI的代码是否可以直接用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我调用API」不说哪个API",
+      "不给参数和密钥信息",
+      "没说要怎么处理返回的数据"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要调用什么API？需要传什么参数？返回什么数据？你想要怎么处理？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI调用API的关键是：提供API信息、说明参数、描述期望输出。AI会帮你写出完整的调用代码。",
+    "takeaway_card": "📋 用AI调用API\n━━━━━━━━━━\n✓ 给地址：API的URL\n✓ 说参数：要传什么\n✓ 提密钥：认证信息\n✓ 处理返回：怎么用返回的数据",
+    "next_skill_suggestion": "接下来建议学「用AI处理数据」——拿到数据后怎么处理。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个需要调用API的场景，让AI帮你写代码。"
+  }
+}

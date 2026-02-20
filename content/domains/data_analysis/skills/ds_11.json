@@ -1,0 +1,68 @@
+{
+  "skill_id": "ds_11",
+  "domain": "data_analysis",
+  "level": 3,
+  "title": "用AI做用户分群分析",
+  "meta": {
+    "what_user_learns": "用AI帮你把用户分类并理解不同群体",
+    "NOT_what_it_teaches": "不是教用户画像，是教怎么让AI帮你做分群",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_10"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有需要「把用户分类」的情况？有没有觉得「用户很不一样但不知道怎么分」？",
+    "follow_up_if_no_example": "比如想给不同用户推不同产品？想找出高价值客户？想分析流失用户特点？",
+    "assessment_criteria": ["是否有用户分群需求", "用户的规模和类型", "分群的业务目的"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你做用户分群：根据特征把用户分组、分析每群特点、给出策略建议。关键是：说特征、说目的、要洞察。",
+    "teaching_points": [
+      "分群维度：用什么标准分类",
+      "群体特征：每群有什么特点",
+      "行为差异：不同群体有什么不同",
+      "策略建议：怎么对待不同群体"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做用户分群。",
+    "good_prompt": "帮我分析用户分群：\n\n业务背景：\n- 产品：在线教育平台\n- 用户：1万付费用户\n- 目的：提高续费率\n\n用户数据（我有）：\n- 注册时间\n- 付费金额\n- 学习时长\n- 课程完成率\n- 最近登录时间\n\n我想知道：\n1. 应该用什么维度分群？\n2. 分成几群比较合适？\n3. 每群用户有什么特点？\n4. 哪些群体续费风险高？\n5. 对不同群体应该用什么策略？",
+    "comparison_note": "坏提示词什么都没说。好提示词给了业务背景、数据、目的，AI能给出有价值的分群建议。"
+  },
+  "practice": {
+    "instruction": "想一个你需要分群分析的场景（用户、客户、产品等），用今天学到的方法让AI帮你分析。",
+    "what_user_does": "用户描述分群需求让AI分析",
+    "what_coach_does": "检查用户是否给了业务背景和数据",
+    "success_criteria": [
+      "说明了业务背景和目的",
+      "列出了可用的数据字段",
+      "说了想了解什么"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "背景清晰", "check": "是否说清了业务场景？", "weight": 1},
+      {"name": "有数据", "check": "是否说了有哪些数据？", "weight": 1},
+      {"name": "有目的", "check": "是否说了分群要解决什么问题？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我分群」不说业务背景",
+      "没说有哪些数据可用",
+      "没说分群的目的"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你的业务是什么？有哪些用户数据？分群想解决什么问题？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做用户分群的关键是：说业务、说数据、说目的。好的分群让策略更精准。",
+    "takeaway_card": "📋 用AI做用户分群分析\n━━━━━━━━━━\n✓ 说业务：什么场景\n✓ 说数据：有什么字段\n✓ 说目的：解决什么问题\n✓ 要策略：不同群体怎么办",
+    "next_skill_suggestion": "接下来建议学「用AI做数据故事化」——把数据讲成故事。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要理解不同用户群体时，让AI帮你分群分析。"
+  }
+}

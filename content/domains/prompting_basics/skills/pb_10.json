@@ -1,0 +1,68 @@
+{
+  "skill_id": "pb_10",
+  "domain": "prompting_basics",
+  "level": 3,
+  "title": "工具化工作流",
+  "meta": {
+    "what_user_learns": "用Plan-Act-Check框架处理复杂任务",
+    "NOT_what_it_teaches": "不是教项目管理",
+    "time_estimate": "8-10分钟",
+    "prerequisite_skills": ["pb_06", "pb_07"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有遇到过复杂任务，让AI帮忙但效果不好的情况？",
+    "follow_up_if_no_example": "想象你要让AI帮你策划一个完整的活动，你会怎么做？",
+    "assessment_criteria": ["是否有拆分任务的意识", "是否知道分步执行", "是否有检查习惯"]
+  },
+  "explain": {
+    "key_idea": "复杂任务不要一次丢给AI，而是用Plan-Act-Check框架：先规划、再执行、最后检查。",
+    "teaching_points": [
+      "Plan：让AI先出计划，你审核",
+      "Act：分步执行，每步确认",
+      "Check：完成后整体检查，必要时迭代"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我策划一个公司年会活动。",
+    "good_prompt": "【第一步：Plan】\n我要策划一个50人的公司年会活动，预算5万元，时间是1月底。\n请先给我一个活动策划大纲，包括：\n1. 活动主题建议（3个）\n2. 大致流程安排\n3. 预算分配建议\n\n大纲确认后，我们再逐步细化每个环节。",
+    "comparison_note": "对比一次到位vs分步执行的效果和可控性"
+  },
+  "practice": {
+    "instruction": "选一个你正在面对的复杂任务（活动策划、项目方案、报告撰写等），用Plan-Act-Check框架与AI协作。",
+    "what_user_does": "用户实践Plan-Act-Check框架",
+    "what_coach_does": "观察并指导分步执行过程",
+    "success_criteria": [
+      "先让AI出计划",
+      "审核并确认计划",
+      "分步执行并检查"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "规划阶段", "check": "是否先让AI出计划？", "weight": 1},
+      {"name": "审核确认", "check": "是否审核并确认计划？", "weight": 1},
+      {"name": "分步执行", "check": "是否分步执行而非一次到位？", "weight": 1},
+      {"name": "检查迭代", "check": "是否进行检查和必要的迭代？", "weight": 0.5}
+    ],
+    "mastery_threshold": "4项中满足3项",
+    "common_mistakes": [
+      "一次把所有要求丢给AI",
+      "没有审核AI的计划",
+      "不检查就接受结果"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把任务拆分成更小的步骤，一步一步来！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "Plan-Act-Check是处理复杂任务的利器。记住：先规划再执行，每步确认，最后检查。",
+    "takeaway_card": "📋 Plan-Act-Check框架\n━━━━━━━━━━\n✓ Plan：让AI出计划，你审核\n✓ Act：分步执行，每步确认\n✓ Check：整体检查，必要时迭代\n\n复杂任务 = 简单步骤的有序组合",
+    "next_skill_suggestion": "恭喜你完成了提示词基础的核心技能！建议继续学习职场写作AI领域。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用一个复杂任务实践Plan-Act-Check框架。"
+  }
+}

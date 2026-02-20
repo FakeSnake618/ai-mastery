@@ -1,0 +1,67 @@
+{
+  "skill_id": "la_04",
+  "domain": "learning",
+  "level": 2,
+  "title": "用AI出练习题",
+  "meta": {
+    "what_user_learns": "用AI根据知识点生成练习题，检验学习效果",
+    "NOT_what_it_teaches": "不是教出题技巧，是教怎么让AI帮你出题",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_03"]
+  },
+  "diagnose": {
+    "opening_question": "你学完一个知识点后，有没有方式检验自己是否真的掌握了？",
+    "follow_up_if_no_example": "比如看完书、上完课，有没有做练习来检验？还是觉得自己会了就算？",
+    "assessment_criteria": ["是否有练习检验的习惯", "是否知道AI可以出题", "最想检验的知识类型"]
+  },
+  "explain": {
+    "key_idea": "练习是检验理解的最好方式。AI可以根据任何知识点出题，你只需要：给它知识点、说题型、说难度。",
+    "teaching_points": [
+      "知识点：要考什么内容",
+      "题型：选择题、填空题、简答题、场景题",
+      "难度：基础回忆、理解应用、综合分析"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我出几道题。",
+    "good_prompt": "帮我出5道练习题：\n\n知识点：Excel的VLOOKUP函数\n学习目标：能正确使用VLOOKUP进行数据查找\n\n要求：\n1. 3道选择题 + 2道操作题\n2. 难度：2道基础、2道中等、1道较难\n3. 选择题要有4个选项和解析\n4. 操作题要给出数据示例和期望结果\n\n场景：工作表中用VLOOKUP查找员工信息",
+    "comparison_note": "坏提示词什么都没说。好提示词给了知识点、题型、难度、数量、场景，AI能出有针对性的练习题。"
+  },
+  "practice": {
+    "instruction": "选一个你最近学过的知识点，让AI帮你出几道练习题检验一下。",
+    "what_user_does": "用户提供知识点让AI出练习题",
+    "what_coach_does": "检查用户是否给了足够的出题要求",
+    "success_criteria": [
+      "提供了具体的知识点",
+      "说明了题型和难度",
+      "给了应用场景"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "知识点明确", "check": "是否说清了要考什么？", "weight": 1},
+      {"name": "题型要求", "check": "是否说明了题型和难度？", "weight": 1},
+      {"name": "有场景", "check": "是否给了实际应用场景？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "知识点太宽泛AI不知道重点",
+      "没说题型AI可能出不合适的题",
+      "没给场景题目可能太抽象"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要考哪个具体知识点？要什么题型？难度要怎样？什么场景下用？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI出练习题的关键是：给知识点、定题型、说难度、给场景。有针对性的练习才能真正检验理解。",
+    "takeaway_card": "📋 用AI出练习题\n━━━━━━━━━━\n✓ 定知识点：考什么\n✓ 定题型：选择/填空/简答\n✓ 定难度：基础/中等/难\n✓ 给场景：实际应用背景",
+    "next_skill_suggestion": "接下来建议学「用AI做错题本」——做错的题才是学习重点。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "学完新知识后，让AI出几道题检验一下。"
+  }
+}

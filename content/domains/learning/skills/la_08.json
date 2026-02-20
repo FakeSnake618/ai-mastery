@@ -1,0 +1,67 @@
+{
+  "skill_id": "la_08",
+  "domain": "learning",
+  "level": 2,
+  "title": "用AI做阅读笔记",
+  "meta": {
+    "what_user_learns": "用AI帮你整理阅读笔记，把书/文章内容变成自己的知识",
+    "NOT_what_it_teaches": "不是教阅读方法，是教怎么让AI帮你做笔记",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_07"]
+  },
+  "diagnose": {
+    "opening_question": "你读完书或文章后，有没有做过笔记？有没有「读了很多但记不住」的感觉？",
+    "follow_up_if_no_example": "比如看完一本书，过几天就忘光了？或者读了很多文章但没有体系？",
+    "assessment_criteria": ["是否有做笔记的习惯", "是否觉得读书记不住", "最常读的内容类型"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你把阅读内容整理成结构化笔记。关键是：给原文或摘要、说你想关注什么、要什么格式的笔记。",
+    "teaching_points": [
+      "核心观点：作者想说什么",
+      "关键论据：怎么支撑观点的",
+      "我的思考：和我有什么关系"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做笔记。",
+    "good_prompt": "帮我把这段内容整理成阅读笔记：\n\n原文片段：\n「研究表明，间隔重复是最有效的记忆方法。原理是：在快要忘记的时候复习，大脑会把信息标记为重要。最佳间隔是：第一次1天后，第二次3天后，第三次7天后，之后逐渐延长。关键是要在「稍微有点想不起来」的时候复习，而不是完全忘了再复习。」\n\n我想要：\n1. 提取核心观点\n2. 列出关键要点\n3. 写出可以怎么应用\n4. 生成一张方便复习的笔记卡片\n\n格式：简洁、方便日后复习",
+    "comparison_note": "坏提示词什么都没说。好提示词给了原文、想要的输出、格式要求，AI能整理出有用的笔记。"
+  },
+  "practice": {
+    "instruction": "找一段你最近读过的内容（书、文章、报告都行），用今天学到的方法让AI帮你做笔记。",
+    "what_user_does": "用户提供阅读内容让AI做笔记",
+    "what_coach_does": "检查用户是否给了原文和期望",
+    "success_criteria": [
+      "提供了原文或摘要",
+      "说明了想要什么样的笔记",
+      "说了用途（复习、分享等）"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有原文", "check": "是否给了需要整理的内容？", "weight": 1},
+      {"name": "有要求", "check": "是否说了想要什么格式的笔记？", "weight": 1},
+      {"name": "有用", "check": "AI的笔记是否方便日后使用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我做笔记」不给内容",
+      "没说想要什么格式",
+      "没想好笔记用来干什么"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把内容给AI，然后说：我想整理成什么样、以后怎么用。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做阅读笔记的关键是：给内容、说格式、想用途。好笔记不只是摘抄，还有自己的思考。",
+    "takeaway_card": "📋 用AI做阅读笔记\n━━━━━━━━━━\n✓ 提观点：作者想说什么\n✓ 找要点：关键论据是什么\n✓ 加思考：和我有什么关系\n✓ 方复习：格式要便于回顾",
+    "next_skill_suggestion": "接下来建议学「用AI备考策略」——考试复习也能用AI。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "读完内容后，用AI帮你整理笔记。"
+  }
+}

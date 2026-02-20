@@ -1,0 +1,67 @@
+{
+  "skill_id": "pp_05",
+  "domain": "ppt_making",
+  "level": 2,
+  "title": "用AI做视觉排版",
+  "meta": {
+    "what_user_learns": "用AI给你PPT排版建议",
+    "NOT_what_it_teaches": "不是教设计，是教怎么让AI给你排版建议",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_04"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有觉得内容有了但版面不好看？",
+    "follow_up_if_no_example": "比如文字太多不知道怎么排、图片不知道放哪、配色感觉很乱？",
+    "assessment_criteria": ["是否有排版困扰", "是否知道基本的排版原则", "最常用的PPT风格"]
+  },
+  "explain": {
+    "key_idea": "AI可以给你排版建议：布局结构、配色方案、字体搭配。你只需要告诉它内容类型和风格偏好。",
+    "teaching_points": [
+      "布局：信息怎么分布、重点放哪",
+      "留白：不要塞满，有呼吸感",
+      "一致：整份PPT风格要统一"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我排版PPT。",
+    "good_prompt": "给我一个PPT页面的排版建议：\n\n页面内容：\n- 标题：Q3销售业绩回顾\n- 核心数据：销售额同比增长25%\n- 3个支撑要点：\n  1. 新客户增长200家\n  2. 老客户复购率提升15%\n  3. 平均客单价提高10%\n\n页面风格：商务、简洁、专业\n公司有品牌色：深蓝色（#1e3a5f）\n\n请告诉我：\n1. 这个页面的布局建议（内容怎么排）\n2. 配色方案（用哪些颜色搭配）\n3. 视觉层次（什么信息最突出）\n4. 可以加什么图表或图标",
+    "comparison_note": "坏提示词什么都没说。好提示词给了内容、风格、品牌色、期望建议，AI能给出实用的排版方案。"
+  },
+  "practice": {
+    "instruction": "想一个你最近做的PPT页面，用今天学到的方法让AI给你排版建议。",
+    "what_user_does": "用户提供PPT内容让AI给排版建议",
+    "what_coach_does": "检查用户是否给了内容和风格信息",
+    "success_criteria": [
+      "提供了页面内容",
+      "说明了风格偏好",
+      "给了具体的排版问题"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "内容清晰", "check": "是否说清了页面要放什么？", "weight": 1},
+      {"name": "有风格", "check": "是否说了想要什么风格？", "weight": 1},
+      {"name": "建议实用", "check": "AI的建议是否可以落地？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我排版」不说内容",
+      "没说风格偏好",
+      "内容太多AI无法给出合理建议"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你这页要放什么内容？想要什么风格？有什么品牌要求？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做视觉排版的关键是：给内容、说风格、问具体问题。好的排版让信息更易读。",
+    "takeaway_card": "📋 用AI做视觉排版\n━━━━━━━━━━\n✓ 给内容：这页要放什么\n✓ 说风格：商务/活泼/简约\n✓ 有约束：品牌色/模板\n✓ 问具体：布局/配色/层次",
+    "next_skill_suggestion": "接下来建议学「用AI做图表页」——数据可视化很重要。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做PPT时，让AI给你排版建议。"
+  }
+}

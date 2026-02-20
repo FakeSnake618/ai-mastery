@@ -1,0 +1,67 @@
+{
+  "skill_id": "la_06",
+  "domain": "learning",
+  "level": 2,
+  "title": "用AI做学习计划",
+  "meta": {
+    "what_user_learns": "用AI帮你制定可执行的学习计划",
+    "NOT_what_it_teaches": "不是教时间管理，是教怎么让AI帮你做计划",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_05"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有制定过学习计划，但最后没坚持下来的情况？",
+    "follow_up_if_no_example": "比如报了课但没看完、买了书但没读、定了目标但忘了执行？",
+    "assessment_criteria": ["是否有制定计划的习惯", "计划失败的原因", "最想学的东西"]
+  },
+  "explain": {
+    "key_idea": "好的学习计划要具体、可执行、有弹性。AI可以帮你把大目标拆成每天的小任务，考虑你的时间限制。",
+    "teaching_points": [
+      "具体：每天做什么、做多长时间",
+      "可执行：难度适中、能完成",
+      "有弹性：留出机动时间应对意外"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做一个学习计划。",
+    "good_prompt": "帮我做一个学习计划：\n\n学习目标：3个月内学会用Python做数据分析\n当前基础：会Excel，完全不会编程\n可用时间：工作日每天30分钟，周末每天2小时\n偏好方式：先学基础，再做小项目\n\n请给我：\n1. 按周划分的学习计划（12周）\n2. 每周的学习重点和任务\n3. 2-3个可以动手做的小项目\n4. 每周的检验方式（怎么知道自己学会了）\n\n注意：计划要具体可执行，不要太空泛",
+    "comparison_note": "坏提示词什么都没说。好提示词给了目标、基础、时间、偏好、期望输出，AI能做出可执行的计划。"
+  },
+  "practice": {
+    "instruction": "想一个你想学的东西，用今天学到的方法让AI帮你做一个具体的学习计划。",
+    "what_user_does": "用户提供学习目标让AI做计划",
+    "what_coach_does": "检查用户是否给了时间和基础信息",
+    "success_criteria": [
+      "给了具体的学习目标",
+      "说明了可用时间",
+      "说明了当前基础"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "目标具体", "check": "是否说清了想学会什么？", "weight": 1},
+      {"name": "有时间", "check": "是否说了每周能投入多少时间？", "weight": 1},
+      {"name": "可执行", "check": "AI的计划是否具体可执行？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "目标太模糊「我想学Python」",
+      "不说自己有多少时间",
+      "计划太空没有具体任务"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你想学会什么具体技能？每周有多少时间？现在会什么？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做学习计划的关键是：目标具体、时间明确、任务可执行。好计划是能坚持的计划。",
+    "takeaway_card": "📋 用AI做学习计划\n━━━━━━━━━━\n✓ 目标具体：学会什么、到什么程度\n✓ 时间明确：每周能投入多少\n✓ 任务具体：每天做什么\n✓ 有检验：怎么知道学会了",
+    "next_skill_suggestion": "接下来建议学「用AI做间隔复习」——学了不忘才是真学会。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用AI帮你做一个学习计划。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "skill_id": "ac_06",
+  "domain": "automation",
+  "level": 2,
+  "title": "用AI处理数据",
+  "meta": {
+    "what_user_learns": "用AI帮你写数据处理脚本",
+    "NOT_what_it_teaches": "不是教数据处理技术，是教怎么让AI帮你写处理代码",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_05"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有需要处理大量数据的情况？",
+    "follow_up_if_no_example": "比如合并多个表格、转换数据格式、清洗脏数据，手动做太慢？",
+    "assessment_criteria": ["是否有数据处理需求", "数据量大小", "最常做的处理操作"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你写数据处理代码。关键是：说清数据格式、要做什么转换、输出要什么样子。",
+    "teaching_points": [
+      "输入格式：数据长什么样、从哪来",
+      "处理逻辑：要做什么转换",
+      "输出格式：结果要什么样子、存到哪"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我处理数据。",
+    "good_prompt": "帮我写一个Python脚本处理数据：\n\n输入数据：\n- 来源：D:/data/sales_2024.csv\n- 格式：CSV，包含 date, product, region, amount 四列\n- 数据量：约10000行\n\n要做的处理：\n1. 按月份汇总销售额\n2. 按地区分组\n3. 计算每个地区每月的销售占比\n4. 筛选出销售额大于10万的记录\n\n输出要求：\n- 保存为Excel：D:/output/summary.xlsx\n- 包含2个sheet：月度汇总、地区占比\n- 加上表头格式（加粗、背景色）\n\n请写完整的代码并加上注释。",
+    "comparison_note": "坏提示词什么都没说。好提示词给了输入格式、处理逻辑、输出要求，AI能写出可直接用的代码。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中需要处理的数据任务，用今天学到的方法让AI帮你写处理脚本。",
+    "what_user_does": "用户描述数据处理需求让AI写代码",
+    "what_coach_does": "检查用户是否给了输入输出信息",
+    "success_criteria": [
+      "说明了输入数据格式",
+      "描述了要做的处理",
+      "说明了输出要求"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "输入清晰", "check": "是否说清了数据来源和格式？", "weight": 1},
+      {"name": "处理明确", "check": "是否说清了要做什么处理？", "weight": 1},
+      {"name": "可执行", "check": "AI的代码是否可以直接用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我处理数据」不说什么数据",
+      "处理逻辑描述不清晰",
+      "没说输出要什么格式"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你的数据在哪、什么格式？要做什么处理？结果要保存成什么样？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI处理数据的关键是：说输入格式、描述处理逻辑、定输出格式。越具体，代码越可用。",
+    "takeaway_card": "📋 用AI处理数据\n━━━━━━━━━━\n✓ 说输入：数据从哪来、什么格式\n✓ 说处理：要做什么转换\n✓ 说输出：结果存哪、什么格式\n✓ 加注释：让代码可维护",
+    "next_skill_suggestion": "接下来建议学「用AI设定时任务」——让程序自动跑。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个数据处理需求，让AI帮你写代码。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "skill_id": "pb_07",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "自检清单/Rubric",
+  "meta": {
+    "what_user_learns": "让AI按标准自检再交付，提高输出质量",
+    "NOT_what_it_teaches": "不是教如何人工检查",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_04"]
+  },
+  "diagnose": {
+    "opening_question": "你收到AI生成的内容后，通常会检查哪些方面？",
+    "follow_up_if_no_example": "如果你让AI写一封商务邮件，你会检查什么？",
+    "assessment_criteria": ["是否有检查习惯", "是否知道检查要点", "是否可以让AI自检"]
+  },
+  "explain": {
+    "key_idea": "与其人工检查，不如让AI自己检查。给它一个检查清单（Rubric），让它在输出前先自检。",
+    "teaching_points": [
+      "Rubric = 评分标准 + 检查项",
+      "让AI输出前先过一遍检查清单",
+      "不符合标准的让AI自己修改"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一封商务邮件。",
+    "good_prompt": "帮我写一封商务邮件，在输出前请按以下清单自检：\n\n【自检清单】\n1. 主题行是否清晰说明了邮件目的？\n2. 开头是否有适当的问候？\n3. 正文是否结构清晰、分段合理？\n4. 是否有明确的行动呼吁？\n5. 语气是否专业礼貌？\n6. 是否没有错别字和语法错误？\n\n如有不符合项，请修改后再输出。",
+    "comparison_note": "对比有无自检清单的输出质量差异"
+  },
+  "practice": {
+    "instruction": "选一个你经常需要生成的内容类型，制定一个5-8项的自检清单，让AI在输出前先自检。",
+    "what_user_does": "用户创建自检清单并测试效果",
+    "what_coach_does": "评估清单是否全面、可执行",
+    "success_criteria": [
+      "清单有5-8个检查项",
+      "检查项具体可检验",
+      "AI输出质量明显提升"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "清单完整性", "check": "是否覆盖了主要检查点？", "weight": 1},
+      {"name": "检查项具体", "check": "是否可以明确判断通过/不通过？", "weight": 1},
+      {"name": "效果提升", "check": "AI是否按要求自检并修改？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "检查项太模糊（'写得好不好'）",
+      "检查项太多（超过10项）",
+      "没有要求AI不符合就修改"
+    ]
+  },
+  "retry": {
+    "instruction": "优化你的自检清单，让每个检查项都能明确判断！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "自检清单是提高AI输出质量的利器。给它明确的检查标准，让AI在输出前先自检，你只需验收即可。",
+    "takeaway_card": "📋 自检清单设计原则\n━━━━━━━━━━\n✓ 5-8个检查项为宜\n✓ 每项可明确判断\n✓ 要求AI不符合就修改\n✓ 定期更新清单",
+    "next_skill_suggestion": "接下来建议学「事实核查意识」——区分AI输出中的事实与推测。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "为一个常用任务创建自检清单并使用。"
+  }
+}

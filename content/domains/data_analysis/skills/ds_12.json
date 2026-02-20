@@ -1,0 +1,68 @@
+{
+  "skill_id": "ds_12",
+  "domain": "data_analysis",
+  "level": 3,
+  "title": "用AI做数据故事化",
+  "meta": {
+    "what_user_learns": "用AI帮你把数据变成能打动人的故事",
+    "NOT_what_it_teaches": "不是教演讲技巧，是教怎么让AI帮你讲数据故事",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_11"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有需要「用数据说服别人」的情况？有没有觉得「数据很好但别人听不进去」？",
+    "follow_up_if_no_example": "比如汇报时领导听不进去？提案时客户不买账？数据很多但传达不出重点？",
+    "assessment_criteria": ["是否有数据呈现需求", "听众是谁", "最想说服的场景"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你把数据变成故事：找出核心信息、设计叙事结构、让数据有温度。关键是：说听众、说目的、让AI帮你讲故事。",
+    "teaching_points": [
+      "核心信息：一个最想传达的点",
+      "叙事结构：怎么铺垫、展开、收尾",
+      "情感连接：让数据和人相关",
+      "行动呼吁：听完要做什么"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做个数据汇报。",
+    "good_prompt": "帮我把这组数据变成一个能打动老板的故事：\n\n数据：\n- 我们的新功能上线1个月\n- 日活用户从1万涨到3万（增长200%）\n- 用户满意度从3.5分涨到4.6分\n- 客服投诉下降了40%\n\n听众：\n- 公司CEO，关心业务增长\n- 时间：只有5分钟\n- 目的：争取更多资源继续优化\n\n请帮我：\n1. 设计一个5分钟的叙事结构\n2. 找出最打动人的核心信息\n3. 把数据变成有画面感的表达\n4. 加一个让人印象深刻的结尾\n5. 准备应对可能的质疑",
+    "comparison_note": "坏提示词什么都没说。好提示词给了数据、听众、目的、时间，AI能帮你设计打动人的数据故事。"
+  },
+  "practice": {
+    "instruction": "想一个你需要用数据说服别人的场景，用今天学到的方法让AI帮你设计数据故事。",
+    "what_user_does": "用户提供数据和说服场景让AI设计故事",
+    "what_coach_does": "检查用户是否给了听众和目的",
+    "success_criteria": [
+      "提供了要呈现的数据",
+      "说了听众是谁",
+      "说了想要达到的目的"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有数据", "check": "是否给了要呈现的数据？", "weight": 1},
+      {"name": "有听众", "check": "是否说了讲给谁听？", "weight": 1},
+      {"name": "有说服力", "check": "AI的故事是否能打动人？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只给数据不说听众",
+      "没说想要达到什么目的",
+      "只罗列数据不讲故事"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你有什么数据？讲给谁听？想达到什么效果？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做数据故事化的关键是：知听众、明目的、讲故事。数据本身不会说话，需要你帮它讲。",
+    "takeaway_card": "📋 用AI做数据故事化\n━━━━━━━━━━\n✓ 知听众：讲给谁听\n✓ 抓重点：核心信息是什么\n✓ 讲故事：有起承转合\n✓ 有行动：听完要做什么",
+    "next_skill_suggestion": "恭喜！你已完成「数据分析」领域全部技能。建议继续学习其他领域，如「自动化」或「PPT制作」。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要用数据说服别人时，让AI帮你设计数据故事。"
+  }
+}

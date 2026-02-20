@@ -1,0 +1,67 @@
+{
+  "skill_id": "ww_03",
+  "domain": "work_writing",
+  "level": 1,
+  "title": "用AI写邮件",
+  "meta": {
+    "what_user_learns": "用AI高效写出得体的工作邮件",
+    "NOT_what_it_teaches": "不是教邮件礼仪，是教怎么用AI写邮件",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_02"]
+  },
+  "diagnose": {
+    "opening_question": "你平时写邮件花多长时间？有没有那种「想很久不知道怎么开头」的情况？",
+    "follow_up_if_no_example": "比如给客户回邮件、给领导汇报、跨部门沟通，有没有觉得邮件特别难写？",
+    "assessment_criteria": ["是否有写邮件的困扰", "是否知道用AI写邮件", "最常写的邮件类型"]
+  },
+  "explain": {
+    "key_idea": "邮件最重要的是：让人一眼知道你要干什么。AI可以帮你快速生成邮件框架，你只需要填入关键信息。",
+    "teaching_points": [
+      "先说结论：邮件第一句就要说清楚目的",
+      "提供背景：对方需要知道的上下文",
+      "明确行动：你希望对方做什么"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一封邮件。",
+    "good_prompt": "帮我写一封工作邮件：\n\n目的：申请下周一请假一天\n收件人：我的直属领导\n背景：家里有急事需要处理，手头工作已安排妥当\n语气：正式但不过于严肃\n\n要求：简洁明了，突出工作已安排好",
+    "comparison_note": "坏提示词什么信息都没有。好提示词给出了目的、收件人、背景、语气、具体要求，AI能写出完整可用的邮件。"
+  },
+  "practice": {
+    "instruction": "想一封你最近需要写或者正在写的邮件，用今天学到的方法让AI帮你写。",
+    "what_user_does": "用户提供邮件的基本信息让AI写",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "说明了邮件目的",
+      "指出了收件人是谁",
+      "给出了必要的背景信息"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "目的明确", "check": "是否说清了邮件要干什么？", "weight": 1},
+      {"name": "信息完整", "check": "是否给了收件人和背景信息？", "weight": 1},
+      {"name": "可用性高", "check": "AI生成的邮件是否基本可用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「写邮件」没说什么邮件",
+      "不给收件人信息",
+      "背景信息太少AI只能瞎编"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：这封邮件要达到什么目的？给谁看？需要包含哪些关键信息？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写邮件的关键是：说清目的、收件人、背景信息。这三个要素给齐了，AI就能帮你快速写出得体的邮件。",
+    "takeaway_card": "📋 用AI写邮件\n━━━━━━━━━━\n✓ 先说目的：这邮件要干嘛\n✓ 说清收件人：给谁看决定语气\n✓ 给足背景：关键信息不能少\n✓ 检查后发送：AI写的要自己过目",
+    "next_skill_suggestion": "接下来建议学「用AI做会议纪要」——会议结束，纪要自动生成。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用AI帮你写一封真实的工作邮件。"
+  }
+}

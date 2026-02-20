@@ -1,0 +1,68 @@
+{
+  "skill_id": "ac_08",
+  "domain": "automation",
+  "level": 3,
+  "title": "用AI加异常处理",
+  "meta": {
+    "what_user_learns": "用AI帮你给代码加上错误处理",
+    "NOT_what_it_teaches": "不是教编程技巧，是教怎么让AI帮你写健壮的代码",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_07"]
+  },
+  "diagnose": {
+    "opening_question": "你写的脚本或程序，有没有遇到「运行到一半出错了」的情况？",
+    "follow_up_if_no_example": "比如文件不存在程序崩溃？网络请求失败没有重试？数据库连不上没提示？",
+    "assessment_criteria": ["是否有异常处理需求", "常见的错误类型", "当前的错误处理方式"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你加异常处理：预见可能出错的地方、写容错代码、加友好提示。关键是：说代码、说场景、让AI帮你想可能的问题。",
+    "teaching_points": [
+      "预判错误：哪些地方可能出错",
+      "容错处理：出错后怎么办",
+      "重试机制：哪些错误可以重试",
+      "友好提示：怎么告诉用户出错了"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我加异常处理。",
+    "good_prompt": "帮我给这段代码加上异常处理：\n\n代码功能：\n```python\nimport requests\nresponse = requests.get('https://api.example.com/data')\ndata = response.json()\nprint(data['result'])\n```\n\n可能的问题：\n- 网络请求可能失败\n- API可能返回错误\n- 返回数据可能没有result字段\n\n要求：\n1. 处理网络请求失败的情况\n2. 处理API返回错误的情况\n3. 处理数据格式不对的情况\n4. 每种错误要有友好的提示\n5. 关键错误要记录日志",
+    "comparison_note": "坏提示词什么都没说。好提示词给了代码、可能的问题、要求，AI能写出健壮的代码。"
+  },
+  "practice": {
+    "instruction": "找一段你写的或用的代码，用今天学到的方法让AI帮你加异常处理。",
+    "what_user_does": "用户提供代码让AI加异常处理",
+    "what_coach_does": "检查用户是否给了代码和场景",
+    "success_criteria": [
+      "提供了代码或代码功能",
+      "说了可能出错的地方",
+      "说了异常处理的要求"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有代码", "check": "是否给了需要处理的代码？", "weight": 1},
+      {"name": "有场景", "check": "是否说了可能出错的情况？", "weight": 1},
+      {"name": "有改进", "check": "AI的代码是否更健壮？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我加异常处理」不给代码",
+      "没说可能出错的情况",
+      "没说异常处理的要求"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把代码给AI，然后说：这段代码可能出什么错？你想要怎么处理？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI加异常处理的关键是：给代码、想问题、要健壮。好的异常处理让程序更可靠。",
+    "takeaway_card": "📋 用AI加异常处理\n━━━━━━━━━━\n✓ 想错误：哪些地方可能出错\n✓ 加容错：出错后怎么办\n✓ 加重试：能重试的就重试\n✓ 加提示：友好地告诉用户",
+    "next_skill_suggestion": "接下来建议学「用AI写日志记录」——日志帮你排查问题。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "写重要脚本时，让AI帮你加异常处理。"
+  }
+}

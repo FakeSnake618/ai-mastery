@@ -1,0 +1,68 @@
+{
+  "skill_id": "pp_11",
+  "domain": "ppt_making",
+  "level": 3,
+  "title": "用AI设计PPT动画",
+  "meta": {
+    "what_user_learns": "用AI帮你设计PPT的动画效果",
+    "NOT_what_it_teaches": "不是教动画技术，是教怎么让AI帮你设计动画方案",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_10"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有用动画？有没有觉得「动画不知道怎么用」或者「用了反而更乱」？",
+    "follow_up_if_no_example": "比如不知道什么时候该用动画？动画太多太花？动画没有帮助理解？",
+    "assessment_criteria": ["是否有动画需求", "动画的使用目的", "当前的动画方式"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你设计动画方案：什么时候用、用什么效果、怎么配合内容。关键是：说内容、说目的、让AI给建议。",
+    "teaching_points": [
+      "动画目的：为什么要用动画",
+      "时机选择：什么时候出现",
+      "效果类型：淡入、飞入、缩放等",
+      "节奏控制：快慢、先后"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我加动画。",
+    "good_prompt": "帮我设计这页PPT的动画方案：\n\n页面内容：\n- 标题：用户增长策略\n- 3个要点（内容营销、社群运营、转介绍）\n- 每个要点下面有1-2行说明\n\n演讲场景：\n- 这是一个重要汇报\n- 我会边讲边展示\n- 希望观众注意力跟着我的节奏\n\n请给我：\n1. 这页适合用什么动画？\n2. 每个元素的动画建议（标题、要点、说明）\n3. 动画出现的顺序和时机\n4. 需要避免的动画类型\n5. 在PPT里怎么设置（简述步骤）",
+    "comparison_note": "坏提示词什么都没说。好提示词给了内容、场景、目的，AI能给出合适的动画方案。"
+  },
+  "practice": {
+    "instruction": "想一页你觉得需要动画的PPT，用今天学到的方法让AI帮你设计动画方案。",
+    "what_user_does": "用户描述PPT内容让AI设计动画",
+    "what_coach_does": "检查用户是否给了内容和目的",
+    "success_criteria": [
+      "提供了页面内容",
+      "说了动画的目的",
+      "说了演讲场景"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有内容", "check": "是否说了页面有什么？", "weight": 1},
+      {"name": "有目的", "check": "是否说为什么用动画？", "weight": 1},
+      {"name": "有方案", "check": "AI的方案是否合理？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我加动画」不说内容",
+      "没说动画的目的",
+      "想要动画但不知道场景"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：这页有什么内容？为什么要用动画？演讲时怎么配合？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI设计动画的关键是：有内容、有目的、有节奏。动画要服务内容，不是炫技。",
+    "takeaway_card": "📋 用AI设计PPT动画\n━━━━━━━━━━\n✓ 有目的：为什么要动画\n✓ 选效果：用什么类型\n✓ 控节奏：先后和快慢\n✓ 服务内容：不要喧宾夺主",
+    "next_skill_suggestion": "接下来建议学「用AI做PPT整体审查」——检查PPT是否完整。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要动画时，让AI帮你设计方案。"
+  }
+}

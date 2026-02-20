@@ -1,0 +1,68 @@
+{
+  "skill_id": "pb_06",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "迭代式对话",
+  "meta": {
+    "what_user_learns": "通过澄清→草稿→批改→定稿的多轮协作，逐步优化AI输出",
+    "NOT_what_it_teaches": "不是教如何一遍到位",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "你第一次让AI生成的内容，通常能直接使用吗？还是需要多次修改？",
+    "follow_up_if_no_example": "如果你让AI写一份方案，第一次生成的版本你满意吗？",
+    "assessment_criteria": ["是否接受迭代", "是否有修改习惯", "是否知道如何引导修改"]
+  },
+  "explain": {
+    "key_idea": "与AI协作就像与同事协作——不要期望一次到位，而是通过多轮对话逐步完善。",
+    "teaching_points": [
+      "第一轮：给AI基本信息，让它出草稿",
+      "第二轮：指出问题，要求修改",
+      "第三轮：细化要求，接近定稿",
+      "第N轮：微调，最终确认"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "写一份完美的市场调研报告。",
+    "good_prompt": "第一轮：「帮我写一份市场调研报告大纲。」\n第二轮：「第二章的竞品分析太简单了，请补充三家主要竞品的对比。」\n第三轮：「竞品对比很好，但缺少数据支撑，请加入市场份额数据。」\n第四轮：「整体不错，请检查数据准确性并调整格式。」",
+    "comparison_note": "展示一次到位vs迭代优化的结果差异"
+  },
+  "practice": {
+    "instruction": "选一个你正在做的复杂任务（报告、方案、文章等），尝试用迭代式对话的方式与AI协作，不要期望一次到位。",
+    "what_user_does": "用户开始第一轮对话，然后根据AI输出继续迭代",
+    "what_coach_does": "观察迭代过程，给出优化建议",
+    "success_criteria": [
+      "进行了至少2轮对话",
+      "每轮都给出了具体修改意见",
+      "最终输出比第一版有明显提升"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "迭代意识", "check": "是否接受多轮对话？", "weight": 1},
+      {"name": "反馈具体", "check": "修改意见是否具体可执行？", "weight": 1},
+      {"name": "效果提升", "check": "最终版本是否明显优于初版？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "修改意见太模糊（'改好一点'）",
+      "期望一次到位",
+      "不知道如何描述修改需求"
+    ]
+  },
+  "retry": {
+    "instruction": "继续与AI对话，给出更具体的修改意见！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "迭代式对话是与AI协作的正确姿势。不要期望一次到位，通过多轮对话逐步完善，效率反而更高。",
+    "takeaway_card": "📋 迭代式对话流程\n━━━━━━━━━━\n✓ 草稿：先让AI出初稿\n✓ 批改：指出具体问题\n✓ 优化：继续细化\n✓ 定稿：最后确认",
+    "next_skill_suggestion": "接下来建议学「自检清单/Rubric」——让AI按标准自检再交付。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用一个复杂任务实践迭代式对话，至少进行3轮。"
+  }
+}

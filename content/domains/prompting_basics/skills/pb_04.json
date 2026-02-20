@@ -1,0 +1,69 @@
+{
+  "skill_id": "pb_04",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "约束与输出格式",
+  "meta": {
+    "what_user_learns": "用格式/长度/语气约束让AI输出可直接使用，无需二次修改",
+    "NOT_what_it_teaches": "不是教排版或格式规范",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "你用AI生成内容后，通常需要修改多少？是一小改还是大改？",
+    "follow_up_if_no_example": "想象你需要AI帮你写一份周报发给你老板，你会怎么约束输出格式？",
+    "assessment_criteria": ["是否意识到格式约束的重要性", "是否会指定长度", "是否会要求特定语气"]
+  },
+  "explain": {
+    "key_idea": "没有约束的AI输出 = 随机盲盒。加上约束，你就能精准控制输出的样子。",
+    "teaching_points": [
+      "格式约束：列表、表格、段落、JSON...",
+      "长度约束：字数、条目数、段落数",
+      "语气约束：正式、轻松、专业、亲切...",
+      "禁止项：不想要什么，也要说出来"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我总结一下这个会议的要点。",
+    "good_prompt": "请帮我总结这次产品会议的要点，输出格式如下：\n\n## 核心决议（不超过3条）\n- [决议内容]\n\n## 待办事项（表格形式）\n| 任务 | 负责人 | 截止日期 |\n\n## 风险点（如有）\n\n要求：\n- 语言简洁，总字数不超过300字\n- 使用公司内部术语\n- 不需要背景介绍，直接给结论",
+    "comparison_note": "对比两个请求生成的会议总结的可用性"
+  },
+  "practice": {
+    "instruction": "选一个你需要定期产出的文档类型（周报、总结、方案等），用约束条件告诉AI你想要什么样的输出。",
+    "what_user_does": "用户写一个带格式约束的提示词",
+    "what_coach_does": "评估约束是否足够具体，输出是否可直接使用",
+    "success_criteria": [
+      "格式要求明确",
+      "长度/数量有约束",
+      "输出可直接使用"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "格式明确", "check": "是否指定了输出格式？", "weight": 1},
+      {"name": "长度具体", "check": "是否有字数/条目数量约束？", "weight": 1},
+      {"name": "语气匹配", "check": "语气是否与使用场景匹配？", "weight": 0.5},
+      {"name": "可检验", "check": "约束是否可以检验是否满足？", "weight": 0.5}
+    ],
+    "mastery_threshold": "4项中满足3项",
+    "common_mistakes": [
+      "只说「简洁」，没有具体字数",
+      "格式要求模糊",
+      "没有说清楚给谁看"
+    ]
+  },
+  "retry": {
+    "instruction": "把你的约束条件再细化一下，让AI的输出更像你想要的样子！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "约束让AI输出从「随机盲盒」变成「精确交付」。记住：格式+长度+语气+禁止项，缺一不可。",
+    "takeaway_card": "📋 约束四件套\n━━━━━━━━━━\n✓ 格式：列表/表格/段落\n✓ 长度：字数/条目数\n✓ 语气：给谁看？\n✓ 禁止：不想要什么",
+    "next_skill_suggestion": "接下来建议学「Few-shot示例」——用范例让AI更懂你的风格。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用约束条件让AI生成一份你常用的文档模板。"
+  }
+}

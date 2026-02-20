@@ -1,0 +1,67 @@
+{
+  "skill_id": "ds_02",
+  "domain": "data_analysis",
+  "level": 1,
+  "title": "用AI写公式",
+  "meta": {
+    "what_user_learns": "用AI帮你写Excel/Sheets公式，不用背公式了",
+    "NOT_what_it_teaches": "不是教Excel技巧，是教怎么让AI帮你写公式",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_01"]
+  },
+  "diagnose": {
+    "opening_question": "你用Excel的时候，有没有那种「知道要算什么，但不知道用什么公式」的情况？",
+    "follow_up_if_no_example": "比如要算条件汇总、要查匹配数据、要算日期差，有没有到处搜公式？",
+    "assessment_criteria": ["是否有写公式的困扰", "是否知道AI可以写公式", "最常用的公式类型"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你写任何Excel公式。你只需要：用自然语言描述你要算什么、给出数据的位置、说明特殊情况。",
+    "teaching_points": [
+      "描述目标：我要算什么（不是用什么函数）",
+      "说明位置：数据在哪列、条件是什么",
+      "说明边界：空值怎么办、没匹配到怎么办"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个Excel公式。",
+    "good_prompt": "帮我写一个Excel公式：\n\n我要算的：根据销售额算提成比例\n数据位置：\n- 销售额在C列\n- 提成规则：\n  - 销售额<10000，提成5%\n  - 10000-50000，提成8%\n  - >50000，提成10%\n\n要求：在D列显示提成比例（百分比格式）",
+    "comparison_note": "坏提示词什么都没说。好提示词用自然语言描述了要算什么、数据在哪里、具体的规则。AI能直接给出可用的公式。"
+  },
+  "practice": {
+    "instruction": "想一个你实际工作中需要计算的公式，用今天学到的方法让AI帮你写。",
+    "what_user_does": "用户用自然语言描述公式需求",
+    "what_coach_does": "检查用户是否说清楚了要算什么",
+    "success_criteria": [
+      "描述了要计算的目标",
+      "说明了数据的位置",
+      "给出了计算规则或条件"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "目标明确", "check": "是否清楚说明了要算什么？", "weight": 1},
+      {"name": "位置清晰", "check": "是否说明了数据在哪？", "weight": 1},
+      {"name": "规则完整", "check": "计算规则是否说完整？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说函数名不说要算什么",
+      "不给数据位置AI写不出具体公式",
+      "计算规则说不完整公式可能出错"
+    ]
+  },
+  "retry": {
+    "instruction": "试试用大白话告诉AI：你要算什么结果？数据在哪些列？有什么条件或规则？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写公式的关键是：用自然语言描述目标、说明数据位置、说清计算规则。不用背函数名，告诉AI你要算什么就行。",
+    "takeaway_card": "📋 用AI写公式\n━━━━━━━━━━\n✓ 说目标：要算什么结果\n✓ 说位置：数据在哪列\n✓ 说规则：条件是什么\n✓ 说边界：特殊情况怎么处理",
+    "next_skill_suggestion": "接下来建议学「用AI做透视分析」——数据分析的利器。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "遇到不会写的公式，用AI帮你写。"
+  }
+}

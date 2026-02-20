@@ -1,0 +1,67 @@
+{
+  "skill_id": "ac_03",
+  "domain": "automation",
+  "level": 2,
+  "title": "用AI学Python基础",
+  "meta": {
+    "what_user_learns": "让AI用你能懂的方式教你Python基础",
+    "NOT_what_it_teaches": "不是Python教程，是教怎么让AI教你",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_02"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有想过学编程，但觉得太难或者不知道从哪开始？",
+    "follow_up_if_no_example": "比如想学Python但看书看不懂、看视频太慢、遇到问题没人问？",
+    "assessment_criteria": ["是否有学编程的想法", "当前的编程基础", "想用编程做什么"]
+  },
+  "explain": {
+    "key_idea": "AI是最好的编程老师——它可以解释概念、写示例、回答问题、改你的代码。关键是：问具体问题、要实际例子、让它解释到你能懂。",
+    "teaching_points": [
+      "问具体：不要问「Python怎么学」，要问「Python里的列表是什么」",
+      "要例子：让AI用你熟悉的场景举例",
+      "要解释：不懂就追问「再用简单的话说一遍」"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "教我Python。",
+    "good_prompt": "我想学Python，请帮我理解「变量」这个概念：\n\n我的背景：\n- 完全零基础，不会任何编程\n- 工作经常用Excel\n- 想学会用Python处理表格数据\n\n请：\n1. 用Excel的概念来比喻解释变量\n2. 给一个跟处理表格相关的简单例子\n3. 解释完让我做一个小练习检验理解",
+    "comparison_note": "坏提示词太模糊。好提示词给了学习目标、背景、期望的解释方式，AI能用你熟悉的概念来教学。"
+  },
+  "practice": {
+    "instruction": "想一个你想学的编程概念，用今天学到的方法让AI教你。",
+    "what_user_does": "用户让AI教一个编程概念",
+    "what_coach_does": "检查用户是否给了足够的背景信息",
+    "success_criteria": [
+      "问了具体的编程概念",
+      "给了自己的背景",
+      "要求了具体的教学方式"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "问题具体", "check": "是否问了具体的编程概念？", "weight": 1},
+      {"name": "给背景", "check": "是否说明了自己的基础和目标？", "weight": 1},
+      {"name": "有互动", "check": "是否要求AI用特定方式解释？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "问「怎么学Python」太大",
+      "不给背景AI不知道用什么难度讲",
+      "不懂的追问只是点头假装懂"
+    ]
+  },
+  "retry": {
+    "instruction": "试试问AI一个具体的编程概念，然后让它用你熟悉的事物来比喻解释。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "让AI教你编程的关键是：问具体问题、给背景信息、要求它用你能懂的方式解释。不懂就追问。",
+    "takeaway_card": "📋 用AI学Python\n━━━━━━━━━━\n✓ 问具体：一个概念一个概念问\n✓ 给背景：说清你的基础和目标\n✓ 要例子：用熟悉的场景解释\n✓ 敢追问：不懂就一直问",
+    "next_skill_suggestion": "接下来建议学「用AI处理文件」——学会了基础，就开始做实用的东西。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用AI学习一个Python基础概念。"
+  }
+}

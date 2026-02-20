@@ -1,0 +1,68 @@
+{
+  "skill_id": "ds_09",
+  "domain": "data_analysis",
+  "level": 3,
+  "title": "用AI做报表自动化",
+  "meta": {
+    "what_user_learns": "用AI帮你设计和自动化定期报表",
+    "NOT_what_it_teaches": "不是教报表工具，是教怎么让AI帮你设计报表",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_08"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有需要定期做的报表？做报表时有没有觉得「每次都重复做同样的事」？",
+    "follow_up_if_no_example": "比如每周的销售周报、每月的运营月报、每季度的绩效报告？",
+    "assessment_criteria": ["是否有定期报表需求", "报表的频率和读者", "当前做报表的方式"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你设计报表框架、自动化模板。关键是：说受众、说指标、说频率，让AI帮你搭结构。",
+    "teaching_points": [
+      "受众分析：谁看这个报表",
+      "指标选择：什么数据最重要",
+      "结构设计：怎么组织信息",
+      "自动化思路：怎么减少重复工作"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做一个报表。",
+    "good_prompt": "帮我设计一个周报报表：\n\n报表用途：\n- 名称：销售部门周报\n- 频率：每周一上午发送\n- 读者：销售总监、部门经理\n\n需要呈现的内容：\n- 本周销售额 vs 目标\n- 本周新增客户数\n- 重点客户跟进情况\n- 下周工作计划\n- 需要协调的问题\n\n数据来源：\n- CRM系统（销售数据）\n- 销售人员手动填写（跟进情况）\n\n请给我：\n1. 报表的整体结构设计\n2. 每个部分应该放什么\n3. 建议的格式（Excel/PPT/其他）\n4. 怎么让填写更简便\n5. 可以自动化哪些部分",
+    "comparison_note": "坏提示词什么都没说。好提示词给了用途、读者、内容、来源，AI能设计出实用的报表框架。"
+  },
+  "practice": {
+    "instruction": "想一个你需要做的定期报表，用今天学到的方法让AI帮你设计。",
+    "what_user_does": "用户描述报表需求让AI设计",
+    "what_coach_does": "检查用户是否给了受众和内容",
+    "success_criteria": [
+      "说明了报表用途和读者",
+      "列出了需要呈现的内容",
+      "说了数据来源"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "受众明确", "check": "是否说清了谁看报表？", "weight": 1},
+      {"name": "内容清晰", "check": "是否说了需要什么内容？", "weight": 1},
+      {"name": "可落地", "check": "AI的设计是否可以实际使用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我做报表」不说什么报表",
+      "没说报表给谁看",
+      "没说需要哪些指标"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要做什么报表？给谁看？需要哪些内容？数据从哪来？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做报表设计的关键是：说受众、选指标、想自动化。好报表让信息一目了然。",
+    "takeaway_card": "📋 用AI做报表自动化\n━━━━━━━━━━\n✓ 说受众：谁看这个报表\n✓ 选指标：什么最重要\n✓ 设计结构：怎么组织信息\n✓ 想自动化：减少重复工作",
+    "next_skill_suggestion": "接下来建议学「用AI做数据对比分析」——找出数据差异的原因。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "设计新报表时，让AI帮你搭框架。"
+  }
+}

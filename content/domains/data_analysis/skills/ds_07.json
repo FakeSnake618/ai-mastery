@@ -1,0 +1,67 @@
+{
+  "skill_id": "ds_07",
+  "domain": "data_analysis",
+  "level": 2,
+  "title": "用AI建立统计直觉",
+  "meta": {
+    "what_user_learns": "用AI帮你理解数据背后的统计意义",
+    "NOT_what_it_teaches": "不是教统计学，是教怎么让AI帮你理解数据",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_06"]
+  },
+  "diagnose": {
+    "opening_question": "你面对数据的时候，有没有不知道「这个数字意味着什么」的情况？",
+    "follow_up_if_no_example": "比如看到「增长了20%」但不知道算好还是不好？或者看到平均值但不知道靠不靠谱？",
+    "assessment_criteria": ["是否有理解数据的需求", "对统计的了解程度", "最常分析的数据类型"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你理解数据的统计意义：这个数字算高还是低、变化是否显著、有没有异常。关键是：给数据、问问题、让AI解释。",
+    "teaching_points": [
+      "对比：跟什么比才有意义",
+      "显著：变化是真实的还是随机波动",
+      "异常：有没有异常值影响结果"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我分析数据。",
+    "good_prompt": "帮我理解这组数据的统计意义：\n\n数据情况：\n- 上月销售额：100万\n- 本月销售额：120万\n- 增长：20%\n\n背景：\n- 这是一个新产品，上市3个月\n- 行业平均月增长：10%\n- 上月有促销活动\n\n我想知道：\n1. 20%增长算好还是不好？\n2. 这个增长可持续吗？\n3. 有没有可能是促销带来的短期效果？\n4. 应该怎么进一步分析？",
+    "comparison_note": "坏提示词什么都没说。好提示词给了数据、背景、问题，AI能给出有深度的分析。"
+  },
+  "practice": {
+    "instruction": "想一组你工作中的数据，用今天学到的方法让AI帮你理解它的统计意义。",
+    "what_user_does": "用户提供数据让AI分析",
+    "what_coach_does": "检查用户是否给了背景和问题",
+    "success_criteria": [
+      "提供了具体数据",
+      "给了背景信息",
+      "问了具体问题"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "数据明确", "check": "是否给了具体数字？", "weight": 1},
+      {"name": "有背景", "check": "是否给了对比基准或背景？", "weight": 1},
+      {"name": "有深度", "check": "AI的分析是否有深度？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只给数字不给背景",
+      "不知道该问什么问题",
+      "只看表面不问原因"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你有什么数据？跟什么比？想知道什么？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI建立统计直觉的关键是：给数据、给背景、问具体问题。数字不只是数字，要理解背后的意义。",
+    "takeaway_card": "📋 用AI建立统计直觉\n━━━━━━━━━━\n✓ 有对比：跟什么比\n✓ 问显著：是真的变化吗\n✓ 看异常：有没有极端值\n✓ 问原因：为什么会这样",
+    "next_skill_suggestion": "接下来建议学「用AI做预测和情景」——不只是看过去，还要看未来。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "看到数据时，让AI帮你理解它的统计意义。"
+  }
+}

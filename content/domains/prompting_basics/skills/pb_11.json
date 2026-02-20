@@ -1,0 +1,67 @@
+{
+  "skill_id": "pb_11",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "长文处理",
+  "meta": {
+    "what_user_learns": "用AI做分层摘要、提取行动项，高效处理长文本",
+    "NOT_what_it_teaches": "不是教阅读理解",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_04"]
+  },
+  "diagnose": {
+    "opening_question": "你平时是怎么处理长文章或长报告的？有没有让AI帮忙？",
+    "follow_up_if_no_example": "想象你收到一份50页的报告，只有10分钟了解内容，你会怎么做？",
+    "assessment_criteria": ["是否有处理长文的需求", "是否知道分层摘要", "是否知道提取行动项"]
+  },
+  "explain": {
+    "key_idea": "AI处理长文的能力很强。关键是要分层处理：先看整体结构，再提取关键信息，最后找出行动项。",
+    "teaching_points": [
+      "分层摘要：总摘要 → 章节摘要 → 关键段落",
+      "提取要点：核心观点、数据、结论",
+      "行动项：我需要做什么？截止时间？"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我总结这篇文章。",
+    "good_prompt": "请帮我处理这篇长文，按以下格式输出：\n\n## 一句话总结\n（20字以内）\n\n## 核心观点（3-5条）\n- 观点1\n- 观点2\n...\n\n## 关键数据\n- 数据1\n- 数据2\n...\n\n## 行动项\n| 任务 | 负责人 | 截止时间 |\n|------|--------|----------|\n\n## 需要进一步了解的问题\n- 问题1\n- 问题2",
+    "comparison_note": "对比简单摘要vs结构化处理的输出差异"
+  },
+  "practice": {
+    "instruction": "找一篇你还没看完的长文（报告、文章、会议纪要等），用今天学到的方法让AI帮你处理。",
+    "what_user_does": "用户用结构化方法处理长文",
+    "what_coach_does": "检查输出格式和内容质量",
+    "success_criteria": [
+      "输出结构清晰",
+      "关键信息提取准确",
+      "有明确的行动项"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "结构化", "check": "输出是否有清晰的分层结构？", "weight": 1},
+      {"name": "信息提取", "check": "是否提取了关键信息和数据？", "weight": 1},
+      {"name": "行动导向", "check": "是否明确了需要做什么？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只要一个总摘要",
+      "没有提取行动项",
+      "格式混乱难以阅读"
+    ]
+  },
+  "retry": {
+    "instruction": "试试增加更多结构化要求，让输出更实用！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "长文处理的关键是结构化：分层摘要、提取要点、找出行动项。让AI帮你把信息变成可执行的内容。",
+    "takeaway_card": "📋 长文处理清单\n━━━━━━━━━━\n✓ 一句话总结\n✓ 核心观点（3-5条）\n✓ 关键数据\n✓ 行动项表格\n✓ 待了解问题",
+    "next_skill_suggestion": "接下来建议学「个人提示词库」——把常用提示词保存起来复用。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用结构化方法处理一篇长文。"
+  }
+}

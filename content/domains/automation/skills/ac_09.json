@@ -1,0 +1,68 @@
+{
+  "skill_id": "ac_09",
+  "domain": "automation",
+  "level": 3,
+  "title": "用AI写日志记录",
+  "meta": {
+    "what_user_learns": "用AI帮你给程序加上日志功能",
+    "NOT_what_it_teaches": "不是教日志框架，是教怎么让AI帮你设计日志方案",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_08"]
+  },
+  "diagnose": {
+    "opening_question": "你的程序出问题时，有没有「不知道发生了什么」的情况？",
+    "follow_up_if_no_example": "比如程序跑了但不知道结果对不对？出错后不知道哪一步出错？想知道程序执行了什么？",
+    "assessment_criteria": ["是否有日志需求", "需要记录的信息", "当前的日志方式"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你设计日志方案：记录什么、格式怎么定、日志放哪里。关键是：说程序功能、说需要追踪的信息、让AI给方案。",
+    "teaching_points": [
+      "记录什么：关键操作、错误信息、执行结果",
+      "日志级别：信息、警告、错误",
+      "日志格式：时间、级别、内容",
+      "日志位置：文件、控制台、远程"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我加日志。",
+    "good_prompt": "帮我给这个脚本加上日志记录：\n\n脚本功能：\n- 每天从数据库导出数据\n- 处理数据（清洗、计算）\n- 生成Excel文件\n- 发送邮件给领导\n\n需要记录的信息：\n- 脚本开始和结束时间\n- 导出了多少条数据\n- 处理过程中有没有跳过/错误\n- 生成的文件名和大小\n- 邮件是否发送成功\n\n要求：\n1. 用Python的logging模块\n2. 日志保存到文件\n3. 关键步骤都要有日志\n4. 错误要有详细堆栈信息\n5. 日志格式要包含时间",
+    "comparison_note": "坏提示词什么都没说。好提示词给了脚本功能、需要记录的信息、具体要求，AI能给出完整的日志方案。"
+  },
+  "practice": {
+    "instruction": "想一个你写的或要写的脚本，用今天学到的方法让AI帮你设计日志方案。",
+    "what_user_does": "用户描述脚本功能让AI设计日志",
+    "what_coach_does": "检查用户是否给了功能和要求",
+    "success_criteria": [
+      "说明了脚本功能",
+      "说了需要追踪的信息",
+      "说了日志要求（格式、位置等）"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "功能清晰", "check": "是否说清了脚本做什么？", "weight": 1},
+      {"name": "有追踪点", "check": "是否说了需要记录什么？", "weight": 1},
+      {"name": "有方案", "check": "AI的方案是否完整？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我加日志」不说脚本功能",
+      "没说需要记录什么信息",
+      "没说日志要放哪里"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你的脚本做什么？你想追踪哪些信息？日志要怎么保存？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写日志的关键是：说功能、说追踪点、说要求。好日志让你快速定位问题。",
+    "takeaway_card": "📋 用AI写日志记录\n━━━━━━━━━━\n✓ 说功能：脚本做什么\n✓ 列追踪点：需要记录什么\n✓ 定格式：日志怎么写\n✓ 定位置：日志放哪里",
+    "next_skill_suggestion": "接下来建议学「用AI做批量处理」——一次处理很多文件。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "写重要脚本时，让AI帮你设计日志方案。"
+  }
+}

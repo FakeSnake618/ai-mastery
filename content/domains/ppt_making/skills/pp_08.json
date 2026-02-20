@@ -1,0 +1,68 @@
+{
+  "skill_id": "pp_08",
+  "domain": "ppt_making",
+  "level": 2,
+  "title": "用AI写演讲备注",
+  "meta": {
+    "what_user_learns": "用AI帮你写PPT演讲时要说的话",
+    "NOT_what_it_teaches": "不是教演讲技巧，是教怎么让AI帮你写讲稿",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_07"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有想好每页讲什么？有没有「PPT做得挺好但讲的时候不知道说什么」的情况？",
+    "follow_up_if_no_example": "比如PPT上只有关键词，演讲时要展开说但不知道怎么组织语言？",
+    "assessment_criteria": ["是否有演讲备注的需求", "演讲的场合", "当前的准备方式"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你写演讲备注：根据PPT内容写讲稿、控制时间长度、设计过渡语。关键是：给页面内容、说时间、说风格。",
+    "teaching_points": [
+      "核心信息：这页要传达什么",
+      "展开内容：怎么解释要点",
+      "过渡连接：怎么衔接到下一页",
+      "时间控制：多长的讲稿合适"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写演讲稿。",
+    "good_prompt": "帮我写这页PPT的演讲备注：\n\nPPT页面内容：\n- 标题：用户增长策略\n- 要点1：内容营销（预计增长30%）\n- 要点2：社群运营（预计增长20%）\n- 要点3：老用户转介绍（预计增长15%）\n\n演讲要求：\n- 这页讲2分钟左右\n- 听众是公司高管\n- 风格：简洁专业，不要太啰嗦\n- 要解释为什么选这三个策略\n\n请给我：\n1. 这页的演讲讲稿（约300字）\n2. 每个要点的展开说明\n3. 到下一页的过渡语",
+    "comparison_note": "坏提示词什么都没说。好提示词给了页面内容、时间、听众、风格，AI能写出合适的演讲备注。"
+  },
+  "practice": {
+    "instruction": "找一页你需要演讲的PPT，用今天学到的方法让AI帮你写演讲备注。",
+    "what_user_does": "用户提供PPT内容让AI写讲稿",
+    "what_coach_does": "检查用户是否给了页面内容和要求",
+    "success_criteria": [
+      "提供了PPT页面的内容",
+      "说了演讲时间要求",
+      "说了听众或风格"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "内容明确", "check": "是否给了PPT页面内容？", "weight": 1},
+      {"name": "有时间要求", "check": "是否说了讲多久？", "weight": 1},
+      {"name": "风格匹配", "check": "AI的讲稿是否符合场景？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我写讲稿」不给PPT内容",
+      "没说演讲时间",
+      "没说听众是谁"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：这页PPT有什么内容？要讲多久？讲给谁听？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写演讲备注的关键是：给内容、说时间、定风格。好的备注让你演讲时不慌张。",
+    "takeaway_card": "📋 用AI写演讲备注\n━━━━━━━━━━\n✓ 给内容：这页有什么\n✓ 说时间：要讲多久\n✓ 定风格：正式还是轻松\n✓ 加过渡：怎么接下一页",
+    "next_skill_suggestion": "接下来建议学「用AI设计PPT配色」——配色让PPT更好看。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做重要PPT时，让AI帮你写演讲备注。"
+  }
+}

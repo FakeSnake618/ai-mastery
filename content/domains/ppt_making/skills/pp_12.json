@@ -1,0 +1,68 @@
+{
+  "skill_id": "pp_12",
+  "domain": "ppt_making",
+  "level": 3,
+  "title": "用AI做PPT整体审查",
+  "meta": {
+    "what_user_learns": "用AI帮你检查PPT是否完整、协调、专业",
+    "NOT_what_it_teaches": "不是教PPT规范，是教怎么让AI帮你审查",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_11"]
+  },
+  "diagnose": {
+    "opening_question": "你做完PPT后，有没有自己检查的习惯？有没有「做完才发现问题」的情况？",
+    "follow_up_if_no_example": "比如页数太多逻辑不清？风格不统一？重要内容漏了？",
+    "assessment_criteria": ["是否有PPT审查习惯", "常见的问题类型", "最想改进的方面"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你整体审查PPT：检查结构、风格、内容、细节。关键是：给大纲、说目的、让AI多角度检查。",
+    "teaching_points": [
+      "结构审查：逻辑是否通顺",
+      "风格审查：是否统一协调",
+      "内容审查：有没有遗漏",
+      "细节审查：格式、错别字等"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我检查PPT。",
+    "good_prompt": "帮我审查这个PPT的大纲：\n\nPPT主题：新产品发布会\n时长：20分钟\n听众：潜在客户、媒体\n\n大纲：\n1. 开场：公司介绍（2分钟）\n2. 痛点：用户面临的问题（3分钟）\n3. 产品：功能介绍（8分钟）\n4. 案例：客户故事（3分钟）\n5. 价格：套餐和优惠（2分钟）\n6. 结尾：联系方式（2分钟）\n\n请检查：\n1. 结构是否合理？时间分配对不对？\n2. 逻辑是否通顺？有没有跳跃？\n3. 有没有遗漏重要内容？\n4. 对这个场合来说，风格建议？\n5. 如果只能改一处，改哪里？",
+    "comparison_note": "坏提示词什么都没说。好提示词给了大纲、场景、检查点，AI能给出有价值的审查意见。"
+  },
+  "practice": {
+    "instruction": "想一个你做完或正在做的PPT，用今天学到的方法让AI帮你审查。",
+    "what_user_does": "用户提供PPT信息让AI审查",
+    "what_coach_does": "检查用户是否给了足够信息",
+    "success_criteria": [
+      "提供了PPT结构或内容",
+      "说了使用场景",
+      "列出了检查重点"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有内容", "check": "是否给了PPT信息？", "weight": 1},
+      {"name": "有场景", "check": "是否说了使用场合？", "weight": 1},
+      {"name": "有建议", "check": "AI的审查是否有价值？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我检查」不给内容",
+      "没说PPT是用来干什么的",
+      "没说重点检查什么"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你的PPT是什么？给谁看？想检查哪些方面？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI审查PPT的关键是：给信息、说场景、多角度查。好PPT是改出来的。",
+    "takeaway_card": "📋 用AI做PPT整体审查\n━━━━━━━━━━\n✓ 查结构：逻辑通不通\n✓ 查风格：统一不统一\n✓ 查内容：有没有漏\n✓ 查细节：格式对不对",
+    "next_skill_suggestion": "恭喜！你已完成「PPT制作」领域全部技能。建议继续学习其他领域，如「自动化」或「数据分析」。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "重要PPT完成后，让AI帮你审查一次。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "skill_id": "la_05",
+  "domain": "learning",
+  "level": 2,
+  "title": "用AI做错题本",
+  "meta": {
+    "what_user_learns": "用AI帮你整理错题、分析原因、生成同类题",
+    "NOT_what_it_teaches": "不是教学习方法，是教怎么让AI帮你做错题分析",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_04"]
+  },
+  "diagnose": {
+    "opening_question": "你做错的题，以后还会再错吗？有没有复盘过为什么错？",
+    "follow_up_if_no_example": "比如考试、练习、工作中出过错，有没有整理过为什么会错？",
+    "assessment_criteria": ["是否有错题复盘的习惯", "是否知道AI可以帮忙分析", "最常出错的原因类型"]
+  },
+  "explain": {
+    "key_idea": "错题是最宝贵的学习资源。AI可以帮你：分析错误原因、整理知识点、生成同类题目巩固。",
+    "teaching_points": [
+      "记录错题：原题、你的答案、正确答案",
+      "分析原因：概念不清/审题错误/计算失误/思路错误",
+      "同类练习：让AI出类似的题巩固"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "我这道题做错了。",
+    "good_prompt": "帮我分析这道错题：\n\n原题：Excel中如何用公式计算A列中大于100的数的个数？\n我的答案：=COUNTIF(A:A,100)\n正确答案：=COUNTIF(A:A,\">100\")\n\n请：\n1. 分析我做错的原因\n2. 解释正确的做法和我的答案差在哪里\n3. 给出相关的知识点总结\n4. 出2道类似的题让我练习",
+    "comparison_note": "坏提示词什么都没给。好提示词给了原题、我的答案、正确答案、期望的分析，AI能帮你深度复盘。"
+  },
+  "practice": {
+    "instruction": "找一个你最近做错的题（工作或学习都行），用今天学到的方法让AI帮你分析。",
+    "what_user_does": "用户提供错题让AI分析",
+    "what_coach_does": "检查用户是否给了完整的错题信息",
+    "success_criteria": [
+      "提供了原题",
+      "给了自己的答案和正确答案",
+      "要求了分析和练习"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "信息完整", "check": "是否给了题目和两种答案？", "weight": 1},
+      {"name": "有分析", "check": "是否要求AI分析错误原因？", "weight": 1},
+      {"name": "有练习", "check": "是否要求AI出同类题巩固？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「我做错了」不给具体题目",
+      "不提供自己的错误答案AI无法分析",
+      "分析完不练习巩固"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把原题、你的错误答案、正确答案都给AI，让它帮你分析原因并出类似题目。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做错题本的关键是：给完整信息、要原因分析、要同类练习。错题不复盘等于白错。",
+    "takeaway_card": "📋 用AI做错题本\n━━━━━━━━━━\n✓ 记完整：原题+错答+正答\n✓ 找原因：为什么做错\n✓ 补知识：相关知识点总结\n✓ 再练习：同类题巩固",
+    "next_skill_suggestion": "接下来建议学「用AI做学习计划」——有计划才能坚持。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做错题后，用AI帮你分析和巩固。"
+  }
+}

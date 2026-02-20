@@ -1,0 +1,67 @@
+{
+  "skill_id": "pb_08",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "事实核查意识",
+  "meta": {
+    "what_user_learns": "区分AI输出中的事实/推测/待验证，建立验证习惯",
+    "NOT_what_it_teaches": "不是教事实核查的方法",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_06"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有被AI「一本正经地胡说八道」过？你是怎么发现的？",
+    "follow_up_if_no_example": "如果AI给你一个数据或事实，你会相信吗？",
+    "assessment_criteria": ["是否知道AI会犯错", "是否有验证习惯", "是否知道如何验证"]
+  },
+  "explain": {
+    "key_idea": "AI是基于训练数据生成内容，它不知道自己说的是对是错。所以你需要：不轻信、要验证、区分事实与推测。",
+    "teaching_points": [
+      "AI会「自信地犯错」——事实要验证",
+      "要求AI标注不确定的内容",
+      "建立自己的验证流程"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "介绍一下2024年诺贝尔物理学奖的获奖者。",
+    "good_prompt": "介绍一下2024年诺贝尔物理学奖的获奖者。\n\n要求：\n1. 对于你不确定的信息，请标注【待确认】\n2. 对于推测性的内容，请标注【推测】\n3. 对于关键事实，请提供可验证的来源",
+    "comparison_note": "对比有无标注要求的输出，看信息透明度差异"
+  },
+  "practice": {
+    "instruction": "让AI给你介绍一个你不熟悉的领域或事件，要求它标注不确定的内容和推测性内容。然后选择1-2个关键事实进行验证。",
+    "what_user_does": "用户提问并验证AI输出的关键事实",
+    "what_coach_does": "检查用户是否建立了验证意识",
+    "success_criteria": [
+      "要求AI标注不确定内容",
+      "至少验证了1个关键事实",
+      "理解了AI的局限性"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "质疑意识", "check": "是否对AI输出保持怀疑？", "weight": 1},
+      {"name": "标注要求", "check": "是否要求AI标注不确定内容？", "weight": 1},
+      {"name": "验证行动", "check": "是否实际验证了关键事实？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "完全相信AI输出",
+      "没有验证关键数据",
+      "不知道如何验证"
+    ]
+  },
+  "retry": {
+    "instruction": "选择一个AI输出中的关键事实，用搜索引擎或其他来源验证一下！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "AI会自信地犯错，你需要建立验证习惯。要求AI标注不确定内容，关键事实一定要自己验证。",
+    "takeaway_card": "📋 事实核查原则\n━━━━━━━━━━\n✓ 不轻信AI的「事实」\n✓ 要求标注不确定内容\n✓ 关键数据必须验证\n✓ 建立自己的验证流程",
+    "next_skill_suggestion": "接下来建议学「隐私与脱敏」——安全使用AI的注意事项。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "让AI输出一个包含数据的内容，验证其中的关键事实。"
+  }
+}

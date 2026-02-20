@@ -1,0 +1,67 @@
+{
+  "skill_id": "ww_09",
+  "domain": "work_writing",
+  "level": 3,
+  "title": "用AI双语润色",
+  "meta": {
+    "what_user_learns": "用AI帮你进行中英文互译和润色",
+    "NOT_what_it_teaches": "不是教英语，是教怎么让AI帮你处理双语内容",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_08"]
+  },
+  "diagnose": {
+    "opening_question": "你工作中有没有需要用英文写东西或者翻译的情况？",
+    "follow_up_if_no_example": "比如写英文邮件、翻译文档、看英文资料，有没有觉得不太自信？",
+    "assessment_criteria": ["是否有双语工作需求", "当前的英语水平", "最常做的双语任务"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮助翻译、润色、改写。关键是：告诉它上下文、目标读者、期望的语气。",
+    "teaching_points": [
+      "翻译：不是字面翻译，要符合目标语言习惯",
+      "润色：让英文更地道、更专业",
+      "改写：根据场景调整语气和复杂度"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我翻译这段话。",
+    "good_prompt": "帮我翻译这段话成英文：\n\n原文：我们收到了您的反馈，会尽快处理。感谢您的耐心等待。\n\n使用场景：回复客户的投诉邮件\n目标读者：国外客户，商务人士\n期望语气：专业、礼貌、表示重视\n\n请提供：\n1. 直译版本\n2. 更地道、更商务的版本\n3. 简短版本（适合快速回复）",
+    "comparison_note": "坏提示词没有给任何背景。好提示词给了原文、场景、读者、语气、期望的输出，AI能给出合适的翻译。"
+  },
+  "practice": {
+    "instruction": "找一个你工作中需要翻译或者润色的内容，用今天学到的方法让AI帮你处理。",
+    "what_user_does": "用户提供内容让AI翻译或润色",
+    "what_coach_does": "检查用户是否给了足够的上下文",
+    "success_criteria": [
+      "提供了原文内容",
+      "说明了使用场景",
+      "指定了期望语气"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "原文清晰", "check": "是否提供了完整的原文？", "weight": 1},
+      {"name": "有场景", "check": "是否说明了使用场景和目标读者？", "weight": 1},
+      {"name": "有选项", "check": "是否要求了多个版本可选？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只给原文不给背景",
+      "没说给谁看AI无法调整语气",
+      "只要一个版本没有选择"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：这段话是干什么用的？给谁看？你想要什么语气？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI双语润色的关键是：给上下文、说目标读者、定期望语气。AI不是翻译机器，是能理解场景的助手。",
+    "takeaway_card": "📋 用AI双语润色\n━━━━━━━━━━\n✓ 给上下文：干什么用的\n✓ 说读者：给谁看\n✓ 定语气：正式/随意/商务\n✓ 要选项：多个版本选最好的",
+    "next_skill_suggestion": "接下来建议学「用AI改简历」——求职必备技能。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "工作中需要双语内容时，用AI帮你翻译和润色。"
+  }
+}

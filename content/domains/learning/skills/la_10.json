@@ -1,0 +1,68 @@
+{
+  "skill_id": "la_10",
+  "domain": "learning",
+  "level": 3,
+  "title": "用AI模拟面试",
+  "meta": {
+    "what_user_learns": "用AI帮你模拟面试场景，练习回答问题",
+    "NOT_what_it_teaches": "不是教面试技巧，是教怎么让AI帮你练习",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_09"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有面试的经历？面试前有没有紧张、不知道会被问什么的感觉？",
+    "follow_up_if_no_example": "比如求职面试、晋升答辩、客户提案，需要面对提问但不知道怎么准备？",
+    "assessment_criteria": ["是否有面试需求", "面试类型", "最担心被问到的问题"]
+  },
+  "explain": {
+    "key_idea": "AI可以扮演面试官，帮你模拟面试。关键是：说清场景、说清岗位、让AI追问深挖。",
+    "teaching_points": [
+      "场景设定：什么类型的面试",
+      "岗位背景：面试什么职位",
+      "追问练习：让AI针对回答深入追问",
+      "反馈改进：让AI评价回答并给建议"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我模拟面试。",
+    "good_prompt": "帮我模拟一次面试：\n\n面试场景：\n- 类型：求职面试\n- 岗位：产品经理\n- 公司：互联网公司，规模200人\n- 面试轮次：第一轮（HR面）\n\n我的背景：\n- 工作经验：3年产品经验\n- 之前公司：传统软件公司\n- 想转行：想做互联网产品\n\n请扮演面试官：\n1. 一次问一个问题\n2. 问完等我回答\n3. 根据我的回答追问\n4. 问5-8个问题后，给我整体反馈\n5. 指出我回答得好和需要改进的地方\n\n准备好了就开始吧！",
+    "comparison_note": "坏提示词什么都没说。好提示词给了场景、岗位、背景、规则，AI能进行真实的模拟面试。"
+  },
+  "practice": {
+    "instruction": "想一个你即将面对或可能面对的面试场景，用今天学到的方法让AI帮你模拟。",
+    "what_user_does": "用户设定面试场景让AI模拟",
+    "what_coach_does": "检查用户是否给了场景和规则",
+    "success_criteria": [
+      "说明了面试类型和岗位",
+      "给了自己的背景",
+      "设定了互动规则"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "场景清晰", "check": "是否说清了面试场景？", "weight": 1},
+      {"name": "有背景", "check": "是否说了自己的情况？", "weight": 1},
+      {"name": "有规则", "check": "是否设定了互动方式？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我模拟面试」不说什么面试",
+      "没说自己的背景",
+      "没设定互动规则"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要面试什么岗位？你是什么背景？想让AI怎么和你互动？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI模拟面试的关键是：设场景、说背景、定规则。模拟练习让你真正面试时更从容。",
+    "takeaway_card": "📋 用AI模拟面试\n━━━━━━━━━━\n✓ 设场景：什么类型的面试\n✓ 说岗位：面试什么职位\n✓ 给背景：你的经历和特点\n✓ 定规则：怎么互动、要反馈",
+    "next_skill_suggestion": "接下来建议学「用AI学新技能」——系统学习一门新技能。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "有重要面试前，让AI帮你模拟练习。"
+  }
+}

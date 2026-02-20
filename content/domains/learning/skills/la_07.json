@@ -1,0 +1,68 @@
+{
+  "skill_id": "la_07",
+  "domain": "learning",
+  "level": 2,
+  "title": "用AI做间隔复习",
+  "meta": {
+    "what_user_learns": "用AI帮你安排间隔复习计划，学了不忘",
+    "NOT_what_it_teaches": "不是教记忆原理，是教怎么让AI帮你安排复习",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_06"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有学完就忘、考前疯狂复习的经历？",
+    "follow_up_if_no_example": "比如学了一堆东西，过几天就忘光了？或者每次考试都要从头开始复习？",
+    "assessment_criteria": ["是否有学了就忘的困扰", "是否知道间隔复习", "最想记住的内容"]
+  },
+  "explain": {
+    "key_idea": "间隔复习是最有效的记忆方法：刚学完多复习，越往后间隔越长。AI可以帮你生成复习计划，提醒你什么时候该复习了。",
+    "teaching_points": [
+      "刚学完：1天后复习",
+      "记住了：3天后复习",
+      "还记住：7天后复习",
+      "继续延长：14天、30天..."
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做个复习计划。",
+    "good_prompt": "帮我做一个间隔复习计划：\n\n学习内容：\n- 刚学完「Excel VLOOKUP函数」\n- 做了5道练习题，对了3道\n- 错题是关于模糊匹配的\n\n我的目标：\n- 一周后要用VLOOKUP处理实际工作\n- 想长期记住这个技能\n\n请给我：\n1. 未来2周的复习计划（哪天复习、复习什么）\n2. 每次复习的具体内容建议\n3. 针对错题的加强练习建议\n4. 如何判断是否可以延长复习间隔",
+    "comparison_note": "坏提示词什么都没说。好提示词给了学习内容、掌握程度、目标、期望输出，AI能给出科学的复习计划。"
+  },
+  "practice": {
+    "instruction": "选一个你最近学过的内容，用今天学到的方法让AI帮你做一个间隔复习计划。",
+    "what_user_does": "用户提供学习内容让AI做复习计划",
+    "what_coach_does": "检查用户是否给了学习情况",
+    "success_criteria": [
+      "说明了学习内容",
+      "给了当前的掌握程度",
+      "说了学习目标"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "内容明确", "check": "是否说清了学的是什么？", "weight": 1},
+      {"name": "有程度", "check": "是否说明当前的掌握情况？", "weight": 1},
+      {"name": "计划科学", "check": "AI的计划是否符合间隔复习原理？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我做复习计划」不说学什么",
+      "没说掌握程度AI不知道起点",
+      "没有长期目标AI无法规划间隔"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你刚学了什么？掌握得怎么样？想记住多久？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做间隔复习的关键是：说清学习内容、当前程度、记忆目标。间隔复习让学了不忘。",
+    "takeaway_card": "📋 用AI做间隔复习\n━━━━━━━━━━\n✓ 说内容：学了什么\n✓ 说程度：掌握得怎么样\n✓ 定目标：要记住多久\n✓ 跟计划：按间隔复习",
+    "next_skill_suggestion": "接下来建议学「用AI做阅读笔记」——读完书记不住？AI帮你。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "学完新内容后，让AI帮你做个间隔复习计划。"
+  }
+}

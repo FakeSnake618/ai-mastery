@@ -1,0 +1,67 @@
+{
+  "skill_id": "la_03",
+  "domain": "learning",
+  "level": 1,
+  "title": "用AI生成记忆卡",
+  "meta": {
+    "what_user_learns": "用AI把知识点变成可以随时复习的记忆卡片",
+    "NOT_what_it_teaches": "不是教记忆方法，是教怎么用AI制作记忆卡",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_02"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有那种「学完就忘、考试前要重新背」的经历？",
+    "follow_up_if_no_example": "比如背单词、背概念、背公式，有没有觉得学了忘、忘了学很浪费时间？",
+    "assessment_criteria": ["是否有记忆遗忘的困扰", "是否用过记忆卡片/抽认卡", "最想记忆的内容类型"]
+  },
+  "explain": {
+    "key_idea": "记忆卡片（Flashcard）是最有效的记忆工具之一。AI可以帮你把任何知识点变成问答形式的卡片，你只需要：给它内容、说要什么难度、要多少张。",
+    "teaching_points": [
+      "格式：正面是问题，背面是答案",
+      "难度：可以有简单回忆、填空、解释等",
+      "数量：一个概念拆成多张小卡片比一张大卡片效果好"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做几个记忆卡片。",
+    "good_prompt": "帮我把这个知识点做成记忆卡片：\n\n知识点：SQL的JOIN操作\n- INNER JOIN：只返回两个表都有匹配的行\n- LEFT JOIN：返回左表所有行，右表没匹配就是NULL\n- RIGHT JOIN：返回右表所有行，左表没匹配就是NULL\n\n要求：\n1. 做成问答形式（正面问题，背面答案）\n2. 先做概念题，再做场景题\n3. 共6张卡片\n\n格式示例：\n【正面】INNER JOIN 会返回什么？\n【背面】只返回两个表都有匹配的行。",
+    "comparison_note": "坏提示词什么都没说。好提示词给了知识点内容、说明了卡片类型和数量、给了格式示例。"
+  },
+  "practice": {
+    "instruction": "选一个你正在学或者最近学过的知识点，让AI帮你做成记忆卡片。",
+    "what_user_does": "用户提供知识点让AI制作记忆卡片",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "提供了具体的知识点内容",
+      "说明了卡片类型或难度",
+      "说了要多少张卡片"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "内容清晰", "check": "是否给了清晰的知识点内容？", "weight": 1},
+      {"name": "有要求", "check": "是否说明了卡片类型或数量？", "weight": 1},
+      {"name": "可使用", "check": "AI生成的卡片是否可以直接用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「做记忆卡片」不给内容",
+      "知识点太宽泛AI不知道重点是什么",
+      "没说要多少张AI可能做得太多或太少"
+    ]
+  },
+  "retry": {
+    "instruction": "试试给AI具体的知识点内容，然后说清楚你要多少张、什么类型的卡片。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI生成记忆卡的关键是：给具体知识点、说清卡片类型和数量。做好卡片后记得用间隔复习来真正记住。",
+    "takeaway_card": "📋 用AI生成记忆卡\n━━━━━━━━━━\n✓ 给内容：要记忆的知识点\n✓ 定类型：问答/填空/解释\n✓ 说数量：需要多少张\n✓ 要格式：正反面分开",
+    "next_skill_suggestion": "接下来建议学「用AI出练习题」——记忆卡片是背，练习题是练。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个知识点，用AI帮你做成记忆卡片，然后定期复习。"
+  }
+}

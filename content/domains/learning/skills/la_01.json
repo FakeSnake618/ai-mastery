@@ -1,0 +1,67 @@
+{
+  "skill_id": "la_01",
+  "domain": "learning",
+  "level": 1,
+  "title": "用AI拆解目标",
+  "meta": {
+    "what_user_learns": "用AI把大目标拆成可执行的小步骤",
+    "NOT_what_it_teaches": "不是教目标管理，是教怎么用AI拆目标",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有那种「想学的东西太多，不知道从哪开始」的感觉？",
+    "follow_up_if_no_example": "比如想学英语、想学编程、想考证，有没有觉得目标太大无从下手？",
+    "assessment_criteria": ["是否有学习目标太模糊的困扰", "是否知道用AI拆目标", "是否有具体想学的技能"]
+  },
+  "explain": {
+    "key_idea": "AI擅长把抽象的目标拆成具体的步骤。你只需要告诉它：你想达成什么、你现在的水平、你有多少时间。",
+    "teaching_points": [
+      "说清目标：「学会X」要改成「能用X做Y」",
+      "说清现状：零基础/有点基础/学过但忘了",
+      "说清限制：每天多少时间、多久要见效"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我制定一个学习计划。",
+    "good_prompt": "帮我拆解一个学习目标：\n\n目标：能用Python写简单的自动化脚本\n现状：完全零基础，只会用Excel\n时间：每天1小时，3个月内见效\n\n请给我一个循序渐进的学习路径，标注每个阶段要学什么、做什么练习。",
+    "comparison_note": "坏提示词太模糊，AI只能给通用建议。好提示词明确了目标、现状、时间，AI能给出定制化的学习路径。"
+  },
+  "practice": {
+    "instruction": "想一个你真正想学的东西，用今天学到的方法让AI帮你拆解成具体步骤。",
+    "what_user_does": "用户提供想学的目标和约束条件",
+    "what_coach_does": "检查用户是否把目标说具体了",
+    "success_criteria": [
+      "目标是具体的（能做什么）",
+      "说明了当前水平",
+      "给出了时间约束"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "目标具体", "check": "目标是否是「能做X」而不是「学会X」？", "weight": 1},
+      {"name": "现状清晰", "check": "是否说明了当前基础？", "weight": 1},
+      {"name": "约束明确", "check": "是否给了时间和资源约束？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "目标太模糊：\"想学Python\"",
+      "不说现状：AI不知道从哪开始",
+      "没时间约束：AI给的计划可能不现实"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把「学会X」改成「能用X做什么」，再告诉AI你现在会什么、每天有多少时间。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI拆解目标的关键是：把「学会X」变成「能用X做Y」，说清现状和约束。这样AI才能给你量身定制的路径。",
+    "takeaway_card": "📋 用AI拆解目标\n━━━━━━━━━━\n✓ 目标具体：能做什么\n✓ 说清现状：零基础还是有经验\n✓ 给约束：时间、资源\n✓ 要路径：不只是知识点列表",
+    "next_skill_suggestion": "接下来建议学「用AI做费曼学习」——最有效的学习方法，AI陪你练。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个想学的技能，用AI帮你拆成具体的学习路径。"
+  }
+}

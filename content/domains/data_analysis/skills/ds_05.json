@@ -1,0 +1,67 @@
+{
+  "skill_id": "ds_05",
+  "domain": "data_analysis",
+  "level": 2,
+  "title": "用AI建KPI看板",
+  "meta": {
+    "what_user_learns": "用AI帮你设计关键指标看板",
+    "NOT_what_it_teaches": "不是教KPI设计，是教怎么让AI帮你设计看板",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_04"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有负责过某个业务，需要定期看数据来判断情况？",
+    "follow_up_if_no_example": "比如负责销售、运营、项目，需要看什么数据才能知道做得好不好？",
+    "assessment_criteria": ["是否有看数据做决策的需求", "是否知道KPI是什么", "最常关注的业务指标"]
+  },
+  "explain": {
+    "key_idea": "KPI看板是把关键指标集中显示，让人一眼看出业务好坏。AI可以帮你：选指标、设计布局、定义预警规则。",
+    "teaching_points": [
+      "选指标：什么数字能反映业务健康度",
+      "定目标：什么是好、什么是不好",
+      "设预警：什么情况需要关注"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做一个数据看板。",
+    "good_prompt": "帮我设计一个KPI看板：\n\n业务背景：电商客服团队\n当前问题：\n- 不知道客服效率怎么样\n- 不知道客户满不满意\n- 不知道什么时段压力大\n\n想解决：\n1. 能每天一眼看出团队表现\n2. 能发现异常及时处理\n3. 能给领导汇报有数据支撑\n\n请帮我设计：\n1. 应该关注哪些KPI（5-8个）\n2. 每个KPI的「好」「中」「差」标准是什么\n3. 看板的布局建议\n4. 什么情况需要预警",
+    "comparison_note": "坏提示词什么都没说。好提示词给了业务背景、问题、目标、期望输出，AI能设计出实用的KPI看板。"
+  },
+  "practice": {
+    "instruction": "想一个你负责或熟悉的业务，用今天学到的方法让AI帮你设计一个KPI看板。",
+    "what_user_does": "用户提供业务背景让AI设计看板",
+    "what_coach_does": "检查用户是否给了足够的业务信息",
+    "success_criteria": [
+      "说明了业务背景",
+      "给了当前的问题或需求",
+      "说明了想解决什么"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "背景清晰", "check": "是否说清了业务是什么？", "weight": 1},
+      {"name": "有问题", "check": "是否说明了当前的问题或需求？", "weight": 1},
+      {"name": "可落地", "check": "AI的设计是否可以实际使用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「做个看板」不说什么业务",
+      "没说想解决什么问题",
+      "指标太多太杂"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你负责什么业务？现在最困扰的是什么？想让看板帮你解决什么问题？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI建KPI看板的关键是：说清业务、明确问题、定好标准。指标不在多，在于能反映真实情况。",
+    "takeaway_card": "📋 用AI建KPI看板\n━━━━━━━━━━\n✓ 说业务：负责什么、目标是什么\n✓ 找问题：现在困扰你的是什么\n✓ 选指标：什么数字反映健康度\n✓ 定标准：好/中/差怎么划分",
+    "next_skill_suggestion": "接下来建议学「用SQL思维提问AI」——让AI帮你做复杂查询。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用AI帮你设计一个业务KPI看板。"
+  }
+}

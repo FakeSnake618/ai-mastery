@@ -1,0 +1,68 @@
+{
+  "skill_id": "pb_03",
+  "domain": "prompting_basics",
+  "level": 2,
+  "title": "角色设定与背景",
+  "meta": {
+    "what_user_learns": "用角色和上下文收窄AI的解答空间，让回答更专业、更贴合场景",
+    "NOT_what_it_teaches": "不是教如何扮演各种角色",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "假设你要让AI帮你做一个营销方案，你会怎么设定它的角色？",
+    "follow_up_if_no_example": "想象你在面试一个营销经理，你会怎么介绍任务背景？",
+    "assessment_criteria": ["是否会设定角色", "角色是否与任务匹配", "是否提供场景背景"]
+  },
+  "explain": {
+    "key_idea": "给AI设定角色，就像在给它戴上一副「专业眼镜」。不同角色看同一个问题，给出的建议完全不同。",
+    "teaching_points": [
+      "角色 = 专业视角：让AI像一个专家那样思考",
+      "背景 = 约束条件：告诉AI你的真实处境",
+      "角色+背景 = 让AI的回答不再泛泛而谈"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "怎么提高销售额？",
+    "good_prompt": "你是一位有10年经验的小型餐饮店营销顾问。我开了一家30平米的咖啡店，位于写字楼下，主要客流是上班族。目前日均营业额2000元，希望提升到3000元。请给我3个可落地的营销建议，每个预算不超过1000元。",
+    "comparison_note": "对比两个问题的回答深度和可执行性"
+  },
+  "practice": {
+    "instruction": "选一个你正在面临的工作或生活问题，用「角色+背景」的方式向AI提问。",
+    "what_user_does": "用户写一个带角色和背景的提示词",
+    "what_coach_does": "评估角色设定是否合适，背景是否充分",
+    "success_criteria": [
+      "角色与问题匹配",
+      "背景信息真实具体",
+      "AI回答可直接参考"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "角色匹配", "check": "角色是否与问题类型相关？", "weight": 1},
+      {"name": "经验层级", "check": "是否指定了角色的经验水平？", "weight": 0.5},
+      {"name": "背景真实", "check": "背景是否反映真实情况？", "weight": 1},
+      {"name": "约束清晰", "check": "是否有具体的约束条件？", "weight": 0.5}
+    ],
+    "mastery_threshold": "4项中满足3项",
+    "common_mistakes": [
+      "角色设定太泛（如「专家」）",
+      "背景信息与问题无关",
+      "没有给AI足够的约束"
+    ]
+  },
+  "retry": {
+    "instruction": "试试给你的AI戴上一副更精准的「专业眼镜」，再问一次！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "角色+背景，让AI的回答从「通用答案」变成「定制建议」。下次提问前，先想：我要AI扮演什么角色？它需要知道什么背景？",
+    "takeaway_card": "📋 角色背景设定法\n━━━━━━━━━━\n✓ 角色：专业视角+经验层级\n✓ 背景：真实情况+具体约束\n✓ 效果：答案从泛泛变精准",
+    "next_skill_suggestion": "接下来建议学「约束与输出格式」——让AI的输出直接可用。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用角色+背景的方式，向AI请教一个你当前面临的问题。"
+  }
+}

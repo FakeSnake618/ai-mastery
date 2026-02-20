@@ -1,0 +1,68 @@
+{
+  "skill_id": "ac_10",
+  "domain": "automation",
+  "level": 3,
+  "title": "用AI做批量处理",
+  "meta": {
+    "what_user_learns": "用AI帮你写批量处理脚本，一次处理多个文件或数据",
+    "NOT_what_it_teaches": "不是教批量处理技术，是教怎么让AI帮你写脚本",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_09"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有需要「对很多文件做同样操作」的情况？",
+    "follow_up_if_no_example": "比如批量改文件名？批量处理图片？批量转换格式？批量提取信息？",
+    "assessment_criteria": ["是否有批量处理需求", "文件/数据的类型", "要做的操作"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你写批量处理脚本：遍历文件、执行操作、处理异常。关键是：说文件类型、说操作、说特殊情况。",
+    "teaching_points": [
+      "遍历文件：怎么找到所有要处理的文件",
+      "单个操作：对每个文件做什么",
+      "进度显示：处理到哪了",
+      "异常处理：出错了怎么办"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我批量处理文件。",
+    "good_prompt": "帮我写一个批量处理脚本：\n\n任务：\n- 批量重命名文件夹里的图片\n- 文件夹：D:/photos\n- 当前命名：IMG_0001.jpg, IMG_0002.jpg...\n- 目标命名：2024_春节_001.jpg, 2024_春节_002.jpg...\n\n要求：\n1. 只处理jpg和png文件\n2. 按文件名排序后重命名\n3. 序号从001开始，保持3位数\n4. 跳过其他类型的文件\n5. 重命名前先预览，确认后再执行\n6. 出错时跳过并记录\n\n请给我Python脚本，包含预览功能。",
+    "comparison_note": "坏提示词什么都没说。好提示词给了任务、命名规则、要求，AI能写出完整的批量处理脚本。"
+  },
+  "practice": {
+    "instruction": "想一个你需要批量处理的任务，用今天学到的方法让AI帮你写脚本。",
+    "what_user_does": "用户描述批量处理需求让AI写脚本",
+    "what_coach_does": "检查用户是否给了任务和要求",
+    "success_criteria": [
+      "说明了要处理什么",
+      "说了对每个文件做什么操作",
+      "说了特殊情况的处理方式"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "任务明确", "check": "是否说清了要做什么？", "weight": 1},
+      {"name": "操作清晰", "check": "是否说了对每个文件做什么？", "weight": 1},
+      {"name": "有容错", "check": "是否考虑了异常情况？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我批量处理」不说具体任务",
+      "没说对每个文件做什么操作",
+      "没说遇到特殊情况怎么办"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要处理什么文件？对每个文件做什么？遇到特殊情况怎么办？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做批量处理的关键是：说任务、说操作、想异常。批量处理让重复工作自动化。",
+    "takeaway_card": "📋 用AI做批量处理\n━━━━━━━━━━\n✓ 说任务：处理什么文件\n✓ 说操作：对每个做什么\n✓ 加进度：显示处理到哪\n✓ 加容错：出错怎么办",
+    "next_skill_suggestion": "接下来建议学「用AI调用API」——让程序连接外部服务。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要批量处理时，让AI帮你写脚本。"
+  }
+}

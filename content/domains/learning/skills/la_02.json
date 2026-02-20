@@ -1,0 +1,68 @@
+{
+  "skill_id": "la_02",
+  "domain": "learning",
+  "level": 1,
+  "title": "用AI做费曼学习",
+  "meta": {
+    "what_user_learns": "用AI实践费曼学习法，通过「教AI」来检验理解",
+    "NOT_what_it_teaches": "不是教费曼学习法理论，是教怎么用AI实践",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_01"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有那种「觉得自己懂了，但讲给别人听就卡壳」的经历？",
+    "follow_up_if_no_example": "比如看完书觉得自己会了，但要复述就说不清楚？",
+    "assessment_criteria": ["是否有似懂非懂的经历", "是否知道费曼学习法", "是否有想加深理解的知识"]
+  },
+  "explain": {
+    "key_idea": "费曼学习法的核心是：用简单的语言讲给外行听。AI就是最好的「外行听众」，它会追问你、挑战你，帮你发现理解漏洞。",
+    "teaching_points": [
+      "选一个概念：你正在学的、想检验的",
+      "用自己的话讲给AI听：不能照书念",
+      "让AI提问：找出你讲不清楚的地方",
+      "回去补漏洞：哪里卡住补哪里"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我复习一下XXX知识点。",
+    "good_prompt": "我想用费曼学习法检验一下我对「SQL JOIN」的理解。\n\n我用大白话讲给你听，请你扮演一个完全不懂数据库的人，听我讲完之后问我问题，看我有没有讲清楚：\n\n「JOIN就是把两个表里相关的数据连起来。比如有一个学生表和一个成绩表，都有学生ID，用ID把它们配对，就能看到每个学生考了多少分。」\n\n请问我讲明白了吗？有什么地方不清楚？",
+    "comparison_note": "坏提示词是被动复习。好提示词是主动讲解+让AI找漏洞，这才是费曼学习法的精髓。"
+  },
+  "practice": {
+    "instruction": "选一个你正在学或者最近学过的概念，用自己的话讲给AI听，让它找出你理解不到位的地方。",
+    "what_user_does": "用户用自己的话讲解一个概念",
+    "what_coach_does": "检查用户是否真正尝试用自己的话讲解",
+    "success_criteria": [
+      "用自己的话讲解",
+      "没有照抄专业术语",
+      "让AI提问找漏洞"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "用自己的话", "check": "是否用大白话讲解，不是背书？", "weight": 1},
+      {"name": "让AI参与", "check": "是否让AI提问或找漏洞？", "weight": 1},
+      {"name": "有反思", "check": "是否根据AI反馈反思理解？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "照书念不是自己讲",
+      "不让AI提问只是自言自语",
+      "专业术语堆砌不是大白话"
+    ]
+  },
+  "retry": {
+    "instruction": "试试完全用自己的话，想象你在给一个不懂这行的朋友讲，别用专业术语！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做费曼学习的关键是：用自己的话讲给AI听，让它找你的漏洞。哪里讲不清楚，就是哪里没真懂。",
+    "takeaway_card": "📋 用AI做费曼学习\n━━━━━━━━━━\n✓ 用大白话讲：别用专业术语\n✓ 让AI追问：找你的漏洞\n✓ 哪里卡住哪里补\n✓ 能讲清楚才是真懂",
+    "next_skill_suggestion": "接下来建议学「用AI生成记忆卡」——把知识点变成可以随时复习的卡片。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "选一个概念，用费曼学习法讲给AI听，让它找漏洞。"
+  }
+}

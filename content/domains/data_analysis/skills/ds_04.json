@@ -1,0 +1,68 @@
+{
+  "skill_id": "ds_04",
+  "domain": "data_analysis",
+  "level": 2,
+  "title": "用AI选图表讲故事",
+  "meta": {
+    "what_user_learns": "用AI帮你选择合适的图表类型，让数据可视化有说服力",
+    "NOT_what_it_teaches": "不是教图表设计，是教怎么让AI帮你选图表",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_03"]
+  },
+  "diagnose": {
+    "opening_question": "你做图表的时候，有没有不确定用什么类型的情况？",
+    "follow_up_if_no_example": "比如有数据但不知道用柱状图还是折线图？或者图表做了但感觉没说服力？",
+    "assessment_criteria": ["是否有选图表的困惑", "是否知道不同图表适合的场景", "最常做的图表类型"]
+  },
+  "explain": {
+    "key_idea": "选图表要看你想强调什么。AI可以根据你的数据和你想要传达的信息，推荐最合适的图表类型。",
+    "teaching_points": [
+      "对比：柱状图、条形图",
+      "趋势：折线图、面积图",
+      "占比：饼图、环形图、堆叠图",
+      "关系：散点图、气泡图"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "我该用什么图表？",
+    "good_prompt": "帮我选择合适的图表类型：\n\n数据情况：\n- 2024年1月-12月的销售额\n- 2023年同期的销售额\n- 目标销售额\n\n我想展示的：\n1. 今年业绩比去年好了多少\n2. 是否达成了目标\n3. 哪几个月表现最好/最差\n\n使用场景：给领导汇报，需要一眼看出业绩情况\n\n请告诉我：\n1. 应该用什么类型的图表\n2. 为什么这个图表最合适\n3. 图表上要标注哪些关键信息\n4. 用什么工具可以快速做出这个图表",
+    "comparison_note": "坏提示词什么都没说。好提示词给了数据、要展示的信息、使用场景，AI能给出有针对性的图表建议。"
+  },
+  "practice": {
+    "instruction": "想一个你最近要做或者正在做的图表，用今天学到的方法让AI帮你选择最合适的类型。",
+    "what_user_does": "用户提供数据情况让AI推荐图表",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "描述了数据情况",
+      "说明了想展示什么",
+      "给了使用场景"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "数据清晰", "check": "是否说清了有什么数据？", "weight": 1},
+      {"name": "目标明确", "check": "是否说清了想展示什么？", "weight": 1},
+      {"name": "建议合理", "check": "AI的建议是否符合场景？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说有什么数据不说要展示什么",
+      "没说图表要给谁看",
+      "选了不适合数据的图表类型"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你有什么数据？想让人一眼看出什么？这个图表是给谁看的？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI选图表的关键是：说清数据、明确目标、说明场景。AI会帮你选最能传达信息的图表类型。",
+    "takeaway_card": "📋 用AI选图表讲故事\n━━━━━━━━━━\n✓ 说数据：有什么数据\n✓ 定目标：想展示什么\n✓ 说场景：给谁看、在哪用\n✓ 问原因：为什么这个图表",
+    "next_skill_suggestion": "接下来建议学「用AI建KPI看板」——把关键指标可视化。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做图表前，让AI帮你选择最合适的类型。"
+  }
+}

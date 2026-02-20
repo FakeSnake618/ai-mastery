@@ -1,0 +1,68 @@
+{
+  "skill_id": "ww_08",
+  "domain": "work_writing",
+  "level": 2,
+  "title": "用AI化解冲突",
+  "meta": {
+    "what_user_learns": "用AI帮你写化解矛盾、缓解关系的文字",
+    "NOT_what_it_teaches": "不是教人际技巧，是教怎么让AI帮你写得体的话",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_07"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有写过那种「想解释但又怕越描越黑」的消息？",
+    "follow_up_if_no_example": "比如和同事有误会、和客户有分歧，想说清楚但不知道怎么措辞？",
+    "assessment_criteria": ["是否有化解冲突的需求", "是否知道文字措辞很重要", "最常见的冲突类型"]
+  },
+  "explain": {
+    "key_idea": "化解冲突的文字要：先认同对方感受、再解释不是本意、然后给出补救、最后提出改进。AI可以帮你把情绪化的想法变成得体的文字。",
+    "teaching_points": [
+      "认同：先承认对方的感受是合理的",
+      "解释：说清本意不是那样",
+      "补救：你能做什么来弥补",
+      "改进：以后会怎么避免"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个道歉。",
+    "good_prompt": "帮我写一段化解冲突的话：\n\n情况：\n- 我在群里回复客户问题，说话太直接，让负责这个客户的同事觉得我不给他面子\n- 他私聊我说「以后这种事让我来」\n- 我本意是想快速解决问题，没想到让他不舒服了\n\n我想达到的效果：\n1. 认可他的感受，不是找借口\n2. 解释我的本意不是抢功\n3. 提出以后的做法\n4. 不显得卑微，保持专业\n\n语气：诚恳但不卑微，专业且友善",
+    "comparison_note": "坏提示词太简单。好提示词给了情况、本意、期望效果、语气要求，AI能写出既诚恳又专业的化解文字。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中遇到或可能遇到的冲突情况，用今天学到的方法让AI帮你写化解的话。",
+    "what_user_does": "用户提供冲突情况让AI写化解文字",
+    "what_coach_does": "检查用户是否考虑了对方感受",
+    "success_criteria": [
+      "描述了冲突情况",
+      "考虑了对方的感受",
+      "说明想达到的效果"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "情况清晰", "check": "是否说清了冲突的背景？", "weight": 1},
+      {"name": "有同理", "check": "是否考虑了对方的感受？", "weight": 1},
+      {"name": "得体", "check": "AI写的文字是否既诚恳又专业？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说自己的立场不考虑对方",
+      "想道歉但不知道对方为什么不高兴",
+      "措辞太卑微或太强硬"
+    ]
+  },
+  "retry": {
+    "instruction": "试试先想想：对方为什么不舒服？然后告诉AI你想让对方感受到什么。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI化解冲突的关键是：认同感受、解释本意、提出补救、承诺改进。不要找借口，要展现诚意。",
+    "takeaway_card": "📋 用AI化解冲突\n━━━━━━━━━━\n✓ 先认同：理解对方的感受\n✓ 再解释：本意不是那样\n✓ 提补救：能做什么来弥补\n✓ 承改进：以后会怎么做",
+    "next_skill_suggestion": "接下来建议学「用AI双语润色」——中英文都能搞定。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "遇到需要化解的冲突，用AI帮你写得体的话。"
+  }
+}

@@ -1,0 +1,981 @@
+@import "tailwindcss";
+
+/* ✅ Tailwind v4 dark mode - 基于 .dark class */
+@variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Light mode colors */
+  --background: #faf9f7;
+  --foreground: #2d2d2d;
+  --primary: #7c3aed;
+  --primary-light: #a78bfa;
+  --primary-dark: #5b21b6;
+  --accent: #f59e0b;
+  --card-bg: #ffffff;
+  --card-border: #e5e5e5;
+  --muted: #6b7280;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+
+  /* Additional semantic colors */
+  --surface: #ffffff;
+  --surface-hover: #f5f5f5;
+  --input-bg: #ffffff;
+  --input-border: #d1d5db;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+
+  /* Message bubbles */
+  --user-message-bg: #7c3aed;
+  --user-message-text: #ffffff;
+  --assistant-message-bg: #ffffff;
+  --assistant-message-text: #1f2937;
+  --assistant-message-border: #e5e7eb;
+
+  /* Shadows and overlays */
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --overlay-bg: rgba(0, 0, 0, 0.5);
+
+  /* Particle colors */
+  --particle-primary: #7c3aed;
+  --particle-secondary: #a78bfa;
+  --particle-accent: #f59e0b;
+  --particle-link: #7c3aed;
+  --particle-link-opacity: 0.15;
+
+  /* Visual Enhancement Colors - Cyan/Purple theme */
+  --visual-primary: #00b4a0;
+  --visual-secondary: #8b5cf6;
+  --visual-accent: #06b6d4;
+  --visual-surface: #f0f9ff;
+}
+
+/* Dark mode colors */
+.dark {
+  --background: #050510;
+  --foreground: #eaeaea;
+  --primary: #a78bfa;
+  --primary-light: #c4b5fd;
+  --primary-dark: #7c3aed;
+  --accent: #fbbf24;
+  --card-bg: #1a1a2e;
+  --card-border: #2d2d4a;
+  --muted: #9ca3af;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --error: #f87171;
+
+  /* Additional semantic colors */
+  --surface: #16213e;
+  --surface-hover: #1e2a4a;
+  --input-bg: #1a1a2e;
+  --input-border: #3d3d5c;
+  --text-primary: #f3f4f6;
+  --text-secondary: #d1d5db;
+  --text-muted: #9ca3af;
+
+  /* Message bubbles */
+  --user-message-bg: #7c3aed;
+  --user-message-text: #ffffff;
+  --assistant-message-bg: #1a1a2e;
+  --assistant-message-text: #f3f4f6;
+  --assistant-message-border: #2d2d4a;
+
+  /* Shadows and overlays */
+  --shadow-color: rgba(0, 0, 0, 0.4);
+  --overlay-bg: rgba(0, 0, 0, 0.7);
+
+  /* Particle colors - adjusted for dark background */
+  --particle-primary: #a78bfa;
+  --particle-secondary: #c4b5fd;
+  --particle-accent: #fbbf24;
+  --particle-link: #a78bfa;
+  --particle-link-opacity: 0.2;
+
+  /* Visual Enhancement Colors - Cyan/Purple theme for dark */
+  --visual-primary: #00d4aa;
+  --visual-secondary: #8b5cf6;
+  --visual-accent: #06b6d4;
+  --visual-surface: #1a1a2e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+  --color-accent: var(--accent);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-muted: var(--muted);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-input-bg: var(--input-bg);
+  --color-input-border: var(--input-border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Disable transitions on initial load to prevent flash */
+.no-transitions * {
+  transition: none !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+  background: var(--background);
+}
+
+body {
+  background: transparent;
+  color: var(--foreground);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* Dark mode scrollbar */
+.dark ::-webkit-scrollbar-thumb {
+  background: #3d3d5c;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #52527a;
+}
+
+/* Message animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px var(--primary-light);
+  }
+  50% {
+    box-shadow: 0 0 20px var(--primary-light), 0 0 30px var(--primary);
+  }
+}
+
+@keyframes skill-unlock {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes achievement-pop {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  50% {
+    transform: translateX(-10px);
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-achievement-pop {
+  animation: achievement-pop 0.5s ease-out;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-skill-unlock {
+  animation: skill-unlock 0.5s ease-out;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 50%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 40px var(--shadow-color);
+}
+
+/* Glass effect - updated for dark mode */
+.glass {
+  background: var(--glass-bg, rgba(255, 255, 255, 0.8));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.dark .glass {
+  --glass-bg: rgba(15, 15, 26, 0.8);
+}
+
+/* Skill node styles */
+.skill-node {
+  transition: all 0.3s ease;
+}
+
+.skill-node.locked {
+  opacity: 0.4;
+  filter: grayscale(1);
+}
+
+.skill-node.in-progress {
+  border-color: var(--warning);
+}
+
+.skill-node.mastered {
+  border-color: var(--success);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(124, 58, 237, 0.1) 100%);
+}
+
+.dark .skill-node.mastered {
+  background: linear-gradient(135deg, rgba(52, 211, 153, 0.15) 0%, rgba(167, 139, 250, 0.15) 100%);
+}
+
+/* Typing indicator - simplified without animation */
+.typing-indicator span {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--primary);
+  border-radius: 50%;
+  margin: 0 2px;
+  opacity: 0.6;
+}
+
+/* Slide up animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* Dark mode specific adjustments */
+
+/* Message bubbles dark mode */
+.dark .message-bubble-user {
+  background-color: var(--user-message-bg);
+  color: var(--user-message-text);
+}
+
+.dark .message-bubble-assistant {
+  background-color: var(--assistant-message-bg);
+  color: var(--assistant-message-text);
+  border-color: var(--assistant-message-border);
+}
+
+/* Panel backgrounds */
+.dark .panel-bg {
+  background-color: var(--card-bg);
+  border-color: var(--card-border);
+}
+
+/* Input styling for dark mode */
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: var(--input-bg);
+  border-color: var(--input-border);
+  color: var(--text-primary);
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* Button hover states for dark mode */
+.dark .btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.dark .btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+/* Code blocks in dark mode */
+.dark pre,
+.dark code {
+  background-color: var(--surface);
+  border-color: var(--card-border);
+}
+
+/* Tables in dark mode */
+.dark table {
+  border-color: var(--card-border);
+}
+
+.dark th {
+  background-color: var(--surface);
+}
+
+.dark td {
+  border-color: var(--card-border);
+}
+
+/* Modal/overlay dark mode */
+.dark .modal-overlay {
+  background-color: var(--overlay-bg);
+}
+
+/* Focus ring color for dark mode */
+.dark *:focus {
+  outline-color: var(--primary-light);
+}
+
+/* Selection color for dark mode */
+.dark ::selection {
+  background-color: var(--primary);
+  color: white;
+}
+
+/* Prose (markdown) styling for dark mode */
+.dark .prose {
+  color: var(--text-primary);
+}
+
+.dark .prose h1,
+.dark .prose h2,
+.dark .prose h3,
+.dark .prose h4 {
+  color: var(--text-primary);
+}
+
+.dark .prose a {
+  color: var(--primary-light);
+}
+
+.dark .prose code {
+  background-color: var(--surface);
+  color: var(--primary-light);
+}
+
+.dark .prose pre {
+  background-color: var(--surface);
+}
+
+.dark .prose blockquote {
+  border-left-color: var(--primary);
+  color: var(--text-secondary);
+}
+
+.dark .prose hr {
+  border-color: var(--card-border);
+}
+
+.dark .prose table {
+  border-color: var(--card-border);
+}
+
+.dark .prose th {
+  background-color: var(--surface);
+}
+
+.dark .prose td {
+  border-color: var(--card-border);
+}
+
+/* Skill Tree Graph Animations */
+@keyframes skill-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(16, 185, 129, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.5), 0 0 25px rgba(16, 185, 129, 0.3);
+  }
+}
+
+@keyframes skill-unlock-popup {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) translateY(20px);
+  }
+  50% {
+    transform: scale(1.1) translateY(-5px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes path-flow {
+  0% {
+    stroke-dashoffset: 20;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-skill-glow {
+  animation: skill-glow 2s ease-in-out infinite;
+}
+
+.animate-skill-unlock-popup {
+  animation: skill-unlock-popup 0.5s ease-out forwards;
+}
+
+/* React Flow customizations */
+.react-flow__node {
+  cursor: pointer;
+}
+
+.react-flow__node.selected {
+  z-index: 10;
+}
+
+.react-flow__edge-path {
+  stroke-linecap: round;
+}
+
+.react-flow__edge.animated path {
+  stroke-dasharray: 5;
+  animation: path-flow 0.5s linear infinite;
+}
+
+.react-flow__minimap {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  border: none !important;
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+.react-flow__controls-button:last-child {
+  border-bottom: none !important;
+}
+
+.react-flow__background {
+  background-color: var(--background);
+}
+
+/* Dark mode React Flow */
+.dark .react-flow__controls-button {
+  border-bottom-color: var(--card-border) !important;
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+}
+
+.dark .react-flow__controls-button:hover {
+  background-color: var(--surface-hover);
+}
+
+.dark .react-flow__minimap {
+  background-color: var(--card-bg);
+}
+
+/* ============================================
+   Coach Transition Animations
+   ============================================ */
+
+/* Slide animations for coaches */
+@keyframes slideOutLeft {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-out-left {
+  animation: slideOutLeft 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.animate-slide-in-up {
+  animation: slideInUp 0.3s ease-out forwards;
+}
+
+/* Fade animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-fade-out {
+  animation: fadeOut 0.25s ease-out forwards;
+}
+
+.animate-fade-in-scale {
+  animation: fadeInScale 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Bounce in animation */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-bounce-in {
+  animation: bounceIn 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+}
+
+/* Shake animation */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+  20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Glow pulse animation */
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 5px currentColor, 0 0 10px currentColor;
+  }
+  50% {
+    box-shadow: 0 0 20px currentColor, 0 0 30px currentColor, 0 0 40px currentColor;
+  }
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 2s ease-in-out infinite;
+}
+
+/* Glow ring animation */
+@keyframes glowRing {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.animate-glow-ring {
+  animation: glowRing 1.5s ease-out infinite;
+}
+
+/* Blink animation for typewriter cursor */
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* Pulse button animation */
+@keyframes pulseButton {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.5);
+  }
+}
+
+.animate-pulse-button {
+  animation: pulseButton 2s ease-in-out infinite;
+}
+
+/* Particle burst animation */
+@keyframes particleBurst {
+  0% {
+    transform: scale(0) translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) translate(var(--tx), var(--ty));
+    opacity: 0;
+  }
+}
+
+.animate-particle-burst {
+  animation: particleBurst 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Typewriter animation */
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.animate-typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typewriter 2s steps(40, end) forwards;
+}
+
+/* ============================================
+   Coach-Specific Color Animations
+   ============================================ */
+
+/* Dynamic coach glow based on theme color */
+.coach-glow-blue {
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
+}
+
+.coach-glow-green {
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+}
+
+.coach-glow-purple {
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+}
+
+.coach-glow-orange {
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.3);
+}
+
+.coach-glow-pink {
+  box-shadow: 0 0 30px rgba(236, 72, 153, 0.3);
+}
+
+.coach-glow-cyan {
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.3);
+}
+
+/* ============================================
+   Transition Stage Indicator
+   ============================================ */
+
+.stage-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stage-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--card-border);
+  transition: all 0.3s ease;
+}
+
+.stage-dot.active {
+  width: 16px;
+  background-color: var(--primary);
+}
+
+/* ============================================
+   Line Clamp Utilities
+   ============================================ */
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ============================================
+   Visual Enhancement Animations
+   ============================================ */
+
+/* Organic breathing animation */
+@keyframes organicBreath {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.02) rotate(0.5deg);
+    opacity: 1;
+  }
+}
+
+.animate-organic-breath {
+  animation: organicBreath 4s ease-in-out infinite;
+}
+
+/* Pulse ring animation for speaking state */
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 1.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Glow effect for active elements */
+@keyframes activeGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px var(--visual-primary), 0 0 10px var(--visual-primary);
+  }
+  50% {
+    box-shadow: 0 0 15px var(--visual-primary), 0 0 25px var(--visual-secondary);
+  }
+}
+
+.animate-active-glow {
+  animation: activeGlow 2s ease-in-out infinite;
+}
+
+/* Floating animation for decorative elements */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Message appear animation with ripple effect */
+@keyframes messageAppear {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.02) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-message-appear {
+  animation: messageAppear 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Typing pulse animation */
+@keyframes typingPulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-typing-pulse {
+  animation: typingPulse 1s ease-in-out infinite;
+}
+
+/* Gradient shift animation */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+}
+
+/* Organic shape morphing */
+@keyframes morphShape {
+  0%, 100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
+  25% {
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+  }
+  50% {
+    border-radius: 50% 60% 30% 60% / 30% 60% 70% 40%;
+  }
+  75% {
+    border-radius: 60% 40% 60% 30% / 70% 30% 50% 60%;
+  }
+}
+
+.animate-morph-shape {
+  animation: morphShape 8s ease-in-out infinite;
+}
+
+/* Visual enhancement utility classes */
+.visual-glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 212, 170, 0.3), 0 0 40px rgba(0, 212, 170, 0.1);
+}
+
+.visual-glow-purple {
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.3), 0 0 40px rgba(139, 92, 246, 0.1);
+}
+
+.visual-border-glow {
+  border: 1px solid transparent;
+  background: linear-gradient(var(--card-bg), var(--card-bg)) padding-box,
+              linear-gradient(135deg, var(--visual-primary), var(--visual-secondary)) border-box;
+}
+
+/* Enhanced glass effect with visual enhancement */
+.glass-enhanced {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass-enhanced {
+  background: rgba(26, 26, 46, 0.8);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}

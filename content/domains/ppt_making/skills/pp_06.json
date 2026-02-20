@@ -1,0 +1,67 @@
+{
+  "skill_id": "pp_06",
+  "domain": "ppt_making",
+  "level": 2,
+  "title": "用AI做图表页",
+  "meta": {
+    "what_user_learns": "用AI帮你设计数据可视化的PPT页面",
+    "NOT_what_it_teaches": "不是教图表设计，是教怎么让AI帮你设计图表页",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_05"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有需要展示数据但不知道怎么设计页面？",
+    "follow_up_if_no_example": "比如有数据要展示，但不知道用什么图表、怎么排版、要标注什么？",
+    "assessment_criteria": ["是否有数据展示需求", "是否知道基本图表类型", "最常展示的数据类型"]
+  },
+  "explain": {
+    "key_idea": "图表页要让人一眼看懂数据。AI可以帮你：选图表类型、设计布局、建议标注重点。",
+    "teaching_points": [
+      "一页一图：不要挤太多图表",
+      "有对比：跟什么比较",
+      "有结论：这页要说明什么"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做一个数据页面。",
+    "good_prompt": "帮我设计一个PPT图表页：\n\n要展示的数据：\n- 2024年Q1-Q4销售额\n- Q1: 120万, Q2: 150万, Q3: 180万, Q4: 210万\n- 同比去年增长：25%\n\n要传达的信息：\n- 今年业绩持续增长\n- Q4是全年最高\n- 整体超出预期\n\n页面风格：商务、简洁\n\n请告诉我：\n1. 用什么类型的图表\n2. 页面布局建议\n3. 要标注哪些关键数据\n4. 标题应该怎么写",
+    "comparison_note": "坏提示词什么都没说。好提示词给了数据、传达信息、风格、期望输出，AI能给出完整的设计方案。"
+  },
+  "practice": {
+    "instruction": "想一个你最近需要展示的数据，用今天学到的方法让AI帮你设计图表页。",
+    "what_user_does": "用户提供数据让AI设计图表页",
+    "what_coach_does": "检查用户是否给了数据和信息目标",
+    "success_criteria": [
+      "提供了具体数据",
+      "说明了要传达的信息",
+      "给了风格偏好"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "数据清晰", "check": "是否给了具体要展示的数据？", "weight": 1},
+      {"name": "有目标", "check": "是否说了要传达什么信息？", "weight": 1},
+      {"name": "设计合理", "check": "AI的设计是否清晰有效？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只给数据不说要传达什么",
+      "一页放太多数据",
+      "没有明确的结论"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你有什么数据？想让观众记住什么？这页的结论是什么？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做图表页的关键是：给数据、说信息目标、定风格。一页一图，有对比，有结论。",
+    "takeaway_card": "📋 用AI做图表页\n━━━━━━━━━━\n✓ 给数据：具体数字\n✓ 说目标：要传达什么\n✓ 选图表：什么类型最合适\n✓ 有结论：这页说明什么",
+    "next_skill_suggestion": "接下来建议学「用AI画框架图」——复杂逻辑用图说清楚。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做数据展示PPT时，让AI帮你设计图表页。"
+  }
+}

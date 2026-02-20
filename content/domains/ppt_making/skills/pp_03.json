@@ -1,0 +1,68 @@
+{
+  "skill_id": "pp_03",
+  "domain": "ppt_making",
+  "level": 2,
+  "title": "用AI写单页逻辑",
+  "meta": {
+    "what_user_learns": "用AI帮你设计每一页PPT的逻辑结构",
+    "NOT_what_it_teaches": "不是教PPT设计，是教怎么让AI帮你理清每页内容",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_02"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有每页都塞很多东西，但还是觉得说不清楚？",
+    "follow_up_if_no_example": "比如一页PPT放了5-6个要点，但听众还是一脸懵？",
+    "assessment_criteria": ["是否有PPT内容过多的问题", "是否知道每页应有单一焦点", "最常做的PPT类型"]
+  },
+  "explain": {
+    "key_idea": "好的PPT每页只讲一个观点。AI可以帮你把零散的内容组织成：标题→核心论点→支撑证据→结论。",
+    "teaching_points": [
+      "标题：这页要传达什么（不是描述性标题）",
+      "论点：一句话的核心主张",
+      "证据：2-3个支撑点，不要多",
+      "结论：带出下一步或结论"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我做一页PPT。",
+    "good_prompt": "帮我设计一页PPT的内容结构：\n\n这页目的：说服客户采用我们的方案\n当前内容（太散）：\n- 我们公司做了10年\n- 有100多个成功案例\n- 团队有50人\n- 服务过500强企业\n- 价格比竞品便宜\n- 售后响应快\n\n问题：信息太多，不知道重点是什么\n\n请帮我：\n1. 提炼一个核心标题（有主张的，不是描述）\n2. 选出最说服力的2-3个支撑点\n3. 设计内容布局（标题放哪、要点怎么排）\n4. 建议用什么图表或视觉元素",
+    "comparison_note": "坏提示词什么都没说。好提示词给了目的、当前内容、问题、期望输出，AI能给出结构清晰的单页设计。"
+  },
+  "practice": {
+    "instruction": "想一页你最近做的或者要做的PPT，用今天学到的方法让AI帮你重新设计内容结构。",
+    "what_user_does": "用户提供PPT页面内容让AI优化",
+    "what_coach_does": "检查用户是否给了页面目的",
+    "success_criteria": [
+      "说明了这页的目的",
+      "给了当前内容",
+      "说了困惑或问题"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "目的明确", "check": "是否说清了这页要达到什么目的？", "weight": 1},
+      {"name": "有内容", "check": "是否给了当前要呈现的内容？", "weight": 1},
+      {"name": "可落地", "check": "AI的设计是否可以实际用到PPT里？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "没说这页的目的是什么",
+      "只给内容不给问题AI不知道怎么优化",
+      "想在一页里说太多东西"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：这页PPT要达到什么效果？你现在放了什么内容？你觉得哪里有问题？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI写单页逻辑的关键是：明确这页的目的、给当前内容、说困惑点。AI会帮你提炼核心、精简内容。",
+    "takeaway_card": "📋 用AI写单页逻辑\n━━━━━━━━━━\n✓ 定目的：这页要达成什么\n✓ 精内容：一页一个核心观点\n✓ 有结构：标题-论点-证据-结论\n✓ 配视觉：用什么图表或图",
+    "next_skill_suggestion": "接下来建议学「用AI写标题」——好标题是PPT成功的一半。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做PPT时，让AI帮你设计每一页的内容结构。"
+  }
+}

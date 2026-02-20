@@ -1,0 +1,67 @@
+{
+  "skill_id": "ww_02",
+  "domain": "work_writing",
+  "level": 1,
+  "title": "用AI改语气",
+  "meta": {
+    "what_user_learns": "用AI调整文字的语气，适应不同场合和对象",
+    "NOT_what_it_teaches": "不是教沟通技巧，是教怎么用AI改语气",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_01"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有写过那种「写完觉得不太对」的文字？比如太生硬、太随意、或者不够尊重？",
+    "follow_up_if_no_example": "比如给领导发消息、给客户写邮件、给同事提意见，有没有拿不准语气的时候？",
+    "assessment_criteria": ["是否有语气拿不准的经历", "是否知道AI可以改语气", "是否有具体的场景"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你把同样的内容，转换成不同的语气。你只需要告诉它：读者是谁、什么场合、想要什么效果。",
+    "teaching_points": [
+      "明确读者：领导、同事、客户、朋友",
+      "明确场合：正式、随意、紧急、日常",
+      "明确效果：严肃、亲切、强硬、委婉"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我改一下这段话。",
+    "good_prompt": "帮我改一下这段话的语气：\n\n原文：「那个方案我看过了，问题挺多的，你们再改改吧。」\n\n要求：\n- 读者：其他部门的同事\n- 场合：工作群消息\n- 效果：委婉但明确地指出问题，不伤和气",
+    "comparison_note": "坏提示词没有给任何语气要求。好提示词明确了读者、场合、想要的效果，AI才能精准调整。"
+  },
+  "practice": {
+    "instruction": "找一段你写过的或者要写的文字，告诉AI你想换成什么语气，让它帮你改。",
+    "what_user_does": "用户提供原文和语气要求",
+    "what_coach_does": "检查用户是否明确了读者、场合、效果",
+    "success_criteria": [
+      "提供了原文",
+      "明确了目标读者",
+      "说明了想要的语气效果"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "原文清晰", "check": "是否提供了需要改的原文？", "weight": 1},
+      {"name": "目标明确", "check": "是否说明了目标读者和场合？", "weight": 1},
+      {"name": "效果描述", "check": "是否描述了想要的语气效果？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「改一下」没说改成什么样",
+      "没说是给谁看的",
+      "原文太短没法改"
+    ]
+  },
+  "retry": {
+    "instruction": "试试更清楚地告诉AI：这段话是给谁看的？在什么场合？你想让对方什么感受？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI改语气的关键是：告诉AI读者是谁、什么场合、想要什么效果。这三个信息给足了，AI就能帮你精准调整语气。",
+    "takeaway_card": "📋 用AI改语气\n━━━━━━━━━━\n✓ 明确读者：给谁看\n✓ 明确场合：什么情境\n✓ 明确效果：想要什么感觉\n✓ 让AI帮你转换",
+    "next_skill_suggestion": "接下来建议学「用AI写邮件」——把语气技巧用到最常见的工作写作上。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一段需要调整语气的文字，用「读者+场合+效果」的方式让AI帮你改。"
+  }
+}

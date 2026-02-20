@@ -1,0 +1,68 @@
+{
+  "skill_id": "ac_11",
+  "domain": "automation",
+  "level": 3,
+  "title": "用AI调用API",
+  "meta": {
+    "what_user_learns": "用AI帮你写调用外部API的代码",
+    "NOT_what_it_teaches": "不是教API原理，是教怎么让AI帮你写API调用代码",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_10"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有需要「调用外部服务」的情况？有没有觉得「API文档太复杂不知道怎么用」？",
+    "follow_up_if_no_example": "比如调用天气API获取数据？调用微信API发消息？调用AI接口做分析？",
+    "assessment_criteria": ["是否有API调用需求", "想调用的服务", "对API的了解程度"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你写API调用代码：构造请求、处理响应、处理错误。关键是：说API功能、给文档信息、说你想做什么。",
+    "teaching_points": [
+      "请求构造：URL、方法、参数、头部",
+      "认证方式：API Key、Token等",
+      "响应处理：解析返回数据",
+      "错误处理：API返回错误怎么办"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我调用API。",
+    "good_prompt": "帮我写调用天气API的代码：\n\nAPI信息：\n- API名称：和风天气\n- 功能：获取城市天气\n- 请求方式：GET\n- URL：https://devapi.qweather.com/v7/weather/now\n\n参数：\n- location：城市ID（比如北京是101010100）\n- key：我的API密钥\n\n返回示例：\n```json\n{\n  \"code\": \"200\",\n  \"now\": {\n    \"temp\": \"25\",\n    \"text\": \"晴\",\n    \"windDir\": \"北\"\n  }\n}\n```\n\n我想做：\n1. 获取北京当前天气\n2. 提取温度、天气、风向\n3. 如果出错要有友好提示\n4. 用Python实现",
+    "comparison_note": "坏提示词什么都没说。好提示词给了API信息、参数、返回格式、需求，AI能写出完整的调用代码。"
+  },
+  "practice": {
+    "instruction": "想一个你想调用的API（或查一个公开API），用今天学到的方法让AI帮你写调用代码。",
+    "what_user_does": "用户描述API信息让AI写调用代码",
+    "what_coach_does": "检查用户是否给了API信息",
+    "success_criteria": [
+      "提供了API的基本信息（URL、方法）",
+      "说了参数或认证方式",
+      "说明了想获取什么数据"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有API信息", "check": "是否给了API的基本信息？", "weight": 1},
+      {"name": "有参数", "check": "是否说了需要什么参数？", "weight": 1},
+      {"name": "有处理", "check": "AI的代码是否处理了响应？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我调用XX API」不给信息",
+      "没说API的参数和认证",
+      "没说想从返回数据中取什么"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你想调用什么API？参数是什么？你想从返回中获取什么？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI调用API的关键是：给信息、说参数、取数据。API让你的程序连接全世界。",
+    "takeaway_card": "📋 用AI调用API\n━━━━━━━━━━\n✓ 给信息：URL、方法、认证\n✓ 说参数：需要传什么\n✓ 取数据：从返回中取什么\n✓ 加容错：出错怎么办",
+    "next_skill_suggestion": "接下来建议学「用AI整合自动化流程」——把多个步骤串起来。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要调用API时，让AI帮你写调用代码。"
+  }
+}

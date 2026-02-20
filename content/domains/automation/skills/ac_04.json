@@ -1,0 +1,67 @@
+{
+  "skill_id": "ac_04",
+  "domain": "automation",
+  "level": 2,
+  "title": "用AI处理文件",
+  "meta": {
+    "what_user_learns": "用AI帮你写批量处理文件的脚本",
+    "NOT_what_it_teaches": "不是教文件处理技术，是教怎么让AI帮你写处理脚本",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_03"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有那种「要处理一大堆文件，一个个弄太慢」的情况？",
+    "follow_up_if_no_example": "比如批量重命名、批量转换格式、批量提取内容，有没有觉得手动做太累？",
+    "assessment_criteria": ["是否有批量处理文件的需求", "是否有编程基础", "最想自动化什么文件操作"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你写处理文件的脚本。关键是：说清文件类型、要做什么操作、输入输出是什么。",
+    "teaching_points": [
+      "文件类型：什么格式的文件（图片、文档、表格）",
+      "操作类型：重命名、移动、转换、提取",
+      "输入输出：文件从哪来、处理后放哪"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我处理文件。",
+    "good_prompt": "帮我写一个Python脚本批量处理文件：\n\n文件情况：\n- 文件夹：D:/download\n- 文件类型：PDF文件\n- 文件数量：约100个\n- 文件名：乱七八糟，有的有空格，有的是中文\n\n要做的操作：\n1. 把文件名中的空格替换成下划线\n2. 把中文文件名转成拼音\n3. 在文件名前面加上日期（今天的日期）\n4. 处理完移到 D:/processed 文件夹\n\n要求：\n1. 要能预览将要做的修改，确认后再执行\n2. 加上详细注释\n3. 要处理文件名重复的情况",
+    "comparison_note": "坏提示词什么都没说。好提示词给了文件夹、文件类型、数量、具体操作、要求，AI能写出可直接用的脚本。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中需要批量处理的文件任务，用今天学到的方法让AI帮你写脚本。",
+    "what_user_does": "用户描述文件处理需求让AI写脚本",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "说明了文件类型和位置",
+      "描述了要做的操作",
+      "说明了输出要求"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "文件信息", "check": "是否说清了文件类型和位置？", "weight": 1},
+      {"name": "操作明确", "check": "是否说清了要做什么操作？", "weight": 1},
+      {"name": "可执行", "check": "AI的脚本是否可以直接用？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我处理文件」不说什么文件",
+      "操作描述太模糊",
+      "没说文件从哪来到哪去"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你有什么文件？在哪个文件夹？要对每个文件做什么？处理完放哪里？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI处理文件的关键是：说清文件类型和位置、描述具体操作、说明输入输出。AI会写出可用的脚本。",
+    "takeaway_card": "📋 用AI处理文件\n━━━━━━━━━━\n✓ 说文件：什么类型、在哪、多少\n✓ 说操作：要做什么\n✓ 说输入输出：从哪来到哪去\n✓ 要安全：预览再执行",
+    "next_skill_suggestion": "接下来建议学「用AI调用API」——连接外部服务，能力更强。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个批量处理文件的需求，让AI帮你写脚本。"
+  }
+}

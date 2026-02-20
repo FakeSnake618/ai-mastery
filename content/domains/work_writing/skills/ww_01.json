@@ -1,0 +1,67 @@
+{
+  "skill_id": "ww_01",
+  "domain": "work_writing",
+  "level": 1,
+  "title": "用AI理清表达",
+  "meta": {
+    "what_user_learns": "用AI帮你有条理地组织想法，让表达更清晰",
+    "NOT_what_it_teaches": "不是教写作技巧，是教怎么用AI理思路",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_02"]
+  },
+  "diagnose": {
+    "opening_question": "你平时写东西的时候，有没有遇到过「心里知道但写不出来」的情况？",
+    "follow_up_if_no_example": "比如写周报、写方案、写邮件，有没有觉得「想说的太多不知道从哪开始」？",
+    "assessment_criteria": ["是否有思路混乱的经历", "是否知道用AI理思路", "是否有具体的写作场景"]
+  },
+  "explain": {
+    "key_idea": "AI特别擅长帮你「梳理」想法。你只需要把零散的念头丢给它，它就能帮你整理成有条理的结构。",
+    "teaching_points": [
+      "先「倒垃圾」：把所有想法无脑写出来",
+      "让AI帮你「分类」：找出主线和支线",
+      "让AI帮你「排序」：按重要程度或逻辑顺序"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个工作汇报。",
+    "good_prompt": "我要写一个项目进度汇报，情况是这样的：\n- 项目名称：客户管理系统升级\n- 当前状态：开发完成80%，测试开始\n- 遇到问题：测试环境不稳定\n- 我的想法：想申请延期一周，但不想显得我们效率低\n\n请帮我理一下汇报的逻辑，给我一个清晰的结构。",
+    "comparison_note": "坏提示词没有给任何背景，AI只能猜你要什么。好提示词把零散信息都倒出来，让AI帮你理思路。"
+  },
+  "practice": {
+    "instruction": "想一个你最近要写的文档（汇报、方案、邮件都行），把你脑子里的想法零散地写出来，让AI帮你理清结构。",
+    "what_user_does": "用户用「倒垃圾」方式写一个真实的写作需求",
+    "what_coach_does": "检查用户是否给了足够的信息让AI帮忙理思路",
+    "success_criteria": [
+      "提供了真实的写作场景",
+      "包含了零散但相关的信息点",
+      "让AI输出有逻辑的结构"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "信息充分", "check": "是否给了足够的背景信息？", "weight": 1},
+      {"name": "场景真实", "check": "是否是真实的写作需求？", "weight": 1},
+      {"name": "结构清晰", "check": "AI输出的结构是否有帮助？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只写一句话让AI猜",
+      "信息太散没有关联",
+      "不给任何背景"
+    ]
+  },
+  "retry": {
+    "instruction": "试试多写一些你脑子里的想法，不用管顺序，想到什么写什么！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI理清表达的关键是：先「倒垃圾」，把想法都写出来，然后让AI帮你分类排序。不要想着一次写完美，先让AI帮你理思路。",
+    "takeaway_card": "📋 用AI理清表达\n━━━━━━━━━━\n✓ 先倒垃圾：零散想法全写出来\n✓ 让AI分类：找出主线支线\n✓ 让AI排序：按逻辑整理\n✓ 然后再写：有结构了就好写",
+    "next_skill_suggestion": "接下来建议学「用AI改语气」——同样的内容，换个语气效果完全不同。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个需要写的文档，用「倒垃圾」法让AI帮你理思路。"
+  }
+}

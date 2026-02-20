@@ -1,0 +1,69 @@
+{
+  "skill_id": "pb_02",
+  "domain": "prompting_basics",
+  "level": 1,
+  "title": "提示词四要素",
+  "meta": {
+    "what_user_learns": "如何用四要素框架写出稳定可控的提示词",
+    "NOT_what_it_teaches": "不是教写作/编程/数据分析本身",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pb_01"]
+  },
+  "diagnose": {
+    "opening_question": "你平时让AI帮忙的时候，一般怎么说？给我看一个你最近用过的提示词。",
+    "follow_up_if_no_example": "没关系，那假设你现在要让AI帮你写一封邮件，你会怎么说？",
+    "assessment_criteria": ["是否有角色设定", "是否有明确目标", "是否提供上下文", "是否有输出约束"]
+  },
+  "explain": {
+    "key_idea": "稳定好用的提示词 = 角色（AI以什么身份思考）+ 目标（要做什么）+ 上下文（已知信息）+ 约束（怎么输出）。",
+    "teaching_points": [
+      "Role：不是角色扮演，而是给AI一个解决问题的专业视角",
+      "Goal：一句话，可验收",
+      "Context：你手头有什么信息、给谁用、什么场景",
+      "Constraints：格式、长度、语气、禁止项"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写个邮件催一下供应商发货。",
+    "good_prompt": "你是一位供应链经理。请帮我写一封催货邮件：\n- 供应商：XX公司，合同交期是2月15日，已逾期3天\n- 语气：专业坚定但不失礼貌\n- 结构：开头说明情况 → 影响 → 要求的具体行动和截止时间\n- 长度：不超过150字",
+    "comparison_note": "教练同时展示两个提示词的AI输出，让用户直观看到差异"
+  },
+  "practice": {
+    "instruction": "现在轮到你了。选一个你正在做的真实任务（邮件/报告/方案都行），用四要素框架写一个提示词。写好后发给我，我帮你分析。",
+    "what_user_does": "用户写提示词 → 发送给教练",
+    "what_coach_does": "教练把用户的提示词喂给AI执行 → 展示结果 → 点评提示词（不是点评产出）",
+    "success_criteria": [
+      "四要素齐全（角色+目标+上下文+约束）",
+      "约束足够具体（有数字/格式要求）",
+      "AI输出无需大幅修改即可使用"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "角色设定", "check": "是否给了AI一个与任务匹配的专业视角？", "weight": 1},
+      {"name": "目标清晰", "check": "一句话能说清楚要什么产出？", "weight": 1},
+      {"name": "上下文充分", "check": "是否提供了受众/场景/已有材料？", "weight": 1},
+      {"name": "约束可检验", "check": "格式/长度/语气/禁止项是否明确？", "weight": 1}
+    ],
+    "mastery_threshold": "4项中满足3项，且AI产出可直接使用",
+    "common_mistakes": [
+      "约束只写'简洁'，没有具体字数",
+      "忘了说受众是谁",
+      "没有要求输出格式（导致AI格式随机）"
+    ]
+  },
+  "retry": {
+    "instruction": "根据我的建议，修改你的提示词，再试一次。我们对比一下前后两次AI的输出。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "今天你学会了四要素提示词框架。记住：下次让AI帮忙前，花10秒检查——角色、目标、上下文、约束，都写了吗？",
+    "takeaway_card": "📋 四要素检查清单\n━━━━━━━━━━\n☑️ 角色：AI以什么身份回答？\n☑️ 目标：要什么产出？\n☑️ 上下文：给谁用？什么场景？\n☑️ 约束：格式、长度、语气、禁止项",
+    "next_skill_suggestion": "接下来建议学「角色设定与背景信息」——让AI的回答更贴近你的真实需求。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "拿一个新任务，用四要素框架写提示词，并截图AI的输出发给我看。"
+  }
+}

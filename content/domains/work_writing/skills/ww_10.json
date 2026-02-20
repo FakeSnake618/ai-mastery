@@ -1,0 +1,67 @@
+{
+  "skill_id": "ww_10",
+  "domain": "work_writing",
+  "level": 3,
+  "title": "用AI改简历",
+  "meta": {
+    "what_user_learns": "用AI帮你优化简历，提高面试机会",
+    "NOT_what_it_teaches": "不是教求职技巧，是教怎么让AI帮你改简历",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_09"]
+  },
+  "diagnose": {
+    "opening_question": "你最近有没有改过简历？有没有觉得不知道怎么写才能吸引HR？",
+    "follow_up_if_no_example": "比如投了很多简历但面试很少？或者不知道自己的经历怎么写才有竞争力？",
+    "assessment_criteria": ["是否有改简历的需求", "简历投递的反馈情况", "最想强调的经历"]
+  },
+  "explain": {
+    "key_idea": "好简历要用数据说话、突出成就、匹配岗位。AI可以帮你：润色描述、突出亮点、针对岗位优化。",
+    "teaching_points": [
+      "用数据：「提升销量」vs「提升销量30%」",
+      "突出成就：不是做了什么，是做出了什么结果",
+      "匹配岗位：针对不同岗位调整重点"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我改一下简历。",
+    "good_prompt": "帮我优化这段简历：\n\n原始内容：\n「负责公司公众号运营，定期发布文章，增加粉丝互动。」\n\n我的实际成绩：\n- 粉丝从5000增长到20000\n- 文章平均阅读量从300提升到2000\n- 策划了3次活动，每次参与人数1000+\n\n目标岗位：新媒体运营\n\n请帮我：\n1. 把这段改得更吸引人（用数据说话）\n2. 突出成就而不是任务\n3. 给出2-3个版本（不同长度）\n4. 指出原描述的问题在哪里",
+    "comparison_note": "坏提示词什么都没说。好提示词给了原文、实际成绩、目标岗位、期望输出，AI能给出针对性优化。"
+  },
+  "practice": {
+    "instruction": "找一段你简历中的内容（或者想写的内容），用今天学到的方法让AI帮你优化。",
+    "what_user_does": "用户提供简历内容让AI优化",
+    "what_coach_does": "检查用户是否给了实际成绩",
+    "success_criteria": [
+      "提供了原始内容",
+      "给了实际成绩或数据",
+      "说明了目标岗位"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有数据", "check": "是否提供了可以量化的成绩？", "weight": 1},
+      {"name": "有目标", "check": "是否说了目标岗位？", "weight": 1},
+      {"name": "更吸引", "check": "AI优化后的版本是否更吸引人？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只给原文不给实际成绩",
+      "没说目标岗位AI无法针对性优化",
+      "原文太空没有具体内容"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把你的实际成绩告诉AI：做成了什么？有什么数据可以证明？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI改简历的关键是：给原文、给数据、说目标岗位。好简历用数据说话，突出成就。",
+    "takeaway_card": "📋 用AI改简历\n━━━━━━━━━━\n✓ 给数据：做成什么、有什么结果\n✓ 说岗位：目标是什么职位\n✓ 要对比：原文和优化版对比\n✓ 多版本：不同长度适应不同场景",
+    "next_skill_suggestion": "接下来建议学「用AI写方案文档」——复杂的文档也能搞定。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "用AI帮你优化简历。"
+  }
+}

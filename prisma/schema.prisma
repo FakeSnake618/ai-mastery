@@ -1,0 +1,161 @@
+// Prisma Schema for AI Mastery Platform
+// Database: SQLite (development) / PostgreSQL (production)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// User model
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  display_name  String
+  avatar_url    String?
+  created_at    DateTime  @default(now())
+  updated_at    DateTime  @updatedAt
+
+  // Relations
+  profile       UserProfile?
+  progress      UserProgress[]
+  sessions      LearningSession[]
+  shared_cards  SharedCard[]
+  achievements  UserAchievement[]
+
+  @@map("users")
+}
+
+// User profile with learning preferences
+model UserProfile {
+  id              String  @id @default(cuid())
+  user_id         String  @unique
+  user            User    @relation(fields: [user_id], references: [id], onDelete: Cascade)
+
+  // Learning profile
+  ai_experience   String  @default("beginner") // beginner, intermediate, advanced
+  job_role        String?
+  goals           String?
+  pain_points     String? // JSON array stored as string
+
+  // Preferences
+  preferred_coach String?
+  learning_pace   String  @default("normal") // slow, normal, fast
+
+  // Stats
+  total_xp        Int     @default(0)
+  current_streak  Int     @default(0)
+  longest_streak  Int     @default(0)
+
+  created_at      DateTime @default(now())
+  updated_at      DateTime @updatedAt
+
+  @@map("user_profiles")
+}
+
+// User progress on skills
+model UserProgress {
+  id            String    @id @default(cuid())
+  user_id       String
+  user          User      @relation(fields: [user_id], references: [id], onDelete: Cascade)
+
+  skill_id      String
+  domain        String
+  status        String    @default("locked") // locked, available, in_progress, mastered
+
+  // Progress tracking
+  current_step  String?
+  attempt_count Int       @default(0)
+  retry_count   Int       @default(0)
+
+  // Timestamps
+  started_at    DateTime?
+  completed_at  DateTime?
+  created_at    DateTime  @default(now())
+  updated_at    DateTime  @updatedAt
+
+  @@unique([user_id, skill_id])
+  @@map("user_progress")
+}
+
+// Learning session for tracking teaching interactions
+model LearningSession {
+  id              String    @id @default(cuid())
+  user_id         String
+  user            User      @relation(fields: [user_id], references: [id], onDelete: Cascade)
+
+  skill_id        String
+  teacher_id      String
+
+  // Conversation history (JSON)
+  messages        String    @default("[]")
+
+  // State
+  current_step    String    @default("diagnose")
+  is_active       Boolean   @default(true)
+
+  started_at      DateTime  @default(now())
+  ended_at        DateTime?
+
+  @@map("learning_sessions")
+}
+
+// Shared prompt cards (community)
+model SharedCard {
+  id            String    @id @default(cuid())
+  author_id     String
+  author        User      @relation(fields: [author_id], references: [id], onDelete: Cascade)
+
+  skill_id      String
+  skill_name    String
+  domain        String
+
+  title         String
+  prompt        String
+  notes         String?
+  tags          String    @default("[]") // JSON array
+
+  is_anonymous  Boolean   @default(false)
+  likes         Int       @default(0)
+  saves         Int       @default(0)
+
+  created_at    DateTime  @default(now())
+  updated_at    DateTime  @updatedAt
+
+  @@map("shared_cards")
+}
+
+// User achievements
+model UserAchievement {
+  id              String    @id @default(cuid())
+  user_id         String
+  user            User      @relation(fields: [user_id], references: [id], onDelete: Cascade)
+
+  achievement_id  String
+  unlocked_at     DateTime  @default(now())
+
+  @@unique([user_id, achievement_id])
+  @@map("user_achievements")
+}
+
+// Metrics for tracking success
+model Metric {
+  id            String    @id @default(cuid())
+  user_id       String?
+
+  metric_type   String    // skill_completed, prompt_quality, session_duration, etc.
+  metric_value  Float
+
+  // Context
+  skill_id      String?
+  teacher_id    String?
+  metadata      String?   // JSON for additional context
+
+  recorded_at   DateTime  @default(now())
+
+  @@index([metric_type, recorded_at])
+  @@map("metrics")
+}

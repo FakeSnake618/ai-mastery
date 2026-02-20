@@ -1,0 +1,68 @@
+{
+  "skill_id": "pp_09",
+  "domain": "ppt_making",
+  "level": 3,
+  "title": "用AI设计PPT配色",
+  "meta": {
+    "what_user_learns": "用AI帮你设计PPT的配色方案",
+    "NOT_what_it_teaches": "不是教色彩理论，是教怎么让AI帮你选颜色",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_08"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有纠结过「用什么颜色」？有没有觉得「配色很土但不知道怎么改」？",
+    "follow_up_if_no_example": "比如不知道主色选什么？配色不协调？颜色太多显得乱？",
+    "assessment_criteria": ["是否有配色需求", "PPT的主题和场合", "当前的配色方式"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你设计配色方案：选主色、配辅色、保证协调。关键是：说场景、说风格、让AI给色值。",
+    "teaching_points": [
+      "主色选择：什么颜色代表主题",
+      "辅色搭配：怎么配色才协调",
+      "使用场景：标题、正文、强调用什么色",
+      "色值给出：具体的颜色代码"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我设计配色。",
+    "good_prompt": "帮我设计一个PPT配色方案：\n\nPPT主题：\n- 内容：公司年度总结汇报\n- 行业：科技公司\n- 风格：专业、现代、简洁\n\n公司品牌色：\n- 主色：深蓝色 #1E3A8A\n- 想基于这个颜色延伸\n\n要求：\n- 需要3-4种颜色（主色、辅色、强调色、背景色）\n- 要专业稳重，不要太花\n- 给出具体色值（十六进制）\n- 说明每种颜色用在什么位置",
+    "comparison_note": "坏提示词什么都没说。好提示词给了主题、风格、品牌色、要求，AI能给出完整的配色方案。"
+  },
+  "practice": {
+    "instruction": "想一个你需要做的PPT，用今天学到的方法让AI帮你设计配色方案。",
+    "what_user_does": "用户描述PPT风格让AI设计配色",
+    "what_coach_does": "检查用户是否给了主题和风格",
+    "success_criteria": [
+      "说明了PPT主题和场合",
+      "说了想要的风格",
+      "给了品牌色或偏好（如有）"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "主题明确", "check": "是否说了PPT是什么？", "weight": 1},
+      {"name": "有风格", "check": "是否说了想要什么感觉？", "weight": 1},
+      {"name": "有方案", "check": "AI的配色是否完整？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我配色」不说什么PPT",
+      "没说风格偏好",
+      "没要具体色值"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要做什么PPT？想要什么风格？有没有偏好的颜色？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI设计配色的关键是：说场景、定风格、要色值。好的配色让PPT更专业。",
+    "takeaway_card": "📋 用AI设计PPT配色\n━━━━━━━━━━\n✓ 说场景：什么主题的PPT\n✓ 定风格：什么感觉\n✓ 要色值：具体颜色代码\n✓ 分用途：每种颜色怎么用",
+    "next_skill_suggestion": "接下来建议学「用AI优化PPT文字」——让文字更好读。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "做PPT时，让AI帮你设计配色方案。"
+  }
+}

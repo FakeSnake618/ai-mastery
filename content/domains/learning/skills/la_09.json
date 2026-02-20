@@ -1,0 +1,68 @@
+{
+  "skill_id": "la_09",
+  "domain": "learning",
+  "level": 3,
+  "title": "用AI备考策略",
+  "meta": {
+    "what_user_learns": "用AI帮你制定考试复习策略",
+    "NOT_what_it_teaches": "不是教考试技巧，是教怎么让AI帮你备考",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_08"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有要参加的考试？备考时有没有觉得「不知道从哪开始、时间不够用」？",
+    "follow_up_if_no_example": "比如职业资格考试、职称考试、技能认证，不知道怎么安排复习？",
+    "assessment_criteria": ["是否有备考需求", "考试类型和时间", "当前的复习方法"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你制定备考策略：分析考点、规划时间、推荐方法。关键是：说清考试、说清自己、说清约束。",
+    "teaching_points": [
+      "考点分析：考试重点是什么",
+      "时间规划：怎么分配有限时间",
+      "方法选择：什么学习方式最高效",
+      "弱点突破：怎么补自己的短板"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我准备考试。",
+    "good_prompt": "帮我制定一个备考策略：\n\n考试信息：\n- 考试名称：PMP项目管理认证\n- 考试时间：3个月后\n- 考试内容：项目管理知识体系（PMBOK）\n- 题型：180道选择题，230分钟\n\n我的情况：\n- 基础：有2年项目管理经验，没系统学过理论\n- 弱点：记不住术语，计算题容易错\n- 可用时间：工作日每天1小时，周末每天3小时\n- 学习风格：喜欢做题，不喜欢看长篇理论\n\n请给我：\n1. 3个月的复习计划（分阶段）\n2. 每个阶段的学习重点\n3. 推荐的学习资源类型\n4. 针对我弱点的突破方法\n5. 考前冲刺策略",
+    "comparison_note": "坏提示词什么都没说。好提示词给了考试信息、个人情况、约束条件、期望输出，AI能给出量身定制的备考策略。"
+  },
+  "practice": {
+    "instruction": "想一个你要参加或想参加的考试，用今天学到的方法让AI帮你制定备考策略。",
+    "what_user_does": "用户描述考试情况让AI制定策略",
+    "what_coach_does": "检查用户是否给了考试信息和个人情况",
+    "success_criteria": [
+      "说明了考试名称和内容",
+      "给了考试时间和可用时间",
+      "说了自己的基础和弱点"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "考试明确", "check": "是否说清了考什么？", "weight": 1},
+      {"name": "自我认知", "check": "是否说了自己的情况？", "weight": 1},
+      {"name": "可执行", "check": "AI的策略是否可以实际执行？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我备考」不说什么考试",
+      "没说自己的基础和弱点",
+      "没说可用时间"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要考什么？什么时候考？你现在什么水平？每天能学多久？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI备考策略的关键是：说考试、说自己、说约束。好的备考策略让你事半功倍。",
+    "takeaway_card": "📋 用AI备考策略\n━━━━━━━━━━\n✓ 说考试：考什么、什么时候\n✓ 说自己：基础、弱点、风格\n✓ 说约束：时间、资源\n✓ 要计划：分阶段、有重点",
+    "next_skill_suggestion": "接下来建议学「用AI模拟面试」——面试也能用AI练习。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "有考试要准备时，让AI帮你制定备考策略。"
+  }
+}

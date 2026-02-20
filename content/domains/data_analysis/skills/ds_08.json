@@ -1,0 +1,68 @@
+{
+  "skill_id": "ds_08",
+  "domain": "data_analysis",
+  "level": 2,
+  "title": "用AI做预测和情景",
+  "meta": {
+    "what_user_learns": "用AI帮你做数据预测和情景分析",
+    "NOT_what_it_teaches": "不是教预测模型，是教怎么让AI帮你分析未来",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_07"]
+  },
+  "diagnose": {
+    "opening_question": "你做数据分析时，有没有需要「预测未来」或「假设如果」的情况？",
+    "follow_up_if_no_example": "比如预测下季度销售额？或者分析如果涨价会怎样？",
+    "assessment_criteria": ["是否有预测需求", "预测的时间范围", "最想预测的指标"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你做预测分析：基于历史数据推测未来、分析不同情景的影响。关键是：给历史、设情景、问假设。",
+    "teaching_points": [
+      "趋势外推：基于历史规律推测未来",
+      "情景分析：不同假设下的结果",
+      "敏感性分析：哪些因素影响最大",
+      "风险提示：预测的局限性"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我预测一下。",
+    "good_prompt": "帮我做销售预测和情景分析：\n\n历史数据：\n- Q1销售额：100万\n- Q2销售额：120万（增长20%）\n- Q3销售额：150万（增长25%）\n\n背景信息：\n- 这是新产品，市场反应好\n- Q2做了促销活动\n- 行业Q4通常是旺季，平均增长30%\n\n我想知道：\n1. 基于趋势，Q4可能销售多少？\n2. 如果增长20%是多少？增长30%是多少？\n3. 如果涨价10%，销量可能怎么变？\n4. 哪些因素最影响Q4业绩？\n5. 预测有什么不确定性？",
+    "comparison_note": "坏提示词什么都没说。好提示词给了历史数据、背景、多种假设问题，AI能给出有价值的预测分析。"
+  },
+  "practice": {
+    "instruction": "想一个你想预测或做假设分析的指标，用今天学到的方法让AI帮你分析。",
+    "what_user_does": "用户提供数据和假设让AI做预测",
+    "what_coach_does": "检查用户是否给了历史数据和情景",
+    "success_criteria": [
+      "提供了历史数据",
+      "给了背景信息",
+      "提出了预测或假设问题"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有数据", "check": "是否给了历史数据？", "weight": 1},
+      {"name": "有情景", "check": "是否提出了假设情况？", "weight": 1},
+      {"name": "有洞察", "check": "AI的分析是否有价值？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我预测」不给历史数据",
+      "没说背景和假设条件",
+      "只问一个数字没问多种情况"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你有什么历史数据？想预测什么？有哪些假设情况想分析？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI做预测的关键是：给历史、设情景、问假设。预测不是算命，是帮你做更好决策。",
+    "takeaway_card": "📋 用AI做预测和情景\n━━━━━━━━━━\n✓ 给历史：过去的数据\n✓ 设情景：不同假设条件\n✓ 问假设：如果怎样会怎样\n✓ 看风险：预测的局限性",
+    "next_skill_suggestion": "接下来建议学「用AI做报表自动化」——让AI帮你做定期报表。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要预测未来时，用AI帮你做情景分析。"
+  }
+}

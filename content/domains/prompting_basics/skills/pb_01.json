@@ -1,0 +1,67 @@
+{
+  "skill_id": "pb_01",
+  "domain": "prompting_basics",
+  "level": 1,
+  "title": "建立AI思维模型",
+  "meta": {
+    "what_user_learns": "理解AI是「基于上下文的生成器」，输入决定输出",
+    "NOT_what_it_teaches": "不是教AI原理或技术细节",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": []
+  },
+  "diagnose": {
+    "opening_question": "你之前用过ChatGPT或类似AI工具吗？感觉怎么样？",
+    "follow_up_if_no_example": "没关系！今天就是你驾驭AI的第一天。我来告诉你一个秘密...",
+    "assessment_criteria": ["是否有使用AI的经验", "对AI能力的理解程度", "是否存在误解"]
+  },
+  "explain": {
+    "key_idea": "AI就像一个超级聪明的助手，但它不会读心术。你给它的信息越清晰，它的回答就越有用。",
+    "teaching_points": [
+      "AI不是搜索引擎，它是基于你给的上下文来生成内容",
+      "同样的任务，不同的问法会得到完全不同的结果",
+      "好的提示词 = 清晰的指令 + 足够的背景信息"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "写一封邮件",
+    "good_prompt": "我需要给供应商写一封催货邮件。背景：我们2月10日下单了100个零件，合同约定7天内发货，现在还没收到。请帮我写一封专业但不失礼貌的催货邮件，要求对方在3天内给出明确的发货时间。",
+    "comparison_note": "让用户看到两个提示词产生的邮件差异"
+  },
+  "practice": {
+    "instruction": "现在轮到你了！想一个你最近需要写的邮件或文档，试着写一个包含背景信息的提示词。",
+    "what_user_does": "用户写一个提示词",
+    "what_coach_does": "评估提示词是否包含足够的背景信息，并展示AI会如何理解这个提示词",
+    "success_criteria": [
+      "提示词包含了任务背景",
+      "提示词说明了期望的输出",
+      "提示词有足够的细节让AI理解"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "背景信息", "check": "是否提供了任务发生的背景？", "weight": 1},
+      {"name": "期望明确", "check": "是否说明了希望AI产出什么？", "weight": 1},
+      {"name": "细节充分", "check": "是否有足够的细节让AI理解？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "提示词太短，没有背景",
+      "只说要做什么，不说为什么",
+      "假设AI知道用户的处境"
+    ]
+  },
+  "retry": {
+    "instruction": "根据我的建议，给你的提示词加点「料」，再试一次！",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "今天你学会了AI思维模型：AI不会读心术，需要你提供清晰的背景信息。记住，好的提示词 = 清晰的指令 + 足够的背景信息。",
+    "takeaway_card": "📋 AI思维模型\n━━━━━━━━━━\n✓ AI不会读心术\n✓ 输入决定输出\n✓ 好提示词 = 指令 + 背景",
+    "next_skill_suggestion": "接下来建议学「提示词四要素」——让你的提示词更加系统和完整。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "写一个需要AI帮助的任务提示词，检查是否包含背景信息。"
+  }
+}

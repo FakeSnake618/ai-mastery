@@ -1,0 +1,67 @@
+{
+  "skill_id": "ds_06",
+  "domain": "data_analysis",
+  "level": 2,
+  "title": "用SQL思维提问AI",
+  "meta": {
+    "what_user_learns": "用AI帮你写SQL查询，从数据库提取数据",
+    "NOT_what_it_teaches": "不是教SQL语法，是教怎么让AI帮你写SQL",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ds_05"]
+  },
+  "diagnose": {
+    "opening_question": "你工作中有没有需要从数据库取数据的情况？",
+    "follow_up_if_no_example": "比如需要从系统里导出特定数据、做报表、分析用户行为？",
+    "assessment_criteria": ["是否有SQL查询需求", "SQL水平如何", "最常查询的数据类型"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你写SQL查询。关键是：用自然语言描述你要什么数据、从哪张表、有什么条件。",
+    "teaching_points": [
+      "要什么：想要哪些字段",
+      "从哪来：表名或表结构",
+      "什么条件：筛选条件是什么"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个SQL。",
+    "good_prompt": "帮我写一个SQL查询：\n\n需求：查找过去30天内购买金额超过1000元的用户\n\n表结构：\n- users表：user_id, name, email, created_at\n- orders表：order_id, user_id, amount, created_at\n\n关系：users.user_id = orders.user_id\n\n期望输出：\n- 用户名、邮箱、总购买金额、购买次数\n- 按总金额降序排列\n- 只显示前100名\n\n数据库：MySQL",
+    "comparison_note": "坏提示词什么都没说。好提示词给了需求、表结构、关系、期望输出、数据库类型，AI能写出正确的SQL。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中需要从数据库查询的数据，用今天学到的方法让AI帮你写SQL。",
+    "what_user_does": "用户描述查询需求让AI写SQL",
+    "what_coach_does": "检查用户是否给了表结构",
+    "success_criteria": [
+      "描述了查询需求",
+      "给了表结构或字段信息",
+      "说明了期望的输出"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "需求清晰", "check": "是否说清了要查什么数据？", "weight": 1},
+      {"name": "有结构", "check": "是否给了表结构或字段信息？", "weight": 1},
+      {"name": "SQL正确", "check": "AI写的SQL是否正确？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我写SQL」不说要查什么",
+      "不给表结构AI无法写正确SQL",
+      "条件描述不清晰"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要从哪些表查什么数据？表之间怎么关联？有什么筛选条件？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用SQL思维提问AI的关键是：说清需求、给表结构、说明输出。AI能帮你写出正确的查询语句。",
+    "takeaway_card": "📋 用SQL思维提问AI\n━━━━━━━━━━\n✓ 说需求：要查什么数据\n✓ 给结构：表名和字段\n✓ 说关系：表怎么关联\n✓ 定输出：要哪些列、怎么排序",
+    "next_skill_suggestion": "接下来建议学「用AI建立统计直觉」——数据不只是查出来，还要理解。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要从数据库取数据时，让AI帮你写SQL。"
+  }
+}

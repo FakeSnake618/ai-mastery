@@ -1,0 +1,68 @@
+{
+  "skill_id": "ww_06",
+  "domain": "work_writing",
+  "level": 2,
+  "title": "用AI构建说服逻辑",
+  "meta": {
+    "what_user_learns": "用AI帮你构建有说服力的论证结构",
+    "NOT_what_it_teaches": "不是教说服技巧，是教怎么用AI理清说服逻辑",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_05"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有写过那种「道理都对但对方就是不同意」的内容？",
+    "follow_up_if_no_example": "比如申请资源、提建议、推方案，有没有觉得说服力不够？",
+    "assessment_criteria": ["是否有说服需求", "是否知道说服有逻辑结构", "最常见的说服场景"]
+  },
+  "explain": {
+    "key_idea": "说服的核心是：先认同对方、再指出问题、然后给出方案、最后展示收益。AI可以帮你把观点组织成这个结构。",
+    "teaching_points": [
+      "认同：先承认对方的考虑是有道理的",
+      "问题：指出当前做法的隐患或机会成本",
+      "方案：你的建议是什么",
+      "收益：对方能得到什么好处"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个申请。",
+    "good_prompt": "帮我写一段说服领导的话：\n\n背景：我想申请购买一个付费工具，价格2000元/年\n领导可能的顾虑：\n- 觉得现在免费的也够用\n- 担心买了没人用\n- 预算紧张\n\n我的理由：\n1. 免费版功能受限，每周要多花2小时手动处理\n2. 团队3个人都能用，一年能省300多小时\n3. 这个工具行业里很多公司在用\n\n请用「认同-问题-方案-收益」的结构，帮我写一段有说服力的话。",
+    "comparison_note": "坏提示词什么都没说。好提示词给了背景、对方顾虑、我的理由、期望结构，AI能写出有说服力的内容。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中需要说服别人的场景，用今天学到的结构让AI帮你构建说服逻辑。",
+    "what_user_does": "用户提供说服场景让AI帮忙",
+    "what_coach_does": "检查用户是否考虑了对方的顾虑",
+    "success_criteria": [
+      "说明了说服的背景",
+      "考虑了对方的顾虑",
+      "给了自己的理由"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "背景清晰", "check": "是否说清了说服的场景？", "weight": 1},
+      {"name": "考虑对方", "check": "是否想到了对方的顾虑？", "weight": 1},
+      {"name": "有理由", "check": "是否给出了支持自己的理由？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说自己的需求不考虑对方",
+      "没有预判对方可能的反对意见",
+      "理由不够具体"
+    ]
+  },
+  "retry": {
+    "instruction": "试试想想：对方为什么可能不同意？然后针对这些顾虑准备你的理由。",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI构建说服逻辑的关键是：先认同对方、指出问题、给出方案、展示收益。别忘了预判对方的顾虑。",
+    "takeaway_card": "📋 用AI构建说服逻辑\n━━━━━━━━━━\n✓ 先认同：理解对方的考虑\n✓ 指问题：现状有什么隐患\n✓ 给方案：你的建议是什么\n✓ 展收益：对方能得到什么",
+    "next_skill_suggestion": "接下来建议学「用AI拟反馈请求」——主动要反馈，成长更快。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个需要说服的场景，用AI帮你构建逻辑。"
+  }
+}

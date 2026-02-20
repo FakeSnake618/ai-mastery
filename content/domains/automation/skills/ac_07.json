@@ -1,0 +1,67 @@
+{
+  "skill_id": "ac_07",
+  "domain": "automation",
+  "level": 3,
+  "title": "用AI设定时任务",
+  "meta": {
+    "what_user_learns": "用AI帮你设置定时执行的任务",
+    "NOT_what_it_teaches": "不是教定时任务原理，是教怎么让AI帮你配置",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_06"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有那种「每天/每周固定时间要做」的重复性任务？",
+    "follow_up_if_no_example": "比如每天发日报、每周备份数据、每月生成报表，想自动执行？",
+    "assessment_criteria": ["是否有定时执行的需求", "当前是怎么做的", "最想自动化的定时任务"]
+  },
+  "explain": {
+    "key_idea": "定时任务就是「到点自动执行」。AI可以帮你配置：用什么方式定时、命令怎么写、日志怎么看。",
+    "teaching_points": [
+      "触发条件：什么时候执行（每天几点、每周几）",
+      "执行内容：运行什么命令或脚本",
+      "结果通知：怎么知道执行成功了"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我设置一个定时任务。",
+    "good_prompt": "帮我设置一个定时任务：\n\n要执行的任务：\n- 每天早上9点运行一个Python脚本\n- 脚本功能：从数据库导出昨天的销售数据，发送邮件给领导\n\n脚本信息：\n- 路径：D:/scripts/daily_report.py\n- 运行方式：python daily_report.py\n- 需要的环境：Python 3.9\n\n我的系统：Windows 11\n\n请告诉我：\n1. 怎么在Windows上设置定时任务\n2. 完整的配置步骤\n3. 怎么测试是否正常工作\n4. 怎么查看执行日志",
+    "comparison_note": "坏提示词什么都没说。好提示词给了任务内容、脚本信息、系统、期望输出，AI能给出完整的配置方案。"
+  },
+  "practice": {
+    "instruction": "想一个你想定时执行的任务，用今天学到的方法让AI帮你配置。",
+    "what_user_does": "用户描述定时任务需求让AI配置",
+    "what_coach_does": "检查用户是否给了足够的信息",
+    "success_criteria": [
+      "说明了执行频率",
+      "给了要执行的命令或脚本",
+      "说了操作系统"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "频率明确", "check": "是否说了什么时候执行？", "weight": 1},
+      {"name": "内容清晰", "check": "是否说了执行什么？", "weight": 1},
+      {"name": "可落地", "check": "AI的方案是否可以实际配置？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我设置定时」不说执行什么",
+      "没说执行频率",
+      "没说操作系统"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你想在什么时候执行什么？你的系统是什么？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI设定时任务的关键是：说频率、给内容、指系统。定时任务让程序帮你守时。",
+    "takeaway_card": "📋 用AI设定时任务\n━━━━━━━━━━\n✓ 说频率：什么时候执行\n✓ 给内容：执行什么命令\n✓ 指系统：Windows还是Linux\n✓ 看日志：怎么知道执行结果",
+    "next_skill_suggestion": "接下来建议学「用AI加异常处理」——程序更健壮。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个需要定时执行的任务，让AI帮你配置。"
+  }
+}

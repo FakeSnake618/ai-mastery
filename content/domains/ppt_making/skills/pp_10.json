@@ -1,0 +1,68 @@
+{
+  "skill_id": "pp_10",
+  "domain": "ppt_making",
+  "level": 3,
+  "title": "用AI优化PPT文字",
+  "meta": {
+    "what_user_learns": "用AI帮你优化PPT上的文字表达",
+    "NOT_what_it_teaches": "不是教文案写作，是教怎么让AI帮你精简文字",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_09"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有觉得「字太多」或者「说不清楚」？",
+    "follow_up_if_no_example": "比如一页塞了太多内容？文字啰嗦抓不住重点？标题不够吸引人？",
+    "assessment_criteria": ["是否有文字优化需求", "PPT的常见问题", "最想改进的部分"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你优化PPT文字：精简句子、提炼要点、让标题有力。关键是：给原文、说问题、要什么效果。",
+    "teaching_points": [
+      "精简原则：一页一个核心信息",
+      "标题有力：让人一眼看懂",
+      "要点提炼：用关键词而非长句",
+      "层次分明：标题、要点、说明分开"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我优化这段文字。",
+    "good_prompt": "帮我把这段话优化成PPT上的文字：\n\n原文：\n「我们公司在这个季度做了很多工作，首先是产品方面我们上线了三个新功能，分别是A功能可以帮助用户提高效率，B功能可以降低成本，C功能可以提升体验，然后市场方面我们开展了两次大型活动，一次是618促销，一次是新品发布会，效果都挺好的，客户反馈也不错，最后团队方面我们新招了5个人，团队扩展到20人了。」\n\n问题：\n- 太长太啰嗦\n- 没有重点\n- 不适合PPT展示\n\n请帮我：\n1. 提炼出3个核心要点\n2. 给一个有力的标题\n3. 把每个要点精简成一句话\n4. 确保适合PPT展示（简洁有力）",
+    "comparison_note": "坏提示词什么都不说。好提示词给了原文、指出了问题、说明了期望，AI能优化出适合PPT的文字。"
+  },
+  "practice": {
+    "instruction": "找一段你PPT上的文字（或想放的内容），用今天学到的方法让AI帮你优化。",
+    "what_user_does": "用户提供原文让AI优化成PPT文字",
+    "what_coach_does": "检查用户是否给了原文和问题",
+    "success_criteria": [
+      "提供了原始文字",
+      "指出了存在的问题",
+      "说了期望的效果"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "有原文", "check": "是否给了需要优化的内容？", "weight": 1},
+      {"name": "有目标", "check": "是否说了想要什么效果？", "weight": 1},
+      {"name": "有改进", "check": "AI的优化是否更好？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我优化」不给原文",
+      "没说哪里有问题",
+      "没说想要什么效果"
+    ]
+  },
+  "retry": {
+    "instruction": "试试把原文给AI，然后说：这段话有什么问题？我想改成什么样？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI优化PPT文字的关键是：给原文、说问题、要效果。PPT上的字越少越有力。",
+    "takeaway_card": "📋 用AI优化PPT文字\n━━━━━━━━━━\n✓ 给原文：需要优化的内容\n✓ 说问题：哪里不好\n✓ 要效果：想改成什么样\n✓ 求精简：少即是多",
+    "next_skill_suggestion": "接下来建议学「用AI设计PPT动画」——动画让PPT更生动。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "PPT文字太多时，让AI帮你精简。"
+  }
+}

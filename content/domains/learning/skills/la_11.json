@@ -1,0 +1,68 @@
+{
+  "skill_id": "la_11",
+  "domain": "learning",
+  "level": 3,
+  "title": "用AI学新技能",
+  "meta": {
+    "what_user_learns": "用AI帮你系统学习一门新技能",
+    "NOT_what_it_teaches": "不是教学习方法，是教怎么让AI帮你学习",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["la_10"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有想学的新技能？学习时有没有觉得「资料太多不知道从哪开始」？",
+    "follow_up_if_no_example": "比如想学编程、设计、数据分析、外语，不知道怎么系统学习？",
+    "assessment_criteria": ["是否有学新技能的需求", "想学的技能", "学习的目标和时间"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你制定学习路径：拆解技能、规划阶段、推荐资源。关键是：说清目标、说清起点、说清约束。",
+    "teaching_points": [
+      "技能拆解：这个技能包含哪些子技能",
+      "学习顺序：先学什么后学什么",
+      "资源推荐：用什么材料学习",
+      "练习方法：怎么巩固所学"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我学习Python。",
+    "good_prompt": "帮我制定一个Python学习计划：\n\n学习目标：\n- 目的：能做数据分析和自动化脚本\n- 不需要：Web开发、机器学习\n- 目标水平：能独立完成工作中的数据处理任务\n\n我的情况：\n- 编程基础：没有，完全新手\n- 数学基础：大学水平\n- 学习时间：每天1-2小时，持续3个月\n- 学习风格：喜欢动手实践，不喜欢看长篇理论\n\n请给我：\n1. 3个月的学习路线图（分阶段）\n2. 每个阶段的学习目标\n3. 推荐的学习资源类型（书/视频/练习）\n4. 每个阶段的实践项目建议\n5. 如何检验学习效果",
+    "comparison_note": "坏提示词太笼统。好提示词给了目标、基础、约束、期望，AI能给出针对性的学习计划。"
+  },
+  "practice": {
+    "instruction": "想一个你想学的技能，用今天学到的方法让AI帮你制定学习计划。",
+    "what_user_does": "用户描述技能学习需求让AI规划",
+    "what_coach_does": "检查用户是否给了目标和约束",
+    "success_criteria": [
+      "说明了想学什么",
+      "给了学习目标（学到什么程度）",
+      "说了自己的基础和可用时间"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "目标明确", "check": "是否说清了学到什么程度？", "weight": 1},
+      {"name": "起点清晰", "check": "是否说了自己的基础？", "weight": 1},
+      {"name": "可执行", "check": "AI的计划是否可以实际执行？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我学XX」不说学到什么程度",
+      "没说自己的基础",
+      "没说学习时间和约束"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你想学什么？学到什么程度？你现在什么水平？每天能学多久？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI学新技能的关键是：说目标、说起点、说约束。好的学习计划让你学得更快更扎实。",
+    "takeaway_card": "📋 用AI学新技能\n━━━━━━━━━━\n✓ 说目标：学到什么程度\n✓ 说起点：现在什么水平\n✓ 说约束：时间、资源\n✓ 要路径：分阶段、有练习",
+    "next_skill_suggestion": "接下来建议学「用AI建立知识体系」——把零散知识系统化。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "开始学新技能时，让AI帮你制定学习计划。"
+  }
+}

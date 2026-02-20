@@ -1,0 +1,67 @@
+{
+  "skill_id": "pp_07",
+  "domain": "ppt_making",
+  "level": 2,
+  "title": "用AI画框架图",
+  "meta": {
+    "what_user_learns": "用AI帮你设计流程图、架构图、框架图",
+    "NOT_what_it_teaches": "不是教绘图技巧，是教怎么让AI帮你设计图表",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["pp_06"]
+  },
+  "diagnose": {
+    "opening_question": "你做PPT的时候，有没有需要画流程图或架构图的时候？",
+    "follow_up_if_no_example": "比如要说明一个流程、一个系统架构、一个组织结构，不知道怎么画清晰？",
+    "assessment_criteria": ["是否有画框架图的需求", "最常画的图类型", "使用的绘图工具"]
+  },
+  "explain": {
+    "key_idea": "AI可以帮你设计框架图的结构和内容。关键是：说清要展示什么关系、有什么元素、怎么连接。",
+    "teaching_points": [
+      "元素：图里有哪些部分",
+      "关系：它们之间怎么连接",
+      "层次：有没有上下级、先后顺序"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我画一个流程图。",
+    "good_prompt": "帮我设计一个流程图：\n\n要展示的内容：用户购买流程\n\n涉及的步骤：\n1. 用户浏览商品\n2. 加入购物车\n3. 填写地址\n4. 选择支付方式\n5. 支付\n6. 收到商品\n7. 评价\n\n分支情况：\n- 在「支付」步骤可能失败，需要重新支付\n- 在「收到商品」后可能退货\n\n请告诉我：\n1. 这个流程图的结构设计\n2. 每个步骤用什么图形表示\n3. 分支怎么处理\n4. 用什么工具可以画出来\n5. 给我可以用在 draw.io 或 ProcessOn 的描述",
+    "comparison_note": "坏提示词什么都没说。好提示词给了步骤、分支、期望输出、工具，AI能给出完整的设计方案。"
+  },
+  "practice": {
+    "instruction": "想一个你需要画的框架图（流程图、架构图、组织图等），用今天学到的方法让AI帮你设计。",
+    "what_user_does": "用户描述框架图需求让AI设计",
+    "what_coach_does": "检查用户是否给了元素和关系",
+    "success_criteria": [
+      "说明了要展示的内容",
+      "给了元素和关系",
+      "说了使用的工具或格式"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "内容清晰", "check": "是否说清了要展示什么？", "weight": 1},
+      {"name": "有结构", "check": "是否给了元素和关系？", "weight": 1},
+      {"name": "可落地", "check": "AI的设计是否可以实际画出来？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我画图」不说画什么",
+      "没说清楚元素之间的关系",
+      "没说用什么工具"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你要画什么类型的图？有哪些部分？它们之间什么关系？用什么工具画？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI画框架图的关键是：说清内容、给元素关系、指定工具。好图让人一眼看懂复杂关系。",
+    "takeaway_card": "📋 用AI画框架图\n━━━━━━━━━━\n✓ 说类型：流程/架构/组织\n✓ 列元素：图里有什么\n✓ 说关系：怎么连接\n✓ 指工具：用什么画",
+    "next_skill_suggestion": "接下来建议学「用AI写演讲备注」——演讲时说什么，AI帮你写。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "需要画框架图时，让AI帮你设计结构。"
+  }
+}

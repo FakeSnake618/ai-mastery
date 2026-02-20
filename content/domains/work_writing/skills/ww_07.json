@@ -1,0 +1,68 @@
+{
+  "skill_id": "ww_07",
+  "domain": "work_writing",
+  "level": 2,
+  "title": "用AI拟反馈请求",
+  "meta": {
+    "what_user_learns": "用AI帮你写出容易得到回应的反馈请求",
+    "NOT_what_it_teaches": "不是教沟通技巧，是教怎么让AI帮你写反馈请求",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ww_06"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有发过那种「请给我反馈」然后没人回复的情况？",
+    "follow_up_if_no_example": "比如发邮件问「有什么建议吗」，然后石沉大海？",
+    "assessment_criteria": ["是否有请求反馈的需求", "是否知道反馈请求要有结构", "最常向谁请求反馈"]
+  },
+  "explain": {
+    "key_idea": "好的反馈请求要：说背景、问具体问题、给方向、降低对方负担。AI可以帮你把模糊的请求变成具体的问题。",
+    "teaching_points": [
+      "说背景：对方需要知道什么才能给反馈",
+      "问具体：不要问「有什么建议」，要问「A好还是B好」",
+      "给选项：提供几个方向让对方选",
+      "降负担：说「简单回复就行」"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个请求反馈的邮件。",
+    "good_prompt": "帮我写一个请求反馈的消息：\n\n背景：\n- 我做了一个项目方案，下周要汇报\n- 想请有经验的前辈帮忙看看\n\n需要反馈的点：\n1. 方案逻辑通不通\n2. 有没有遗漏的重要部分\n3. 汇报时重点应该强调什么\n\n对方情况：\n- 比较忙，可能没时间细看\n- 对这个领域很熟悉\n\n要求：\n1. 语气尊重但不卑微\n2. 问题具体，方便快速回复\n3. 给出可以简单回复的选项",
+    "comparison_note": "坏提示词什么都没说。好提示词给了背景、需要反馈的点、对方情况、要求，AI能写出容易得到回复的请求。"
+  },
+  "practice": {
+    "instruction": "想一个你最近需要请求反馈的场景，用今天学到的方法让AI帮你写请求。",
+    "what_user_does": "用户提供场景让AI写反馈请求",
+    "what_coach_does": "检查用户是否给了足够的背景",
+    "success_criteria": [
+      "说明了请求背景",
+      "给了具体的问题",
+      "考虑了对方的情况"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "背景清晰", "check": "是否说清了背景和需要什么反馈？", "weight": 1},
+      {"name": "问题具体", "check": "是否给了具体的问题而不是模糊请求？", "weight": 1},
+      {"name": "易回复", "check": "AI写的请求是否容易回复？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「请反馈」不说要什么反馈",
+      "问题太宽泛对方不知道怎么回",
+      "不考虑对方的时间成本"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：你需要什么具体的反馈？对方可能没时间细看，怎么让对方容易回复？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "用AI拟反馈请求的关键是：说背景、问具体问题、给选项、降低回复负担。越容易回复，越容易得到反馈。",
+    "takeaway_card": "📋 用AI拟反馈请求\n━━━━━━━━━━\n✓ 说背景：对方需要知道什么\n✓ 问具体：具体问题不是笼统请求\n✓ 给选项：让对方容易选择\n✓ 降负担：简单回复也行",
+    "next_skill_suggestion": "接下来建议学「用AI化解冲突」——用文字化解尴尬局面。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "下次需要反馈时，用AI帮你写请求。"
+  }
+}

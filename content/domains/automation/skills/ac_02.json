@@ -1,0 +1,67 @@
+{
+  "skill_id": "ac_02",
+  "domain": "automation",
+  "level": 1,
+  "title": "让AI写代码",
+  "meta": {
+    "what_user_learns": "用AI帮你写简单的代码，解决实际工作问题",
+    "NOT_what_it_teaches": "不是教编程，是教怎么让AI帮你写代码",
+    "time_estimate": "5-8分钟",
+    "prerequisite_skills": ["ac_01"]
+  },
+  "diagnose": {
+    "opening_question": "你有没有那种「如果有代码能自动做就好了，但我不会写」的想法？",
+    "follow_up_if_no_example": "比如想批量处理文件、想自动抓取数据、想定时发通知，有没有觉得会编程就好了？",
+    "assessment_criteria": ["是否有想用代码解决的问题", "是否有编程经验", "最想自动化什么"]
+  },
+  "explain": {
+    "key_idea": "你不需要会编程，只需要会描述问题。AI可以帮你写代码，你负责说清楚要做什么、输入是什么、输出要什么。",
+    "teaching_points": [
+      "描述目标：这段代码要完成什么任务",
+      "说明输入：数据从哪来、什么格式",
+      "说明输出：结果要什么样、存到哪"
+    ],
+    "max_explain_time": "60秒"
+  },
+  "demo": {
+    "bad_prompt": "帮我写一个Python脚本。",
+    "good_prompt": "帮我写一个Python脚本：\n\n目标：批量重命名文件夹里的图片\n\n输入：\n- 文件夹路径：D:/photos\n- 当前文件名：IMG_0001.jpg, IMG_0002.jpg... 这样的\n\n输出要求：\n- 新文件名：2024_01_15_001.jpg（日期_序号）\n- 日期用文件的创建日期\n\n额外要求：\n- 要能在Windows上运行\n- 运行前先预览将要改的名字，确认后再执行\n- 加上注释，让我知道每行在干嘛",
+    "comparison_note": "坏提示词什么都没说。好提示志描述了目标、输入、输出、额外要求，AI能写出可以直接用的脚本。"
+  },
+  "practice": {
+    "instruction": "想一个你工作中可以用代码自动化的小任务，用今天学到的方法让AI帮你写代码。",
+    "what_user_does": "用户描述任务让AI写代码",
+    "what_coach_does": "检查用户是否说清楚了任务",
+    "success_criteria": [
+      "描述了代码要做什么",
+      "说明了输入数据",
+      "说明了输出要求"
+    ]
+  },
+  "feedback_rubric": {
+    "dimensions": [
+      {"name": "目标清晰", "check": "是否说清楚代码要完成什么？", "weight": 1},
+      {"name": "输入明确", "check": "是否说明了数据从哪来、什么格式？", "weight": 1},
+      {"name": "输出明确", "check": "是否说明了结果要什么样？", "weight": 1}
+    ],
+    "mastery_threshold": "3项中满足2项",
+    "common_mistakes": [
+      "只说「帮我写代码」不说要做什么",
+      "不说输入输出AI只能猜",
+      "不说运行环境可能写出用不了的代码"
+    ]
+  },
+  "retry": {
+    "instruction": "试试告诉AI：这段代码要做什么？数据从哪来？结果要什么样子？在什么环境运行？",
+    "max_retries": 2
+  },
+  "recap": {
+    "summary_template": "让AI写代码的关键是：说清目标、输入、输出。不用会编程，用自然语言描述清楚就行。",
+    "takeaway_card": "📋 让AI写代码\n━━━━━━━━━━\n✓ 说目标：代码要做什么\n✓ 说输入：数据从哪来\n✓ 说输出：结果要什么样\n✓ 说环境：在哪运行",
+    "next_skill_suggestion": "接下来建议学「用AI学Python基础」——让AI教你写代码。"
+  },
+  "spaced_review": {
+    "review_after_days": [2, 7, 21],
+    "review_task": "找一个可以用代码解决的小问题，让AI帮你写代码。"
+  }
+}
